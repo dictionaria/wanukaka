@@ -1,0 +1,26 @@
+ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID,LGR_Conformance,Comment,Sense_IDs,alt_translation1
+XV000001,wnk,abi mu ɓeara ɗiya na watu na patogul,,,do not break the footrest stone,,,,,janganlah kamu memecahkan batu untuk tumpuan kaki
+XV000002,wnk,abi mu pata ɗiya na panuangu ɗeatang,,,do not break the ladder,,,,,janganlah kamu mematahkan tangga untuk naik (di rumah kita)
+XV000003,wnk,aku angu,,,when I eat,,,,,saat saya makan
+XV000004,wnk,ana kadauku,,,when he/she is sick,,,,,saat dia sakit
+XV000005,wnk,aɗa juɗa,,,when they sleep,,,,,saat mereka tidur
+XV000006,wnk,ama halaku,,,when we walk,,,,,saat kami jalan
+XV000007,wnk,amu ɗuki,,,when you arrive,,,,,saat kamu tiba
+XV000008,wnk,mu pa agal wa,,,you have fooled me,,,,,kamu telah membohongiku
+XV000009,wnk,"ahɗi hi eigu, ɓaka...",,,"what a luck that you are here, otherwise...",,,,,"beruntung kamu ada, jika tidak..."
+XV000010,wnk,"ahɗi himu weala wa, ɓaka kanaqu gunya ta kulik",,,"I'm lucky you pulled me out, otherwise I would have fallen into the well",,,,,"beruntung kamu menarik saya, jika tidak pasti saya jatuh terperosok ke dalam sumur"
+XV000011,wnk,ahu kalola,,,hunting dog,,,,,anjing pemburu
+XV000012,wnk,pingi ai,,,tree used for its wood,,,,,pohon kayu
+XV000013,wnk,ai ou,,,bamboo tree,,,,,"bambu, pohon bambu"
+XV000014,wnk,ai popa,,,"coconut frond, coconut leaf rib",,,,,pelepah kelapa
+XV000015,wnk,kamu airu-airu ya na pa katoqa waingu,,,you imitate all the traits that make you look like a fool,,,,,kamu tiru semua sifat-sifat yang membuat kamu seperti orang bodoh
+XV000016,wnk,apar karbau,,,buffalo fat,,,,SN000002,lemak kerbau
+XV000017,wnk,aqa ɓina paraingu,,,village gate,,,,,pintu pagar kampung
+XV000018,wnk,aru tana,,,clay pot; earthware,,,,,periuk tanah
+XV000019,wnk,aru ɓihi,,,iron pot,,,,,periuk besi
+XV000020,wnk,atu ai,,,wooden veranda,,,,,teras kayu
+XV000021,wnk,apar wawi,,,fat from the pig’s abdominal cavity,,,,SN000002,lemak dari bagian rongga perut babi
+XV000022,wnk,hi keiku ana lalu,,,I am truly an orphan,,,,,saya sungguh anak yatim
+XV000023,wnk,hi huhu ana meaɗu,,,I am truly a fatherless child,,,,,saya benar-benar anak piatu
+XV000024,wnk,ou anu,,,"you, friend",,,,,engkau kawan
+XV000025,wnk,tou awut angu rou memaya,,,he is notorious for his love of meat,,,,,dia terkenal sebagai perakus makan daging
