@@ -1,20 +1,11 @@
 {
     "authors": [
-        "Author 1",
-        "Author 2",
-        {
-            "name": "Author 3",
-            "affiliation": "University 1"
-        },
-        {
-            "name": "Author 4",
-            "primary": false
-        }
+        "Allahverdi Verdizade"
     ],
     "language": {
-        "name": "insert language name here",
-        "isocode": "insert ISO 339-3 code here",
-        "glottocode": "insert glottocode here"
+        "name": "Wanukaka",
+        "isocode": "wnk",
+        "glottocode": "wanu1241"
     },
     "properties": {
         "entry_sep": "\\lx ",
