@@ -9,10 +9,21 @@
     },
     "properties": {
         "entry_sep": "\\lx ",
-        "marker_map": {},
+        "marker_map": {
+            "ge": "de",
+            "gn": "gxx"
+        },
         "entry_map": {},
-        "sense_map": {},
-        "example_map": {},
+        "sense_map": {
+            "gxx": "alt_translation1"
+        },
+        "example_map": {
+            "fte": "Translated_Text",
+            "ftn": "alt_translation1"
+        },
+        "metalanguages": {
+            "gxx": "Indonesian"
+        },
         "labels": {
         },
         "custom_fields": []
