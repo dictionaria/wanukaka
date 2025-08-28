@@ -6,14 +6,15 @@
         }
     ],
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
-    "dc:creator": "Allahverdi Verdizade",
+    "dc:creator": "Leif Asplund and Tomas Tagu Dodu and Allahverdi Verdizade",
     "dc:identifier": "https://dictionaria.clld.org/contributions/wanukaka",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
+    "dcat:accessURL": "https://github.com/dictionaria/wanukaka",
     "prov:wasDerivedFrom": [
         {
-            "rdf:about": "wanukaka",
+            "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "1e6e4f2",
+            "dc:created": "ec9d383",
             "dc:title": "Repository"
         },
         {
@@ -38,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 3,
+            "dc:extent": 67,
             "tableSchema": {
                 "columns": [
                     {
@@ -72,8 +73,48 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "1st_Person_Exclusive"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "2nd_Person_Singular"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "3rd_Person_Plural"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "3rd_Person_Singular"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Cpart"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Encyclopedic_Info_English"
+                    },
+                    {
+                        "datatype": "string",
                         "separator": " ; ",
                         "name": "Entry_IDs"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Idiom"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Phase"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Variant_Form",
+                        "titles": "Variant Form(s)"
                     }
                 ],
                 "foreignKeys": [
@@ -90,7 +131,40 @@
                     },
                     {
                         "columnReference": [
+                            "Cpart"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Entry_IDs"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Idiom"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Phase"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -108,7 +182,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 3,
+            "dc:extent": 75,
             "tableSchema": {
                 "columns": [
                     {
@@ -131,6 +205,10 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
                         "required": true,
                         "name": "Entry_ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Scientific_Name"
                     },
                     {
                         "datatype": "string",
