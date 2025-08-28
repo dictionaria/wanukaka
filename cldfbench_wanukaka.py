@@ -17,12 +17,26 @@ def reorganize(sfm):
     return sfm
 
 
+def transform_lf(marker_and_value):
+    if marker_and_value[0] == 'lf':
+        kind, reference = marker_and_value[1].split('=')
+        assert kind.strip() in {'Phase', 'Idiom', 'Cpart'}, 'Change crossrefs in md.json'
+        return kind.strip(), reference.strip()
+    else:
+        return marker_and_value
+
+
+def crossrefs_from_lf(entry):
+    return entry.__class__(map(transform_lf, entry))
+
+
 def preprocess(entry):
     """Use this function if you need to change the contents of an entry before
     any other processing.
 
     This is run on every entry in the SFM database.
     """
+    entry = crossrefs_from_lf(entry)
     return entry
 
 

@@ -1,7 +1,5 @@
 {
-    "authors": [
-        "Allahverdi Verdizade"
-    ],
+    "authors": ["Leif Asplund", "Tomas Tagu Dodu", "Allahverdi Verdizade"],
     "language": {
         "name": "Wanukaka",
         "isocode": "wnk",
@@ -11,9 +9,21 @@
         "entry_sep": "\\lx ",
         "marker_map": {
             "ge": "de",
-            "gn": "gxx"
+            "gn": "gxx",
+            "ln": "ignoreme",
+            "le": "ignoreme"
         },
-        "entry_map": {},
+        "entry_map": {
+            "1e": "1st_Person_Exclusive",
+            "2s": "2nd_Person_Singular",
+            "3s": "3rd_Person_Singular",
+            "3p": "3rd_Person_Plural",
+            "ee": "Encyclopedic_Info_English",
+            "en": "Encyclopedic_Info_Indonesian",
+            "Phase": "Phase",
+            "Idiom": "Idiom",
+            "Cpart": "Cpart"
+        },
         "sense_map": {
             "gxx": "alt_translation1"
         },
@@ -21,10 +31,13 @@
             "fte": "Translated_Text",
             "ftn": "alt_translation1"
         },
+        "cross_references": ["Phase", "Idiom", "Cpart"],
         "metalanguages": {
             "gxx": "Indonesian"
         },
         "labels": {
+            "Encyclopedic_Info_English": "Encyclopedic Info (English)",
+            "Encyclopedic_Info_Indonesian": "Encyclopedic Info (Indonesian)"
         },
         "custom_fields": []
     }
