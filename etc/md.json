@@ -18,14 +18,14 @@
             "2s": "2nd_Person_Singular",
             "3s": "3rd_Person_Singular",
             "3p": "3rd_Person_Plural",
-            "ee": "Encyclopedic_Info_English",
-            "en": "Encyclopedic_Info_Indonesian",
             "Phase": "Phase",
             "Idiom": "Idiom",
             "Cpart": "Cpart"
         },
         "sense_map": {
-            "gxx": "alt_translation1"
+            "gxx": "alt_translation1",
+            "ee": "Encyclopedic_Info_English",
+            "en": "Encyclopedic_Info_Indonesian"
         },
         "example_map": {
             "fte": "Translated_Text",
