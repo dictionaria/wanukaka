@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "ec9d383",
+            "dc:created": "e86188c",
             "dc:title": "Repository"
         },
         {
@@ -91,10 +91,6 @@
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Cpart"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Encyclopedic_Info_English"
                     },
                     {
                         "datatype": "string",
@@ -205,6 +201,10 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
                         "required": true,
                         "name": "Entry_ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Encyclopedic_Info_English"
                     },
                     {
                         "datatype": "string",
