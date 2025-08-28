@@ -36,6 +36,9 @@ def preprocess(entry):
 
     This is run on every entry in the SFM database.
     """
+    # TODO(johannes): remove this
+    if not any(m == 'ps' for m, _ in entry):
+        entry.append(('ps', 'STUB'))
     entry = crossrefs_from_lf(entry)
     return entry
 
