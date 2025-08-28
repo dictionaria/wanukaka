@@ -24,7 +24,9 @@
         },
         "sense_map": {
             "gxx": "alt_translation1",
-            "ee": "Encyclopedic_Info_English",
+            "lt": "Literal_Meaning",
+            "ltn": "Literal_Meaning_Indonesian",
+            "ee": "Encyclopedic_Info",
             "en": "Encyclopedic_Info_Indonesian"
         },
         "example_map": {
@@ -36,7 +38,7 @@
             "gxx": "Indonesian"
         },
         "labels": {
-            "ee": "Encyclopedic Info (English)",
+            "ltn": "Literal Meaning (Indonesian)",
             "en": "Encyclopedic Info (Indonesian)"
         },
         "custom_fields": []
