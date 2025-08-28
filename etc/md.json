@@ -36,8 +36,8 @@
             "gxx": "Indonesian"
         },
         "labels": {
-            "Encyclopedic_Info_English": "Encyclopedic Info (English)",
-            "Encyclopedic_Info_Indonesian": "Encyclopedic Info (Indonesian)"
+            "ee": "Encyclopedic Info (English)",
+            "en": "Encyclopedic Info (Indonesian)"
         },
         "custom_fields": []
     }
