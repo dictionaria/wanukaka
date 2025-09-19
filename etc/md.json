@@ -8,38 +8,69 @@
     "properties": {
         "entry_sep": "\\lx ",
         "marker_map": {
-            "ge": "de",
-            "gn": "gxx",
+            "dn": "gxx",
+            "ce": "ignoreme",
+            "cn": "ignoreme",
+            "le": "ignoreme",
             "ln": "ignoreme",
-            "le": "ignoreme"
+            "mr": "ignoreme",
+            "re": "ignoreme",
+            "rn": "ignoreme"
         },
         "entry_map": {
+            "1s": "1st_Person_Singular",
             "1e": "1st_Person_Exclusive",
+            "1i": "1st_Person_Inclusive",
             "2s": "2nd_Person_Singular",
+            "2p": "2nd_Person_Plural",
             "3s": "3rd_Person_Singular",
             "3p": "3rd_Person_Plural",
-            "Phase": "Phase",
+            "ph": "Pronunciation",
+            "Caus": "Causative",
+            "Compound": "Compound",
+            "Cpart": "Counterpart",
+            "Derivation": "Derivation",
+            "Gen": "Hyperonym",
             "Idiom": "Idiom",
-            "Cpart": "Cpart"
+            "Ninst": "Instrument_Noun",
+            "Nug": "Undergoer_Noun",
+            "Part": "Meronym",
+            "Phase": "Phase",
+            "Sim": "Similar",
+            "Sound": "Sound",
+            "Spec": "Hyponym",
+            "Whole": "Holonym"
         },
         "sense_map": {
             "gxx": "alt_translation1",
             "lt": "Literal_Meaning",
+            "lte": "Literal_Meaning",
             "ltn": "Literal_Meaning_Indonesian",
             "ee": "Encyclopedic_Info",
-            "en": "Encyclopedic_Info_Indonesian"
+            "en": "Encyclopedic_Info_Indonesian",
+            "ue": "Usage",
+            "un": "Usage_Indonesian"
         },
         "example_map": {
             "fte": "Translated_Text",
-            "ftn": "alt_translation1"
+            "ftn": "alt_translation1",
+            "lte": "Literal_Meaning",
+            "ltn": "Literal_Meaning_Indonesian",
+            "nte": "Comment",
+            "ntn": "Comment_Indonesian",
+            "syref": "Synonym"
         },
-        "cross_references": ["Phase", "Idiom", "Cpart"],
+        "cross_references": [
+            "syref", "Caus", "Compound", "Cpart", "Derivation", "Gen", "Idiom",
+            "Ninst", "Nug", "Part", "Phase", "Sim", "Sound", "Spec", "Whole"
+        ],
         "metalanguages": {
             "gxx": "Indonesian"
         },
         "labels": {
+            "en": "Encyclopedic Info (Indonesian)",
             "ltn": "Literal Meaning (Indonesian)",
-            "en": "Encyclopedic Info (Indonesian)"
+            "ntn": "Comment (Indonesian)"
         },
         "custom_fields": []
     }

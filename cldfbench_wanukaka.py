@@ -1,11 +1,12 @@
-from collections import ChainMap
+from collections import ChainMap, Counter
 import pathlib
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 
 from simplepybtex.database import parse_string
-from pydictionaria.sfm_lib import Database as SFM
 from pydictionaria import sfm2cldf
+from pydictionaria.preprocess_lib import marker_fallback_sense
+from pydictionaria.sfm_lib import Database as SFM
 
 
 def reorganize(sfm):
@@ -17,11 +18,27 @@ def reorganize(sfm):
     return sfm
 
 
+KNOWN_CROSS_REFERENCES = {
+    'Caus', 'Compound', 'Cpart', 'Derivation', 'Gen', 'Idiom', 'Ninst', 'Nug',
+    'Part', 'Phase', 'Sim', 'Sound', 'Spec', 'Whole',
+}
+KNOWN_CF_TYPOS = {
+    'Derivaton': 'Derivation',
+    'part': 'Part',
+}
+
+
+def fix_crossreference_label(label):
+    label = label.strip()
+    label = KNOWN_CF_TYPOS.get(label) or label
+    assert label in KNOWN_CROSS_REFERENCES, f"Crossref '{label}' not defined in md.json"
+    return label
+
+
 def transform_lf(marker_and_value):
     if marker_and_value[0] == 'lf':
-        kind, reference = marker_and_value[1].split('=')
-        assert kind.strip() in {'Phase', 'Idiom', 'Cpart'}, 'Change crossrefs in md.json'
-        return kind.strip(), reference.strip()
+        label, reference = marker_and_value[1].split('=')
+        return fix_crossreference_label(label), reference.strip()
     else:
         return marker_and_value
 
@@ -36,10 +53,18 @@ def preprocess(entry):
 
     This is run on every entry in the SFM database.
     """
-    # TODO(johannes): remove this
-    if not any(m == 'ps' for m, _ in entry):
-        entry.append(('ps', 'STUB'))
     entry = crossrefs_from_lf(entry)
+    entry = marker_fallback_sense(entry, 'de', 'ge')
+    entry = marker_fallback_sense(entry, 'gxx', 'gn')
+
+    # check if there're multiple meaning descriptions within the same sense
+    marker_counts = Counter(m for m, _ in entry)
+    if marker_counts.get('ps', 0) < 2:
+        if marker_counts.get('sn'):
+            assert marker_counts['de'] == marker_counts['sn'] or marker_counts['de'] == marker_counts['sn'] + 1, entry
+        else:
+            assert marker_counts['de'] < 2, entry
+
     return entry
 
 
@@ -59,7 +84,6 @@ class Dataset(BaseDataset):
 
         >>> self.raw_dir.download(url, fname)
         """
-        pass
 
     def cmd_makecldf(self, args):
         """
@@ -106,7 +130,7 @@ class Dataset(BaseDataset):
         # processing
 
         with open(self.dir / 'cldf.log', 'w', encoding='utf-8') as log_file:
-            log_name = '%s.cldf' % language_id
+            log_name = f'{language_id}.cldf'
             cldf_log = sfm2cldf.make_log(log_name, log_file)
 
             entries, senses, examples, media = sfm2cldf.process_dataset(
