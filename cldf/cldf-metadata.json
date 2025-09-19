@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "138b913",
+            "dc:created": "2fc139a",
             "dc:title": "Repository"
         },
         {
@@ -27,7 +27,7 @@
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.8.19"
+            "dc:description": "3.10.18"
         },
         {
             "dc:title": "python-packages",
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 67,
+            "dc:extent": 3442,
             "tableSchema": {
                 "columns": [
                     {
@@ -77,6 +77,18 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "1st_Person_Inclusive"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "1st_Person_Singular"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "2nd_Person_Plural"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "2nd_Person_Singular"
                     },
                     {
@@ -90,7 +102,22 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
-                        "name": "Cpart"
+                        "name": "Causative"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Compound"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Counterpart"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Derivation"
                     },
                     {
                         "datatype": "string",
@@ -100,12 +127,56 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
+                        "name": "Holonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Hyperonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Hyponym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
                         "name": "Idiom"
                     },
                     {
                         "datatype": "string",
                         "separator": " ; ",
+                        "name": "Instrument_Noun"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Meronym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
                         "name": "Phase"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Pronunciation"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Similar"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Sound"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Undergoer_Noun"
                     },
                     {
                         "datatype": "string",
@@ -127,7 +198,40 @@
                     },
                     {
                         "columnReference": [
-                            "Cpart"
+                            "Causative"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Compound"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Counterpart"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Derivation"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -149,7 +253,62 @@
                     },
                     {
                         "columnReference": [
+                            "Holonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Hyperonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Hyponym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Idiom"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Instrument_Noun"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Meronym"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -168,6 +327,39 @@
                                 "ID"
                             ]
                         }
+                    },
+                    {
+                        "columnReference": [
+                            "Similar"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Sound"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Undergoer_Noun"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
                     }
                 ],
                 "primaryKey": [
@@ -178,7 +370,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 75,
+            "dc:extent": 3841,
             "tableSchema": {
                 "columns": [
                     {
@@ -204,7 +396,22 @@
                     },
                     {
                         "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Antonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
+                        "name": "Comment"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Encyclopedic_Info"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Encyclopedic_Info_Indonesian",
+                        "titles": "Encyclopedic Info (Indonesian)"
                     },
                     {
                         "datatype": "string",
@@ -221,8 +428,20 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Semantic_Domain"
+                    },
+                    {
+                        "datatype": "string",
                         "separator": " ; ",
                         "name": "Synonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Usage"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Usage_Indonesian"
                     },
                     {
                         "datatype": "string",
@@ -233,6 +452,17 @@
                     {
                         "columnReference": [
                             "Entry_ID"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Antonym"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -261,7 +491,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 25,
+            "dc:extent": 1386,
             "tableSchema": {
                 "columns": [
                     {
@@ -341,8 +571,27 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Comment_Indonesian",
+                        "titles": "Comment (Indonesian)"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Literal_Meaning"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Literal_Meaning_Indonesian",
+                        "titles": "Literal Meaning (Indonesian)"
+                    },
+                    {
+                        "datatype": "string",
                         "separator": " ; ",
                         "name": "Sense_IDs"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Synonym"
                     },
                     {
                         "datatype": "string",
@@ -378,6 +627,17 @@
                         ],
                         "reference": {
                             "resource": "senses.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Synonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
                             "columnReference": [
                                 "ID"
                             ]
