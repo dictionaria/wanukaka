@@ -30,7 +30,7 @@
             "Compound": "Compound",
             "Cpart": "Counterpart",
             "Derivation": "Derivation",
-            "Gen": "Hyperonym",
+            "Gen": "Hypernym",
             "Idiom": "Idiom",
             "Ninst": "Instrument_Noun",
             "Nug": "Undergoer_Noun",
