@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "2fc139a",
+            "dc:created": "0acdb1b",
             "dc:title": "Repository"
         },
         {
@@ -132,7 +132,7 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
-                        "name": "Hyperonym"
+                        "name": "Hypernym"
                     },
                     {
                         "datatype": "string",
@@ -264,7 +264,7 @@
                     },
                     {
                         "columnReference": [
-                            "Hyperonym"
+                            "Hypernym"
                         ],
                         "reference": {
                             "resource": "entries.csv",

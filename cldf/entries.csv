@@ -1,4 +1,4 @@
-ID,Language_ID,Headword,Part_Of_Speech,1st_Person_Exclusive,1st_Person_Inclusive,1st_Person_Singular,2nd_Person_Plural,2nd_Person_Singular,3rd_Person_Plural,3rd_Person_Singular,Causative,Compound,Counterpart,Derivation,Entry_IDs,Holonym,Hyperonym,Hyponym,Idiom,Instrument_Noun,Meronym,Phase,Pronunciation,Similar,Sound,Undergoer_Noun,Variant_Form
+ID,Language_ID,Headword,Part_Of_Speech,1st_Person_Exclusive,1st_Person_Inclusive,1st_Person_Singular,2nd_Person_Plural,2nd_Person_Singular,3rd_Person_Plural,3rd_Person_Singular,Causative,Compound,Counterpart,Derivation,Entry_IDs,Holonym,Hypernym,Hyponym,Idiom,Instrument_Noun,Meronym,Phase,Pronunciation,Similar,Sound,Undergoer_Noun,Variant_Form
 a-,wnk,a-,conj,,,,,,,,,,,,,,,,,,,,,,,,ɓaɗa ; aɗɗa
 abi,wnk,abi,part,,,,,,,,,,,,mapaqabi,,,,,,,,,,,,
 abut,wnk,abut,v,,,,,,,,,,,,,,,,,,,,,,,,

@@ -6,7 +6,7 @@ bs4==0.0.2
 cdstarcat==1.5.0
 certifi==2025.8.3
 cldfbench==1.14.2
--e git+https://github.com/dictionaria/wanukaka@2fc139a82846303ea2e1a0ad699a3242f1bc9681#egg=cldfbench_wanukaka
+-e git+https://github.com/dictionaria/wanukaka@0acdb1b9044152a31a90602e2f17ef998b6f7c57#egg=cldfbench_wanukaka
 cldfcatalog==1.6.0
 cldfzenodo==2.1.2
 clldutils==3.24.2
