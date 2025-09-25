@@ -25,7 +25,17 @@
             "2p": "2nd_Person_Plural",
             "3s": "3rd_Person_Singular",
             "3p": "3rd_Person_Plural",
-            "ph": "Pronunciation",
+            "ph": "Pronunciation"
+        },
+        "sense_map": {
+            "gxx": "alt_translation1",
+            "lt": "Literal_Meaning",
+            "lte": "Literal_Meaning",
+            "ltn": "Literal_Meaning_Indonesian",
+            "ee": "Encyclopedic_Info",
+            "en": "Encyclopedic_Info_Indonesian",
+            "ue": "Usage",
+            "un": "Usage_Indonesian",
             "Caus": "Causative",
             "Compound": "Compound",
             "Cpart": "Counterpart",
@@ -42,16 +52,6 @@
             "Sound": "Sound",
             "Spec": "Hyponym",
             "Whole": "Holonym"
-        },
-        "sense_map": {
-            "gxx": "alt_translation1",
-            "lt": "Literal_Meaning",
-            "lte": "Literal_Meaning",
-            "ltn": "Literal_Meaning_Indonesian",
-            "ee": "Encyclopedic_Info",
-            "en": "Encyclopedic_Info_Indonesian",
-            "ue": "Usage",
-            "un": "Usage_Indonesian"
         },
         "example_map": {
             "fte": "Translated_Text",
@@ -80,4 +80,3 @@
         "custom_fields": []
     }
 }
-
