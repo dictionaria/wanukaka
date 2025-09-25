@@ -82,7 +82,7 @@
 \ltn kedondong hutan - |fv{alaku} di padang
 \lte forest plum tree - |fv{alaku} in the field
 \ftn objek yang menggiurkan (tergiur pada gadis cantik; atau harta benda)
-\fte an enticing object (tempted by a beautiful girl or by possessions) 
+\fte an enticing object (tempted by a beautiful girl or by possessions)
 
 \ref EX0017
 \tx apar karbau
@@ -97,7 +97,7 @@
 \ref EX0022
 \tx aru tana
 \ftn periuk tanah
-\fte clay pot; earthware
+\fte clay pot; earthenware
 
 \ref EX0023
 \tx aru ɓihi
@@ -120,19 +120,11 @@
 \fte fat from beneath the pig’s skin
 
 \ref EX0029
-\tx hi keiku ana lalu
+\tx hi keiku ana lalu - hi huhu ana meaɗu
+\lte the one who is the tail of an orphan – the one who is the breast of an orphan
+\ltn saya sungguh seekor yatim - saya sungguh sebuah dada yatim
 \ftn saya sungguh anak yatim
 \fte I am truly an orphan
-
-\ref EX0030
-\tx hi huhu ana meaɗu
-\ftn saya benar-benar anak piatu
-\fte I am truly a fatherless child
-
-\ref EX0031
-\tx ahu ɗaggu nanya
-\ftn anjing kesayangan yang selalu bersama dengannya
-\fte his/her beloved dog that is always with him/her
 
 \ref EX0032
 \tx ou anu
@@ -150,9 +142,9 @@
 \fte soaked wet from being rained on
 
 \ref EX0035
-\tx na baha maletak ana hungu urang
-\ftn dia basah kuyup karena terkena air hujan
-\fte he/she is soaked wet from the rain
+\tx Na baha maletak ana hungu urang.
+\ftn Dia basah kuyup karena terkena air hujan.
+\fte S/he is soaked wet from the rain.
 
 \ref EX0036
 \tx tou ihi ɓahang
@@ -164,14 +156,14 @@
 \ftn menumbuk padi dalam lesung.
 \fte to pound rice in a mortar
 
-\ref EX0038 
+\ref EX0038
 \tx yanaga aku hakola pa ɗugu, ɓakala pagawi ĵela wa
 \ftn jika dahulu saya bersekolah, sebenarnya saya juga bisa jadi pegawai negeri
 \fte if I had gone to school, I could have become a civil servant too
 
 \ref EX0039
 \tx ihi ɓakul magoqu
-\ftn badan besar tapi lembek tak kuat 
+\ftn badan besar tapi lembek tak kuat
 \fte big-bodied but weak and flabby
 
 \ref EX0040
@@ -200,12 +192,12 @@
 \fte he/she carries their child on their lap
 
 \ref EX0046
-\tx ɓanit wiki bolu da a haga nya na pa kerra da
-\ftn kita berkomitmen bersama-sama untuk melaksanakan program kerja kita.
-\fte we commit together to carrying out our work program
+\tx Ɓanit wiki bolu da a haga nya na pa kerra da.
+\ftn Kita berkomitmen bersama-sama untuk melaksanakan program kerja kita.
+\fte We commit together to carrying out our work.
 
 \ref EX0047
-\tx tou baniwaqu
+\tx tou bani waqu
 \ftn orang brutal; orang yang cepat emosional
 \fte a violent person; someone quick-tempered
 
@@ -235,25 +227,23 @@
 \fte The sky is clear and cloudless.
 
 \ref EX0053
-\tx tou ɓarung at
-\ft orang pemberani (nekat) meski menghadapi resiko (mis. orang tetap pergi melaut padahal laut berombak besar dan angin bertiup kencang.)
+\tx tou ɓarung ati
+\ftn orang pemberani (nekat) meski menghadapi resiko (mis. orang tetap pergi melaut padahal laut berombak besar dan angin bertiup kencang.)
+\fte a brave/reckless person (e.g. someone still goes out to sea even though the waves are high and the wind is blowing hard.)
 
 \ref EX0055
-\tx ga hi mu ɓatang wiki mu ta
-haga
-\ft mengapa kamu pasang dirimu
-(berada) di depan (mis. luka kena
-lemparan kayu di pahola karena yang
-bersangkutan berdiri di depan
-penonton)
+\tx Ga hi mu ɓatang wiki mu ta haga?
+\ftn mengapa kamu pasang dirimu (berada) di depan (mis. luka kena lemparan kayu di pahola karena yang bersangkutan berdiri di depan penonton)
+\fte Why did you position yourself at the front? (e.g. when someone got injured by a thrown wodden javelin at a pahola because standing in front of the spectators)
 
 \ref EX0056
 \tx bara ana wini-ana moni
 \ft hubungan sebagai bersaudara antara putera dan puteri, baik untuk yang bersaudara kandung maupun bagi mereka yang status urutan generasinya dalam kesatuan kampung atau kabihu; antara putera dan puteri yang statusnya bersaudara sangat tabu untuk berbicara jorok
 
 \ref EX0057
-\tx bara ina/ bara ama
-\ft hubungan antara pihak ibu/bapak dengan pihak anak-anak
+\tx bara ina - bara ama
+\ftn hubungan antara pihak ibu/bapak dengan pihak anak-anak
+\fte the relation between parents and children; parenthood
 
 \ref EX0058
 \tx bara ɓalu ɗa
@@ -262,47 +252,60 @@ penonton)
 \ref EX0059
 \tx da bara ma ɗa
 \ft mereka sangat tabu untuk berbicara ‘jorok’ apalagi berselingkuh dengan
-‘bara ina/bara ama’ dan ‘bara damang’
+|fv{bara ina/bara ama} dan |fv{bara damang}
+
+\ref EX1208
+\tx baya ka
+\ftn di mana?
+\fte where is it?
 
 \ref EX0060
 \tx da bara ma ɗa
-\ft bagi mereka sangat tabu untuk berbicara ‘jorok’ apalagi berselingkuh dengan ‘bara ina/bara ama’ dan ‘bara damang’. Jika terjadi pelanggaran dalam tata hubungan sosial tersebut, maka salah satu konsekuensinya adalah: 1) ‘pahela kanyala’ – membayar denda berupa hewan dan materi lainnya 2) mengadakan ‘heaku’ – upacara adat untuk penyucian diri dan pemulihan hubungan keluarga yang rusak (lihat: ‘heaku’) 3) mangadakan upacara ‘habaling panuang’ - untuk meresmikan status hubungan antara seorang wanita dengan seorang laki-laki untuk menjadi suami-isteri sah.
+\ftn bagi mereka sangat tabu untuk berbicara ‘jorok’ apalagi berselingkuh dengan |fv{bara ina/bara ama} dan |fv{bara damang}.
+\fte For them it is very taboo to speak “dirty,” let alone to have an affair with |fv{bara ina/bara ama} or |fv{bara damang}.
 
 \ref EX0061
-\tx da baɗik hingu mu amu angu
-\ft tidak lama (cepat sekali) kamu makan
+\tx Da baɗik hingu mu amu angu.
+\ftn Tidak lama (cepat sekali) kamu makan.
+\fte You didn't take long to eat.
 
 \ref EX0062
-\tx ĵaĵi beabu nanya
-\ft dia seperti domba yang bodoh
+\tx Ĵaĵi beabu nanya.
+\ftn Dia seperti domba yang bodoh.
+\fte He is like a stupid sheep.
 
 \ref EX0063
 \tx kahuɗi-ɓagi
-\ft parang yang diselip-gantungkan di bagian pinggang
+\ftn parang yang diselip-gantungkan di bagian pinggang
+\fte a machete tucked and hung at the waist
 
 \ref EX0064
 \tx li pa ha ɓeara
-\ft pergi berperang dan menjarah harta benda di suatu tempat
+\ftn pergi berperang dan menjarah harta benda di suatu tempat
+\fte to go to war and plunder property in a certain place
 
 \ref EX0065
-\tx ga himu pa ɓeatu ya
-\ft mengapa kamu mempermalukan dia
+\tx ga himu paɓeatu ya
+\ftn mengapa kamu mempermalukan dia
+\fte why did you embarrass him/her (or made him/her feel shy)
 
 \ref EX0066
 \tx ɓei karbau kaweaɗa
-\ft kerbau betina tua
+\ftn kerbau betina tua
+\fte an old buffalo female
 
 \ref EX0067
 \tx ka ɓei watu tuku
-\ft batu berbentuk pelat bulat, sebuah peralatan meniti untuk membuat tepung bahan pangan
+\ftn batu berbentuk pelat bulat, sebuah peralatan meniti untuk membuat tepung bahan pangan
 \fte a round, flat stone used as a grinding tool to make flour
 
 \ref EX0068
 \tx ɓeqir kabu
-\ft perut buncit
+\ftn perut buncit
+\fte bloated stomach
 
 \ref EX0069
-\tx ɓejar ya na lara tunu 
+\tx ɓejar ya na lara tunu
 \ft berdiskusi/musyawarah tentang penyelenggaraan pesta
 
 \ref EX0070
@@ -315,59 +318,73 @@ penonton)
 
 \ref EX0073
 \tx na biɗah na awang
-\ft langit cerah (tak ada awan tanda akan hujan datang)
+\ftn langit cerah (tak ada awan tanda akan hujan datang)
+\fte clear sky (no clouds as a sign of rain coming)
 
 \ref EX0074
 \tx na tana mara na biɗah
-\ft daratan tampak masih jauh (saat berada di tengah laut)
+\ftn daratan tampak masih jauh (saat berada di tengah laut)
+\fte the land still looks far away (when at sea)
 
 \ref EX0076
 \tx ai biĵuk
-\ft kayu berbatang lentur, elastis (tidak mudah patah)
+\ftn kayu berbatang lentur, elastis (tidak mudah patah)
+\fte wood with a flexible, elastic stem (not easily broken)
 
 \ref EX0077
 \tx ɓada mataba
-\ft hewan liar
+\ftn hewan liar
+\fte wild animal
 
-\ref EX0078i
-\tx ahu bagga
-\ft anjing menggonggong
+\ref EX0409
+\tx Ahu bagga.
+\ftn Anjing menggonggong.
+\fte The dog is barking.
 
 \ref EX0078
 \tx tou bilih ihi ya
-\ft orang berbadan langsing
+\ftn orang berbadan langsing
+\fte a person with slim body
 
 \ref EX0079
 \tx ha ɓinang regi
-\ft sehelai dari (dua bagian) selembar kain
+\ftn sehelai dari (dua bagian) selembar kain
+\fte one piece of cloth (from a sheet divided into two parts)
 
 \ref EX0080
 \tx ha ɓinang na kahibu
-\ft sebagian areal dari lahan sebuah kebun
+\ftn sebagian areal dari lahan sebuah kebun
+\fte part of the area of ​​a garden
 
 \ref EX0081
 \tx tou ha ɓinang ya
-\ft orang pandai, pintar
+\ftn orang pandai, pintar
+\fte a knowledgeable, smart person
 
 \ref EX0082
 \tx wawi ha patung ɓitang
 \ft babi yang beratnya cukup dipikul oleh empat orang
+\fte a pig heavy enough to be carried by four people
 
 \ref EX0083
 \tx pari hupu ɓitang
-\ft lumbung padi berisi penuh
+\ftn lumbung padi berisi penuh
+\fte a rice barn filled to capacity
 
 \ref EX0084
-\tx ali ha ɓitta angu rou gu nya
-\ft saya makan daging terlampau banyak (sehingga perut sakit)
+\tx Ali ha ɓitta angu rou gu nya.
+\ftn Saya makan daging terlampau banyak (sehingga perut sakit).
+\fte I've had too much meat.
 
 \ref EX0085
-\tx ku kena haɓitta nya jura
-\ft saya tinju dia sangat keras
+\tx Ku kena haɓitta nya jura.
+\ftn Saya tinju dia sangat keras.
+\fte I've punched him hard.
 
 \ref EX0086
-\tx na haɓitta nya aqa
-\ft dia mendapat bahasa dengan kata-kata kasar
+\tx Na haɓitta nya aqa.
+\ftn Dia mendapat bahasa dengan kata-kata kasar.
+\fte He was spoken to in very rude words.
 
 \ref EX0087
 \tx tou ɓoagang
@@ -389,7 +406,7 @@ penonton)
 \ftn Disampaikan dalam rangka meminta pertanggungjawaban kepada pihak pria pelaku dalam suatu forum kedua pihak keluarga
 
 
-\ref EX0090i
+\ref EX0444
 \tx ɗuki nada ɓoara ɓakul ta pingi ai padak – toama nada ahu ɓakul ta puhi malung
 \ltn anjing besar telah tiba di pohon kayu pendek- kera besar telah ada pada petang hari/malam
 \lte the big dog has arrived at the short tree – the great ape is present in the evening/night
@@ -402,7 +419,8 @@ penonton)
 
 \ref EX0092
 \tx laru jara bobal
-\ft utasan tali kuda yang besar
+\ftn utasan tali kuda yang besar
+\fte thick rope for a horse
 
 \ref EX0093
 \tx tadula piaku ɓoati - mawu piaku rerih
@@ -501,17 +519,18 @@ penonton)
 \ft perahu itu terlihat masih sangat jauh di sana (di laut samudera)
 
 \ref EX0118
-\tx ɗa hapoati na ɗa buɗɗa ka
-\ft hewan kekayaannya sudah habis
+\tx Ɗa hapoati na ɗa buɗɗa ka.
+\ftn Hewan kekayaannya sudah habis.
+\fte He has no cattle left.
 
-\ref EX0119
-\tx ɗa laɗi ta kahibu na pa buɗɗa haka wawi omang
-\ft jagung di kebun sudah habis dimakan oleh babi hutan
+\tx Ɗa laɗi ta kahibu na pa buɗɗa haka wawi omang.
+\ftn Jagung di kebun sudah habis dimakan oleh babi hutan
+\fte The corn in the small farmland has been all eaten by the wild boars.
 
 \ref EX0120
 \tx rou pa ɓuɗu
-\ft daging yang disimpan dengan cara
-diperam
+\ftn daging yang disimpan dengan cara diperam
+\fte fermented meat
 
 \ref EX0122
 \tx ɓuhi einya
@@ -539,7 +558,8 @@ diperam
 
 \ref EX0128
 \tx danna ɓukar ya na pahaga na
-\ft dia tak dapat memecahkan masalah yang dihadapinya
+\ftn dia tak dapat memecahkan masalah yang dihadapinya
+\fte he cannot solve the issues he faces
 
 \ref EX0129
 \tx bukhawu kaɗiawur
@@ -553,30 +573,39 @@ diperam
 \tx nyou buki
 \ft tanaman kelapa yang mati umur muda
 
-\ref EX0131i
+\ref EX0154
 \tx manu ɓukut
-\ft ayam yang mengerami telurnya
+\ftn ayam yang mengerami telurnya
+\fte a chicken that sits on eggs
 
-\ref EX0131f
+\ref EX0260
 \tx ɓukutung nanya ta uma
-\ft tidak keluar dari lingkungan rumahnya
+\ftn tidak keluar dari lingkungan rumahnya
+\fte S/he doesn't rarely leaves home
 
-\ref EX0131g
+\ref EX0294
+\tx Ɗeki hakuɗu a ouhu.
+\ftn Ambil nasi sedikit saja.
+\fte Take just a little rice.
+
+\ref EX0273
 \tx pou bukut rou
-\ft pohon mangga yang rindang daunnya
+\ftn pohon mangga yang rindang daunnya
+\fte a mango tree with dense foliage
 
-\ref EX0131h
+\ref EX0347
 \tx ɓuring wei laɗi
-\ft menyirami air pada tanaman jagung
+\ftn menyirami air pada tanaman jagung
+\fte to water corn plants
 
-\ref EX0131j
+\ref EX0119
 \tx baɗi duka
-\ft sudah habis
+\fte already finished/no more
+\ftn sudah habis
 
 \ref EX0132
 \tx pa ɗadang
-\ft sesuatu benda yang diangkat atau
-dibawa
+\ft sesuatu benda yang diangkat atau dibawa
 
 \ref EX0133
 \tx pingi nyou daɗak
@@ -584,46 +613,55 @@ dibawa
 
 \ref EX0134
 \tx pingi ai daɗak - toma nada ɓoara ɓakul ta kapeta puhimalung
-\ft tamu terhormat datang tiba-tiba pada waktu malam hari sehingga tuan rumah menjadi panik dan repot untuk melayani makanannya 
+\ft tamu terhormat datang tiba-tiba pada waktu malam hari sehingga tuan rumah menjadi panik dan repot untuk melayani makanannya
 
 \ref EX0135
 \tx ɗagit ɗuki ya ka, na marani ka na Pahiwi
 \ft tak lama lagi kita tiba, jaraknya ke Pahiwi (tempat berlabuh) sudah dekat
 
-\ref EX0135a
+\ref EX0121
 \tx ɗagit wehang nanya na riɗung
 \ft malam sudah mendekati waktu siangnya
 
 \ref EX0136
 \tx na karbau
-\ft seekor kerbau
+\ftn seekor kerbau
+\fte the buffalo
 
 \ref EX0137
 \tx na pari ta lepit
-\ft padi di lumbung
+\ftn padi di lumbung
+\fte the rice in the granary
 
 \ref EX0138
 \tx na pa wigu gu
-\ft yang saya katakan padamu
+\ftn yang saya katakan padamu
+\fte as I told you
 
 \ref EX0139
 \tx na regi na pa ɗeki na
-\ft selembar kain yang dia ambil
+\ftn selembar kain yang dia ambil
+\fte a piece of cloth that he took
+
 \ref EX0140
 \tx ɗa karbau ta galu
 \ft sejumlah ekor kerbau di kandang
+\fte the buffaloes in the enclosure
 
 \ref EX0141
 \tx ɗa pari ta lepit
-\ft padi dalam sejumlah lumbung
+\ftn padi dalam sejumlah lumbung
+\fte the rice in the granaries
 
 \ref EX0142
 \tx ɗa pa wigu gu
-\ft sejumlah hal yang saya katakan padamu
+\ftn sejumlah hal yang saya katakan padamu
+\fte the things that I told you
 
 \ref EX0143
 \tx ɗa regi ɗa pa ɗeki na
-\ft sejumlah kain yang dia ambil
+\ftn sejumlah kain yang dia ambil
+\fte the pieces of cloth that he took
 
 \ref EX0144
 \tx ɗebak nya na wua marou ta mahing
@@ -696,8 +734,9 @@ dibawa
 \ft mengapa kamu halangi ranting kayu di jalan saya
 
 \ref EX0162
-\tx ga himmu ɗiba ga kadapu wa ta katoanga li gu
-\ft mengapa kamu tutup batang kayu lorong yang saya lalui
+\tx Ga himmu ɗiba ga kadapu wa ta katoanga li gu?
+\ftn Mengapa kamu tutup batang kayu lorong yang saya lalui?
+\fte Why did you block the log bridge I was crossing?
 
 \ref EX0163
 \tx hiɗu ɗalu/ng
@@ -712,7 +751,7 @@ dibawa
 \ft mengambil dengan cara meraba-raba pinang kering di tempat penyimpanannya
 
 \ref EX0166
-\tx ‘na buat a kerra nya wiɗa’, ‘mai ka ɗana nya iata’ 
+\tx ‘na buat a kerra nya wiɗa’, ‘mai ka ɗana nya iata’
 \ft mereka katakan berat untuk dikerjakan, tapi marilah kita yang mengerjakannya
 
 \ref EX0167
@@ -736,7 +775,7 @@ dibawa
 \ft pangkas cabang pohon kayu
 
 \ref EX0172
-\tx ɗarih kerang 
+\tx ɗarih kerang
 \ft kuat kerja
 
 \ref EX0173
@@ -761,7 +800,8 @@ dibawa
 
 \ref EX0178
 \tx hawolu tama deingu ya
-\ft tradisi budaya warisan sejak dahulu kala
+\ftn tradisi budaya warisan sejak dahulu kala
+\fte tradition passed down since ancient times
 
 \ref EX0179
 \tx ɗijak ja ɗa pari ta lepit ta maraɗa
@@ -782,9 +822,9 @@ dibawa
 \fte Has he already find this out, does he already know this?
 
 \ref EX0183
-\tx Ku paɗimu nyaka. 
+\tx Ku paɗimu nyaka.
 \ftn Saya sudah memberitahukannya.
-\fte I've already let him know. 
+\fte I've already let him know.
 
 \ref EX0184
 \tx ɗimu yaka nama keɗu nya na karbau
@@ -812,11 +852,14 @@ dibawa
 
 \ref EX0190
 \tx dodung pari
-\ft injak padi untuk memisahkan gabah dari batangnya
+\ftn injak padi untuk memisahkan gabah dari batangnya
+\fte to tread on rice stalks to separate the grains from the stalk
 
 \ref EX0191
-\tx jili
-\ft injak padi untuk memisahkan gabah dari batangnya
+\tx ĵili pari
+\ftn injak padi untuk mendapatkan gabah
+\fte to trample rice stalks to obtain the grain
+
 
 \ref EX0192
 \tx karagga lima ɗoɗuk
@@ -844,14 +887,14 @@ dibawa
 \ftn dibiarkan menetes atau menguap airnya
 \fte left to drip or for its water to evaporate
 
-\ref EX0198
 \tx regi ɗoku-ɗeata
+\ref EX0198
 \ftn kain selimut yang diselempangkan di bagian pundak laki-laki
 \fte blanket cloth draped over a man’s shoulders
 
 \ref EX0199
 \tx togulu ma wara na nyaka - leti ma kadoku na nyaka
-\ltn dia telah meraih tebing tanah – dia telah berada di daratan kering. 
+\ltn dia telah meraih tebing tanah – dia telah berada di daratan kering.
 \lte he has grasped the earthen cliff – he has reached dry land
 \ftn dia telah sembuh dari penderitaan sakit yang parah (|fv{kapiala})
 \fte he has recovered from a serious illness (|fv{kapiala})
@@ -863,7 +906,6 @@ dibawa
 \ltn padi jatuh hijau - pinang patah ke atas
 \ftn orang yang meninggal pada usia relatif muda
 \fte to die young
-
 
 \ref EX0200
 \tx maɗolu
@@ -879,11 +921,13 @@ dibawa
 
 \ref EX0203
 \tx ɗora nya kapu ta papu na
-\ft torehkan/tempelkan kapur di pipinya
+\ftn torehkan/tempelkan kapur di pipinya
+\fte apply lime on the (inside of the) cheek (so that it reacts chemically with the areca nut)
 
 \ref EX0204
 \tx Menyegang dorik memaya hi pahola
-\ft ikut pasola sudah pasti ada resiko untuk mendapat sakit
+\ftn Ikut pasola sudah pasti ada resiko untuk mendapat sakit.
+\fte Participating in pasola surely means the risk of being hurt.
 
 \ref EX0205
 \tx ana halaku doring manyegang angu nanya
@@ -988,8 +1032,9 @@ malam hari
 \ft mengapa kamu ragu-ragu melangkah jalanmu, kamu jalanlah sekarang
 
 \ref EX0229
-\tx ɗuɗulu nya api na mapu ta kahibu
-\ft bakarlah semak di kebun
+\tx Ɗuɗulu nya api na mapu ta kahibu!
+\ftn Bakarlah semak di kebun!
+\fte Burn the thicket in the small farmland!
 
 \ref EX0230
 \tx ɗuɗulu ja na wawi ta kahibu
@@ -1017,10 +1062,6 @@ malam hari
 \ftn pria yang mengawini isteri dari saudaranya yang telah meninggal
 \fte a man who married the wife of his deceased brother
 
-\ref EX0237
-\tx loada pari - rahung tiqu
-\ftn menopang tanaman padi dan tanaman tebu dengan uluran tali agar tak rebah
-\fte propping up rice and sugarcane with tied cords so they do not fall over
 
 \ref EX0238
 \tx egi ati
@@ -1061,6 +1102,7 @@ malam hari
 \tx eina kakoba
 \ftn payung dari bahan pangkal pelepah daun pinang
 \fte umbrella made from the base of an areca frond
+\nq is it kakoba or kakobak?
 
 \ref EX0246
 \tx Eingu karbau na
@@ -1147,17 +1189,17 @@ malam hari
 \ftn orang yang mempunyai rasa sopan-santun
 \fte a person who has a sense of politeness
 
-\ref EX0261i
+\ref EX0355
 \tx haɓina regi
 \ftn sehelai kain dari dua bagian selembar kain
 \fte one piece of cloth from two parts of a sheet
 
-\ref EX0262i
+\ref EX0356
 \tx ɗaɗi na haɓina mangu na riɗung
 \ftn malam belum ada tanda terang/siang
 \fte the night shows no sign of dawn yet
 
-\ref EX0263i
+\ref EX0384
 \tx tou haɓinang
 \ftn orang mengerti; orang yang pintar menyelesaikan masalah
 \fte a person who understands; a clever person who solves problems
@@ -1308,16 +1350,6 @@ malam hari
 \ftn medan jalannya mendaki (naik)
 \fte the path goes uphill
 
-\ref EX0296
-\tx halaku kaburung
-\ftn medan jalannya menurun
-\fte the path goes downhill
-
-\ref EX0297
-\tx halangoaɗa
-\ftn marah; emosi
-\fte angry; emotional
-
 \ref EX0298
 \tx ouhu mami halata
 \ftn nasi masaknya kasar (tidak lembut)
@@ -1348,63 +1380,63 @@ malam hari
 \ftn menyerahkan diri kepada orang yang lebih tinggi kedudukannya dalam kampung, dengan memberikan suatu pemberian kecil
 \fte to submit to a person of superior rank within one's own village, by giving a small gift
 \lte Place a mantle on mother's skin – Put a head-cloth on father's head
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0304
 \tx ina papalohung – ama papatamang
 \ltn ibu yang memberi sesuatu – bapak yang menerima sesuatu
 \lte mother who gives things out – father who takes things in
 \fte to have the right to dispose of and accept property on behalf of the group; to have the authority over property of the family.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0305
 \tx Na-ma pakang-waingu karabau ma-bani – Na-ma pahudu-waingu jara ma-hawadd
 \ltn Dia yang menjinakkan kerbau liar – Dia yang melatih kuda liar yang bersemangat
 \lte He who tames the wild buffalo – He who breaks the spirited horse
 \fte A ritual expression designating the highest-ranking member of the clan, who has the right to represent all members in dealings with outsiders.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0306
 \tx katikuku ɗingu na penangu – karuquku ɗingu na wei ta pajalu
 \ltn berderitnya papan lantai – berpancarnya air dalam tempayan
 \lte squeaking of the floor slats – splashing of water in the water jar
 \fte the consummation of a marriage.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0307
 \tx taqu rou kabukilu – kakoba tipi tana
 \ltn [Makan dari] piring daun |fv{kabukilu} – Menampi [butiran] tanah dengan sekam kakoba
 \lte [Eating from] plates of kabukilu leaf – Winnowing [grains of] earth with a kakoba husk
 \fte being below the age of legal responsibility (often cited to excuse adolescent sexual relations).
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0308
 \tx Kottu-ya na api – Heriku na ikit
 \ltn Asap naik dari api – Elang berputar di atas
 \lte Smoke is curling from the fire – Hawks are circling above
 \fte gathering of people foto reach an agreement
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0309
 \tx Ngodu-nya mabokulu ta lenang – Madidi-nya mangoma ta uma
 \ltn Orang tua laki-laki duduk di beranda – Orang tua perempuan duduk di rumah
 \lte Old men sitting on the veranda – Old women sitting in the house
 \fte elders assembled as witnesses to an agreement
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0310
 \tx Angu wihi kamemi – Angu wihi ahu
 \ltn Makan daging kambing – Makan daging anjing
 \lte Eating goat meat – Eating dog meat
 \fte A ritual couplet referring to the shared meal that seals an agreement.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0311
 \tx Haniri baku wawa – Led wei ma-joruku
 \ltn Menapaki jalur sempit di tebing – Melangkah di tepi licin air terjun
 \lte Traversing a narrow ledge on a cliff face – Stepping along the slippery edge of a waterfall
 \fte A ritual couplet used to warn that someone is close to overstepping proper behaviour and risks damaging their reputation if they persist.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0312
 \tx Maturu-na-nya-ka na tapu – Kadenga-na-nya-ka na api
@@ -1412,7 +1444,7 @@ malam hari
 \lte He is lying on the mat – He has his back to the fire
 \fte to be seriously ill
 \syref EX0346
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0346
 \tx maturu nya tapu – ɗirunya na api
@@ -1424,7 +1456,7 @@ malam hari
 \tx hidu-bakul-na-nya-ka
 \fte he is seriously ill
 \ftn dia sakit parah
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0314
 \tx Korahu kataraku – Ladihu palibangu
@@ -1432,70 +1464,78 @@ malam hari
 \lte The rat-tat-tat of sand – The cross-legged pandanus
 \ftn pantai
 \fte beach
-\source Mitch 1988
+\source Mitchell 1988
+
+\ref EX0095
+\tx ibu wei leli, ihu wei rewa
+\ltn mandi air gelang, mandi air manik-manik
+\lte to bathe in ivory bracelets, to bathe in beads
+\ftn membayar mas kawin yang tinggi untuk mempelai perempuan yang statusnya lebih tinggi daripada mempelai laki-laki
+\fte to pay a high bride-price for a bride that has a higher status than the groom
+\source Gunawan
 
 \ref EX0315
 \tx Gaga bohi bata – Gela tena bera
 \ltn Terkejut ketika dayung patah – Takut ketika lambung perahu retak
 \lte Startled as the oar snaps – Scared as the hull cracks open
 \fte to fear for one's life
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0316
 \tx ĵami ahu – Gowa wawi
 \ltn Tepuk anjing – Garuk babi
 \lte Pat the dog – Scratch the pig
 \fte to persuade by flattery.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0317
 \tx Agalu na wunitu mabela – Lapa-lodu mati-na na wunit na wunitu Mabela
 \ltn Ara (agalu) memeluk beringin di Mabela – Sampai beringin mati dalam pelukannya beringin di Mabela
 \lte A strangling fig embracing a banyan tree at Mabela – Until the banyan dies in its embrace the banyan at Mabela
 \fte A noblewoman who chose to accept humiliation and ruin in order to live with her lower-class lover.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0318
 \tx Koluru kaboku libbu ranni – Lapa-lodu wou-na na kaboku – Na kaboku libbu ranni
 \ltn Ikan terjerat pada akar-akar rumpun bakau – Sampai ikan membusuk dalam jeratannya – Ikan di rumpun bakau
 \lte A fish entangled in the roots of a mangrove clump – Until the fish stinks in its entanglement – The fish in the mangrove clump
 \fte entrapment and decay; conventionally interpreted as strong love
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0319
 \tx Potiru pajengang na uli tena lajang – Wigiru habaling na ngorajara rara
 \ltn Memutar kemudi perahu panjang – Menarik hidung kuda merah
 \lte Swing around the rudder of the long canoe – Pull about the nose of the red horse
 \fte to turn around, to change direction, to change one’s mind.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0320
 \tx Duking keka nalu – Tumang raa ritta
 \ltn Sampai ke tenggeran kayu nalu – Datang ke palungan kayu ritta
 \lte Reach the perch of nalu wood – Come to the feeding-trough of ritta wood
 \fte to recover from delirium to clear consciousness, to recover from illness.
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0321
 \tx Tadulla dapa-hepangu – Karaja dapa-heilangu
 \ltn Puncak gunung yang tak tergoyahkan – Gelang lengan yang tak pernah dilepas
 \lte Mountain peak unmovable – Armband never taken off
 \fte death, dying
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0322
 \tx Tilu kobu moru – Woya lai karara
 \ltn Telur cicak hijau – Buaya kemerahan di arus sungai
 \lte Eggs of the green gecko – Crocodile reddish in the current
 \fte semacam segala sihir
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0323
 \tx karei wei – karei ohu
 \ltn meminta air – meminta nasi masak
 \lte to ask for water – to ask for cooked rice
 \fte to ask for a wife, to ask for a woman's hand
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX0324
 \tx li pa hangeri ta uma tou dapa barada
@@ -1604,6 +1644,8 @@ malam hari
 
 \ref EX0348
 \tx togulu ta mara – leti ma kadoku
+\ltn pijak tanah tak terendam air - pijak bukit kering
+\lte step on unflooded ground - step on dry ground
 \ftn sembuh dari |fv{kapiala}
 \fte recovery from a serious illness (kapiala)
 
@@ -1614,8 +1656,10 @@ malam hari
 
 \ref EX0350
 \tx ɓupu wala – moana wua
+\lte flower broke loose from the tree - a fruit fell to the ground
+\ltn bungga terlepas - buah terjatuh
 \ftn kematian bayi baru lahir
-\ftn the death of a newborn infant
+\fte the death of a newborn
 
 \ref EX0351
 \tx pari juaru moru – winu bata ɗeata
@@ -1639,17 +1683,24 @@ malam hari
 
 \ref EX0358
 \tx loku haleɗak
-\ft sungai berair dangkal
+\ftn sungai berair dangkal
+\fte a shallow river
 
-\ref EX0358i
+\ref EX0402
 \tx loku maĵalung
-\ft sungai berair dalam
+\ftn sungai berair dalam
+\fte a deep river
+
 \ref EX0359
 \tx haleĵa nya na loku
-\ft mengukur kedalam air sungai
+\ftn mengukur kedalam air sungai
+\fte to measure the depth of the river
+
 \ref EX0360
 \tx tuturu ya na pa wuku ati na
-\ft tanyakan maksud/tujuannya
+\ftn tanyakan maksud/tujuannya
+\fte ask about the purpose/intention
+
 \ref EX0361
 \tx tou halabali
 \ftn orang dungu
@@ -1725,12 +1776,12 @@ malam hari
 \ftn babi yang beratnya dapat dipikul oleh delapan orang
 \fte a pig heavy enough to be carried by eight people
 
-\ref EX0376i
+\ref EX0445
 \tx tou hawarit ihi
 \ftn orang yang badannya bersemangat
 \fte a person whose body is full of energy
 
-\ref EX0377i
+\ref EX0450
 \tx hawawa na ihi na na karbau
 \ftn kondisi badannya kerbau berkurang
 \fte the buffalo’s body condition has deteriorated, the buffalo is losing weight
@@ -1740,7 +1791,7 @@ malam hari
 \ftn tenaga pukulan tinjunya kuat
 \fte his punch is strong
 
-\ref EX0379i
+\ref EX0514
 \tx hawita luqai
 \ftn mengukus tepung ubi kayu
 \fte to steam cassava flour
@@ -1755,7 +1806,7 @@ malam hari
 \ftn memanggil anjing
 \fte to call a dog
 
-\ref EX0382i
+\ref EX0684
 \tx na loagi na na hawunal
 \ftn rambutnya berdiri acak (tak rapih)
 \fte his hair stood up messily
@@ -1775,22 +1826,22 @@ malam hari
 \ftn itu kutukannya
 \fte that is his curse
 
-\ref EX0378i
+\ref EX0527
 \tx haliwit nyou
 \ftn empat buah kelapa
 \fte four coconuts
 
 \ref EX0379
-\tx haliwit laɗi
+\tx  laɗihaliwit
 \ftn empat tongkol jagung
 \fte four corncobs
 
-\ref EX0380i
+\ref EX0550
 \tx haloɗi ya na kahanga na ai
 \ftn potong bagian cabang dari batang kayu
 \fte cut off a branch from the tree trunk
 
-\ref EX0381i
+\ref EX0725
 \tx halugi ya na tapu
 \ftn menggulungkan tikar
 \fte to roll up a mat
@@ -1800,7 +1851,7 @@ malam hari
 \ftn kulit ular yang sudah terkelupas
 \fte the molted skin of a snake
 
-\ref EX0383i
+\ref EX0789
 \tx li paɗeki hamangu na nama majurang ta pahola laboya
 \ftn roh manusia yang dipanggil dalam pesta pasola
 \fte the spirit of a human summoned in the pasola festival
@@ -1841,9 +1892,14 @@ malam hari
 \fte a piece of betel stalk
 
 \ref EX0392
-\tx haɗira nanya na kabu gu
-\ftn saya tak makan, perutku rasa tak mau menerima makanan
-\fte I did not eat, my stomach refused to take in food
+\tx daku amang, haɗira nanya na kabu gu
+\ftn saya tak makan, perutku rasa tak mau menerima makanan.
+\fte I did not eat, my stomach refused to take in food. 
+
+\ref EX0947
+\tx ai hapadil
+\ftn kayu berbatang keras dan kuat
+\fte a hard and strong wood
 
 \ref EX0393
 \tx halaku heqit ta lalei
@@ -1873,7 +1929,7 @@ malam hari
 \ref EX0398
 \tx wou hiɓɓu na
 \ftn rasa bau uapnya
-\fte the smell of its vapor
+\fte the smell of the vapor (from food)
 
 \ref EX0399
 \tx hihi ha ɗa ihi nyou
@@ -1955,6 +2011,13 @@ malam hari
 \ftn menyuap nasi
 \fte to feed with rice
 
+\ref EX0470
+\tx ana ta kanguɗu - ana ta karagga
+\lte child in the thicket - child among branches and twigs
+\ltn anak dari semak-belukar, anak dari serasah
+\ftn anak yang tidak memiliki ayah sah
+\fte child born out of wedlock, illegitimate child
+
 \ref EX0417
 \tx hoba ya na lakeaɗa nama dangu
 \ftn bujuk anak yang menangis itu agar berhenti menangis
@@ -1998,7 +2061,7 @@ malam hari
 \ref EX0425
 \tx hopat na giɗak na
 \ftn nakalnya berlebihan
-\fte his mischief is excessive
+\fte s\he is too mischievous
 
 \ref EX0429
 \tx hurut rou baku
@@ -2128,7 +2191,7 @@ malam hari
 
 \ref EX0457
 \tx palu pa ĵarra wainya ai
-\ftn pukuli(rotani) dia dengan ranting kayu agar bertobat (konteks memberi didikan kepada anak-anak agartidak mengulangi 
+\ftn pukuli(rotani) dia dengan ranting kayu agar bertobat (konteks memberi didikan kepada anak-anak agartidak mengulangi
 kesalahannya)
 \fte beat him with a stick so he will repent
 
@@ -2197,9 +2260,9 @@ kesalahannya)
 \ftn dia memaki seolah-olah kepada semua orang yang hadir
 \fte he cursed as if at everyone present
 
-\ref EX0471i
+\ref EX0797
 \tx higilu kimi ma ɗangu
-\ftn maaf ya, untuk kamu orang banyak janganlah mendengarkan ucapan-ucapanku karena saya tujukan hanya kepada dia. 	
+\ftn maaf ya, untuk kamu orang banyak janganlah mendengarkan ucapan-ucapanku karena saya tujukan hanya kepada dia.
 \fte sorry, all of you, please don’t listen to my words because I am directing them only at him
 
 \ref EX0472
@@ -2215,7 +2278,7 @@ kesalahannya)
 \ref EX0474
 \tx pa ĵirit na nya na moriku gu
 \ftn merosot tingkat ekonomi saya
-\fte my economic level declined
+\fte my economic situation worsened
 
 \ref EX0475
 \tx karbau ĵubar galu
@@ -2358,8 +2421,8 @@ kesalahannya)
 
 \ref EX0507
 \tx kaɓala kaɗu keahu
-\ftn penyakit kurap (Scabies) yang menebal pada bagian pantat
-\fte scabies that thickens on the buttocks
+\ftn penyakit kurap yang menebal pada bagian pantat
+\fte scabies causing thick, scaly skin on the buttocks
 
 \ref EX0508
 \tx kaɓala kaɗu kehu – kata koku wihi
@@ -2372,7 +2435,7 @@ kesalahannya)
 \fte yield; give up after being countered
 
 \ref EX0510
-\tx kaɓali-go’u
+\tx kaɓali-goqu
 \ftn membalik posisi badan; menelungkupkan badan
 \fte to turn the body over; lie face down
 
@@ -2627,10 +2690,10 @@ kesalahannya)
 \ftn warna putih pada bagian mata hitam (cacat)
 \fte white spot on the black part of the eye (defect)
 
-\ref EX0565
+\ref EX0579
 \tx halaku kaburung
-\ftn medan jalannya menurun
-\fte the road terrain slopes downwards
+\ftn jalan menurun
+\fte downhill road
 
 \ref EX0566
 \tx na karbau ɓua na kaɗabi kaɗi ta olina?
@@ -2674,7 +2737,7 @@ kesalahannya)
 \fte sometimes I say that
 
 \ref EX0574
-\tx na lakeaɗa nama kaɗarak dangu’
+\tx na lakeaɗa nama kaɗarak dangu
 \ftn anak yang menangis dengan suara keras
 \fte a child who cries with a loud voice
 
@@ -2683,7 +2746,13 @@ kesalahannya)
 \ftn orang bicara gagap
 \fte a person who stutters
 
-\ref EX0575i
+\ref EX0297
+\tx uma nuku - uma hara
+\ftn rumah adat
+\fte house of customary law, house where important ceremonies are held
+\sound C:\Users\ave229\Downloads\Output\uma_nuku_um_hara.wav
+
+\ref EX0857
 \tx kammu toama ta hageqa leti damma rangu kaɗeaku manu - kamu ɗuki ta habali leti na dama rangu kuku manu – kamu toma ta habali oqak na dama rangu kaweaka wawi
 \ftn kamu sampai di sebelah bukit agar kamu tak dapat mendengarkan suara kotekan ayam - kamu tiba di seberang lembah supaya kamu tak dapat mendengarkan suara teriakan babi
 \fte You reached the side of the hill so that you could not hear the crowing of the roosters.- You arrived across the valley so that you could not hear the squealing of the pigs
@@ -2704,11 +2773,6 @@ kesalahannya)
 \tx na kapuju na kowak kaku kaɗegi ta kahanga ai wina ka
 \ftn tunas tumbuh tanaman sirih tampaknya akan merambatnya ke arah cabang pohon
 \fte the sprout of the betel plant seems about to climb toward the tree branch
-
-\ref EX0579
-\tx halaku kaburung
-\ftn jalan menurun
-\fte downhill road
 
 \ref EX0580
 \tx kaɗekang witu uma
@@ -2737,7 +2801,7 @@ kesalahannya)
 
 
 \ref EX0585
-\tx na kaɗigir na ati gu aku angu ɓo’ur
+\tx na kaɗigir na ati gu aku angu ɓoqur
 \ftn saya rasa geli bila makan nasi bubur
 \fte I feel ticklish/disgusted when eating porridge
 
@@ -2912,12 +2976,12 @@ kesalahannya)
 \fte a roll of cotton thread
 
 \ref EX0620
-\tx ɓoni nya na kago’ak tana’
+\tx ɓoni nya na kagoqak tana
 \ftn tutupi lubang di tanah
 \fte cover the hole in the ground
 
 \ref EX0621
-\tx guɗi-guɗi na’
+\tx guɗi-guɗi na
 \ftn dia bergerak-gerak
 \fte he/she is moving about
 
@@ -3007,11 +3071,6 @@ kesalahannya)
 \ftn jalan hidup saya penuh dengan kesulitan, banyak masalah berat dialami
 \fte my life path is full of difficulties; I have faced many heavy problems
 
-\ref EX0639
-\tx lena kajaka
-\ftn balai untuk duduk di bagian depan rumah
-\fte a bench for sitting at the front part of the house
-
 \ref EX0640
 \tx ku kaĵawal ja aqa
 \ftn mulut ku selalu berbicara (konteks memberi arahan atau didikan)
@@ -3028,9 +3087,9 @@ kesalahannya)
 \fte pitch black
 
 \ref EX0643
-\tx a bi kaĵoiri ɗingu ta tou
-\ftn jangan diceritakan (suatu rahasia) kepada orang lain
-\fte do not tell (a secret) to others
+\tx Abi kaĵoiri ɗingu ta tou.
+\ftn Jangan diceritakan (suatu rahasia) kepada orang lain.
+\fte Do not tell (a secret) to others.
 
 \ref EX0644
 \tx keri kabu na kaĵoĵu
@@ -3038,14 +3097,14 @@ kesalahannya)
 \fte the lower part of his belly is bloated (fat person)
 
 \ref EX0645
-\tx na kaĵoĵu na buli na
-\ftn perutnya (bagian lambung) menonjol (makan kekenyangan)
-\fte his belly is protruding (from overeating)
+\tx Na kaĵoĵu na buli na.
+\ftn Perutnya (bagian lambung) menonjol (makan kekenyangan).
+\fte His belly is protruding (from overeating).
 
 \ref EX0646
-\tx abi kaĵoulu dingu ta tou
-\ftn jangan dibicarakan (suatu rahasia) kepada orang lain
-\fte do not discuss (a secret) with others
+\tx Abi kaĵoulu dingu ta tou.
+\ftn Jangan dibicarakan (suatu rahasia) kepada orang lain.
+\fte Do not discuss (a secret) with others.
 
 \ref EX0647
 \tx ngoɗu kaĵowa wihi
@@ -3068,12 +3127,12 @@ kesalahannya)
 \fte piercing meat slices with a skewer (for satay)
 
 \ref EX0651
-\tx nyou ga ku kaka a ɗeitu ya
-\ftn saya mau coba untuk memikulnya
-\fte I want to try to carry it
+\tx Nyou ga ku kaka a ɗeitu ya.
+\ftn Saya mau coba untuk memikulnya.
+\fte I want to try to carry it (on a carrying pole).
 
 \ref EX0652
-\tx kala ya ta deha na tou keadu
+\tx kala ya ta deha na tou keaɗu
 \ftn melaporkan si pencuri ke pihak pemerintahan desa
 \fte report the thief to the village authorities
 
@@ -3153,12 +3212,12 @@ kesalahannya)
 \fte an empty, uninhabited house
 
 \ref EX0668
-\tx kalo’ak wei
+\tx kaloqak wei
 \ftn bagian tempat yang tergenang air di area sekitar sungai yang kering
 \fte a spot of water in the otherwise dry river area
 
 \ref EX0669
-\tx kalo’ak mihi
+\tx kaloqak mihi
 \ftn bagian tempat yang tergenang air agak dalam di area meting laut
 \fte deeper water spot in the tidal area of the sea
 
@@ -3718,7 +3777,7 @@ kesalahannya)
 \tx ura kawuruk
 \ftn hujan turun rintik-rintik
 \fte drizzle
-\sound 
+\sound C:\Users\ave229\Downloads\Output\urang_kawuru.wav
 
 \ref EX0782
 \tx kerra kaworu ja
@@ -3731,7 +3790,7 @@ kesalahannya)
 \fte harvesting rice in a small-sized paddy field
 
 \ref EX0784
-\tx ma keɗu
+\tx tou keaɗu
 \ftn pencuri
 \fte thief
 
@@ -3920,8 +3979,8 @@ kesalahannya)
 
 \ref EX0826
 \tx kuta meti watu - winu toru hangu
-\ftn 
-\fte 
+\ftn
+\fte
 
 \ref EX0802
 \tx koihi pingi nyou
@@ -3956,7 +4015,7 @@ kesalahannya)
 \fte the rice field is flooded by water
 
 \ref EX0830
-\tx ku laɗa ya ka’
+\tx ku laɗa ya ka
 \ftn saya telah merasakan pahit-manisnya kehidupan
 \fte I have experienced the ups and downs of life
 
@@ -3970,18 +4029,13 @@ kesalahannya)
 \ftn biji jagung yang digoreng sangrai
 \fte roasted maize kernels
 
-\ref EX0833
-\tx laɗu kaka
-\ftn musim kemarau yang sangat panjang; terjadi kekeringan di mana-mana
-\fte long dry season; widespread drought
-
 \ref EX0834
 \tx laɗuk kuya ai
 \ftn dipukuli dengan sepotong kayu
 \fte beaten with a piece of wood
 
 \ref EX0835
-\tx tou ha laɗuk aa
+\tx tou ha laɗuk aqa
 \ftn orang yang berkata-kata kasar (menghina dan mengancam orang lain)
 \fte a person who speaks rudely (insulting and threatening others)
 
@@ -4018,17 +4072,12 @@ kesalahannya)
 \ref EX0842
 \tx lala moru
 \ftn meramu obat-obatan
-\fte to prepare (traditional) medicines 
+\fte to prepare (traditional) medicines
 
 \ref EX0843
 \tx ɗa lalak ĵela ɗa rou ɗama walingu tama tunu
 \ftn cukup banyak daging yang diperoleh dari tempat pesta
 \fte quite a lot of meat was obtained from the feast
-
-\ref EX0844
-\tx lalla wawi
-\ftn lemak dari bagian bawah kulit babi
-\fte fat from the underside of pig skin
 
 \ref EX0845
 \tx apar wawi
@@ -4078,7 +4127,7 @@ kesalahannya)
 \ref EX0854
 \tx laungu mihi
 \ftn pergi mencari hasil laut di meting
-\fte went to search for seafood in the tidal zone
+\fte to go searching for seafood in the tidal zone
 
 \ref EX0855
 \tx dana lawak ma pa ɗeitu
@@ -4167,11 +4216,6 @@ kesalahannya)
 \ftn celah belahan sisiran rambutnya
 \fte the parting line in his/her hair
 
-\ref EX0875
-\tx loada pari - rahung tiqu
-\ftn menopang tanaman padi dan tanaman tebu dengan uluran tali agar tak rebah
-\fte supporting rice and sugarcane plants with cords so they don’t fall
-
 \ref EX0876
 \tx na maraɗa Hobajangi loaɗa Wanukaka ya
 \ftn daerah padang Hobajangi masuk wilayah Wanukaka
@@ -4180,7 +4224,7 @@ kesalahannya)
 \ref EX0877
 \tx rauhu nya na tiqu – loaɗa ya na pari
 \ltn memasang tali topangan pada tanaman tebu – membentang tali sandaran pada tanaman padi
-\ftn seorang pria yang kawin dengan seorang janda yang suaminya telah meninggal, dimana pria tersebut masih hubungan bersaudara dengan suami dari janda. 
+\ftn seorang pria yang kawin dengan seorang janda yang suaminya telah meninggal, dimana pria tersebut masih hubungan bersaudara dengan suami dari janda.
 \lte tying cords to support sugarcane – stretching cords to support rice plants
 \fte a man who marries a widow whose husband has died, where the man is related by blood to the widow’s late husband
 
@@ -4388,7 +4432,7 @@ kesalahannya)
 \ref EX0427
 \tx wula dapangara
 \ftn bulan tak bernama
-\fte nameless month, September? 
+\fte nameless month, September?
 \source Mitch Hilu
 
 \ref EX0428
@@ -4519,7 +4563,7 @@ kesalahannya)
 
 \ref EX0943
 \tx mangu-mangu
-\ftn bertahan menunggu meskipun lelah dan perut lapar (mis. dalam pembicaraan adat yang panjang) Mis. dalam pembicaraan adat yang bertele-tele dan memakan waktu lama. 
+\ftn bertahan menunggu meskipun lelah dan perut lapar (mis. dalam pembicaraan adat yang panjang) Mis. dalam pembicaraan adat yang bertele-tele dan memakan waktu lama.
 \fte enduring while waiting despite hunger and fatigue (e.g. during lengthy traditional discussions)
 
 \ref EX0944
@@ -4558,7 +4602,7 @@ kesalahannya)
 \fte the wound is deep and large
 
 \ref EX0952
-\tx tou manuĵuk a’a
+\tx tou manuĵuk aqa
 \ftn orang yang sering mengeluarkan bahasa sindiran kepada pihak lain
 \fte a person who often makes sarcastic remarks to others
 
@@ -4583,7 +4627,7 @@ kesalahannya)
 \fte thicket of bush grass
 
 \ref EX0957
-\tx api mara’ah
+\tx api maraqah
 \ftn bara api besar
 \fte large burning ember
 
@@ -4658,7 +4702,7 @@ kesalahannya)
 \fte he is a quick-tempered person
 
 \ref EX0972
-\tx matawei’
+\tx matawei
 \ftn sumber mata air
 \fte water spring
 
@@ -4671,11 +4715,6 @@ kesalahannya)
 \tx wawi mataba
 \ftn babi liar
 \fte wild pig
-
-\ref EX0975
-\tx ɓada mataba
-\ftn hewan liar
-\fte wild animal
 
 \ref EX0976
 \tx tou mati kalitu
@@ -4730,7 +4769,7 @@ kesalahannya)
 \fte they are the same height
 
 \ref EX0986
-\tx tou mehang a’a
+\tx tou mehang aqa
 \ftn dia sendiri saja yang banyak bicaranya (tidak memberikan kesempatan kepada orang lain untuk bicara)
 \fte he alone speaks too much (not letting others talk)
 
@@ -4873,7 +4912,7 @@ kesalahannya)
 \tx ma wowurutung ati na – ma mowalungu mata na
 \ftn orang yang mempunyai kekuatan metafisik
 \fte person with metaphysical power
-\source Mitch 1988
+\source Mitchell 1988
 
 \ref EX1016
 \tx naɗi nya ana mowang na laɗu hita halaku
@@ -4990,20 +5029,10 @@ kesalahannya)
 \ftn gigi geraham
 \fte molar tooth
 
-\ref EX1039
-\tx ngidu uli
-\ftn gigi taring
-\fte canine tooth
-
-\ref EX1040
-\tx ngidu laɗu
-\ftn gigi seri
-\fte incisor tooth
-
 \ref EX1042
-\tx ɗa buatu ɗa ngidi na
-\ftn berat benda bawaannya
-\fte the load of his belongings is heavy
+\tx Ɗa buatu ɗa ngidi na.
+\ftn Berat benda bawaannya.
+\fte The things s\he is carrying are heavy.
 
 \ref EX1043
 \tx ngilu kapoti ahu
@@ -5102,9 +5131,9 @@ kesalahannya)
 \fte gather those buffalo
 
 \ref EX1062
-\tx oha kimu tulu kiga
-\ftn mohon kamu menolongku
-\fte please help me
+\tx Oha kimu tulu kiga.
+\ftn Mohon kamu menolongku.
+\fte Please help me.
 
 \ref EX1063
 \tx oha kimu woakiga pari hakutu
@@ -5161,10 +5190,7 @@ kesalahannya)
 \ftn pergi-pulang (bolak-balik)
 \fte going and returning (back and forth)
 
-\ref EX1074
-\tx ai ou
-\ftn kayu bambu
-\fte bamboo
+
 
 \ref EX1075
 \tx ouhu
@@ -5302,14 +5328,21 @@ kesalahannya)
 \fte a person who only repeats what others have already said
 
 \ref EX1100
-\tx watu kangali pa paɗogtung ha’
+\tx watu kangali pa paɗogtung ha
 \ftn batu pagar yang disusun-tumpukkan
 \fte stone fence that is piled up
 
 \ref EX1101
-\tx ɗapa wowaru patogu ɗa = ɗapa tiɗu tana buatu ɗa
+\tx ɗapa wowaru patogu ɗa
 \ftn benda-benda sakral yang dibawa berat oleh nenek-moyang selama perjalanan panjang mereka sejak dari wilayah Sumba Timur hingga tiba di Wanukaka
 \fte sacred objects carried with difficulty by the ancestors during their long journey from East Sumba to Wanukaka
+\syref EX0940
+
+\ref EX0940
+\tx ɗapa tiɗu tana buatu ɗa
+\ftn benda-benda sakral yang dibawa berat oleh nenek-moyang selama perjalanan panjang mereka sejak dari wilayah Sumba Timur hingga tiba di Wanukaka
+\fte sacred objects carried with difficulty by the ancestors during their long journey from East Sumba to Wanukaka
+\syref EX1101
 
 \ref EX1102
 \tx wei padoini
@@ -5392,9 +5425,9 @@ kesalahannya)
 \fte to push oneself into a high-risk situation
 
 \ref EX1118
-\tx na rutu ta kahibu pahugi ɓali nanya
-\ftn rumput gulma di kebun telah bertumbuh subur kembali
-\fte the weeds in the garden have grown back abundantly
+\tx Na rutu ta kahibu pahugi ɓali nanya.
+\ftn Rumput gulma di kebun telah bertumbuh subur kembali.
+\fte The weeds in the garden have grown back abundantly.
 
 \ref EX1119
 \tx nama mati pahuhu ɗanya ta paraingu
@@ -5523,9 +5556,9 @@ kesalahannya)
 \fte to eat roasted corn by chewing and swallowing
 
 \ref EX1146
-\tx ɓua ɗukina na oli da, abi mu paragaroaga nya amu tutur ya
-\ftn baru sesaat saja teman kita tiba, kamu jangan langsung menanyakan tentang tujuan kedatangannya
-\fte just after our friend has arrived, don’t immediately ask him about the purpose of his visit
+\tx Ɓua ɗukina na oli da, abi mu paragaroaga nya amu tutur ya.
+\ftn Baru sesaat saja teman kita tiba, kamu jangan langsung menanyakan tentang tujuan kedatangannya
+\fte Just after our friend has arrived, don’t immediately ask him about the purpose of his visit.
 
 \ref EX1147
 \tx parama ɗanya ɗa ahu
@@ -5546,11 +5579,6 @@ kesalahannya)
 \tx ĵala parawang
 \ftn membuang jala sembarangan sambil berharap dapat ikan banyak
 \fte casting a net carelessly while hoping to catch many fish
-
-\ref EX1151
-\tx pari kapagu
-\ftn padi beras merah
-\fte red rice
 
 \ref EX1152
 \tx pari piaku
@@ -5607,6 +5635,11 @@ kesalahannya)
 \ftn padi yang berasnya berwarna merah
 \fte rice with red grains
 
+\ref EX1151
+\tx pari kapagu
+\ftn padi beras merah
+\fte red rice
+
 \ref EX1168
 \tx pari keadu kaka
 \ftn mayang tanaman padi mati karena terserang hama ulat penggerek batang
@@ -5618,9 +5651,9 @@ kesalahannya)
 \fte a pampered child
 
 \ref EX1170
-\tx na Wanukaka a patau ɗenga nya Laboya ta pangadu dima ta doungu 1969
-\ftn masyarakat Wanukaka berperang tanding dengan masyarakat Lamboya pada tahun 1969
-\fte the Wanukaka people fought a ritual war with the Lamboya people in 1969
+\tx Na Wanukaka a patau ɗenga nya Laboya ta pangadu dima ta doungu 1969.
+\ftn Masyarakat Wanukaka berperang tanding dengan masyarakat Lamboya pada tahun 1969.
+\fte The Wanukaka people fought a ritual war with the Lamboya people in 1969.
 
 \ref EX1171
 \tx patau wiki danya ada pa anguwua
@@ -5658,9 +5691,9 @@ kesalahannya)
 \fte the male buffalo is tied and given abundant food
 
 \ref EX1178
-\tx na bani na dapa pawil maya
-\ftn emosinya tak bisa diredami oleh orang lain
-\fte his anger could not be calmed by others
+\tx Na bani na dapa pawil maya.
+\ftn Emosinya tak bisa diredami oleh orang lain.
+\fte His anger could not be calmed by others.
 
 \ref EX1179
 \tx peabung pari
@@ -5809,6 +5842,11 @@ kesalahannya)
 \ftn kuda yang pendek rambut ekornya
 \fte a horse with short tail hair
 
+\ref EX0886
+\tx lopah na giɗak na
+\ftn nakalnya berlebihan 
+\fte s\he is too mischievous
+
 \ref EX1214
 \tx puɗi-puɗi na ati gu
 \ftn saya rasa sangat jengkel; emosi
@@ -5889,10 +5927,10 @@ kesalahannya)
 \ftn kekang kuda
 \fte horse bridle
 
-\ref EX1230
+\ref EX0237
 \tx loada pari - rahung tiqu
-\ftn menopang tanaman padi dan tebu agar tak rebah
-\fte supporting rice and sugarcane plants so they do not fall over
+\ftn menopang tanaman padi dan tanaman tebu dengan uluran tali agar tak rebah
+\fte to prop up rice and sugarcane with tied cords so they do not fall over
 
 \ref EX1231
 \tx rai ya na pari ha bai ta ngihing
@@ -5922,7 +5960,7 @@ kesalahannya)
 \ref EX1236
 \tx ɗangu pa rama ɗa
 \ftn banyak macam yang mereka kerjakan
-\fte many different things they did
+\fte They did many things
 
 \ref EX1237
 \tx rani ɗamu
@@ -5989,11 +6027,6 @@ kesalahannya)
 \ftn rumpun tanaman jagung
 \fte clump of corn plants
 
-\ref EX1249
-\tx rauhung ti’u
-\ftn ‘loada pari’ – menopang tanaman padi/tebu agar tak rebah
-\fte to support plants with an embrace-like binding
-
 \ref EX1250
 \tx laɗi rawah
 \ftn tongkol jagung umur matang
@@ -6007,22 +6040,22 @@ kesalahannya)
 \ref EX1252
 \tx reaɗung cabang pou wua
 \ftn menggoyangkan cabang pohon mangga agar buahnya jatuh
-\fte shaking the mango tree branch to make fruit fall
+\fte to shake the mango tree branch to make fruit fall
 
 \ref EX1253
-\tx li pa reaga ya na wawi pa’ana
+\tx li pa reaga ya na wawi paqana
 \ftn mengambil anak babi bersama induknya dari sarang melahirkan lalu dipindah ke kandang
-\fte taking piglets with their mother from the birthing nest and moving them to the pen
+\fte to take piglets with their mother from the birthing nest and move them to the pen
 
 \ref EX1255
-\tx reja ĵaĵi ɗa
-\ftn waktu lahir mereka sama
-\fte they were born at the same time
+\tx Reja ĵaĵi ɗa.
+\ftn Waktu lahir mereka sama.
+\fte They were born at the same time
 
 \ref EX1256
-\tx na wuana na pou na reĵak ta tana
-\ftn buah pohon mangga menggantung pendek hampir menyentuh tanah
-\fte the mango fruit hung low, almost touching the ground
+\tx Na wuana na pou na reĵak ta tana.
+\ftn Buah pohon mangga menggantung pendek hampir menyentuh tanah.
+\fte The mango fruit hung low, almost touching the ground.
 
 \ref EX1257
 \tx ahi rejak na
@@ -6030,13 +6063,13 @@ kesalahannya)
 \fte he had just arrived and sat down
 
 \ref EX1258
-\tx tou rengulangu ati ya
-\ftn ia adalah orang yang rendah hatinya
-\fte he is a humble person
+\tx Tou rengulangu ati ya.
+\ftn Ia adalah orang yang rendah hatinya.
+\fte He is a humble person.
 
 \ref EX1259
-\tx ku ita nyaka reri na
-\ftn saya telah melihat contohnya
+\tx Ku ita nyaka reri na.
+\ftn Saya telah melihat contohnya.
 \fte I have seen the example
 
 \ref EX1260
@@ -6045,14 +6078,14 @@ kesalahannya)
 \fte gentle breeze on the hill
 
 \ref EX1261
-\tx dana rerih ĵela ɗuna peala
-\ftn dia juga tak akan diam (dia akan bereaksi)
-\fte he will not stay calm either (he will react)
+\tx Dana rerih ĵela ɗuna peala.
+\ftn Dia juga tak akan diam (dia akan bereaksi)
+\fte He will not stay calm either (he will react).
 
 \ref EX1262
-\tx mala himu gaga louhu riɗu ga
-\ftn apa tujuanmu mendatangiku pada hari yang masih sangat pagi?
-\fte what is your purpose in coming to me so early in the morning?
+\tx Mala himu gaga louhu riɗu ga?
+\ftn Apa tujuanmu mendatangiku pada hari yang masih sangat pagi?
+\fte What is your purpose in coming to me so early in the morning?
 
 \ref EX1263
 \tx ɗua kariɗung
@@ -6140,7 +6173,7 @@ kesalahannya)
 \fte a house roofed with zinc sheets
 
 \ref EX1282
-\tx tabolu de’a da
+\tx tabolu deqa da
 \ftn kita semua hadir
 \fte we all attended
 
@@ -6227,9 +6260,9 @@ kesalahannya)
 \fte to spread out rice grains for drying in the sun
 
 \ref EX1299
-\tx abi mu talar de’a ɗinya
+\tx abi mu talar deqa ɗinya
 \ftn jangan kamu ungkapkan semua (yang tidak perlu)
-\fte don’t express everything (that is not needed)
+\fte don’t reveal all the unnecessary details
 
 \ref EX1300
 \tx talarung katopu
@@ -6286,10 +6319,6 @@ kesalahannya)
 \ftn tumpukan batu pagar sudah runtuh
 \fte the pile of stone fencing collapsed
 
-\ref EX1311
-\tx katopu tama
-\ftn parang tajam
-\fte sharp machete
 
 \ref EX1312
 \tx na taragiɗa ana runu ta wei
@@ -6538,9 +6567,10 @@ kesalahannya)
 \fte go to the feast
 
 \ref EX1361
-\tx tura tana
-\ftn lahan yang baru pertama kali diolah
-\fte newly cultivated land
+\tx tura tana - ɓoala ɓodu
+\ftn lahan yang baru pertama kali diolah, pula digunakan tentang penjalinan perkawinan antara dua kelompok yang sebelumnya tidak pernah saling menikah.
+\fte newly cultivated land; also: to establish a marriage between two groups that were not previously intermarried.
+
 
 \ref EX1362
 \tx tuturu karei ha
@@ -6578,7 +6608,7 @@ kesalahannya)
 \fte he did not finish his work
 
 \ref EX1369
-\tx ukur ta lima – takar ta ka’a
+\tx ukur ta lima – takar ta kaqa
 \ftn mengukur dengan menggunakan satuan ukurannya
 \fte measuring with their customary units
 
@@ -6815,7 +6845,7 @@ kesalahannya)
 \tx woɗu na nya
 \ftn dia membungkam, onar; misalnya orang yang hanya diam dan mogok makan; atau meninggalkan rumah tanpa pamit dan tinggal sementara di rumah keluarga lain, bisa kembali di rumah tanpa perlu dibujuk (|fv{hoaba}); tetapi jika  dalam waktu  relatif lama tak kembali juga, maka perlu ada yang pergi mengajaknya (|fv{li pa ala ya}); dalam kasus seperti ini bisa tanpa bahan atau dengan membawa bahan  tertentu (|fv{pa lipa ala waiɗanya}) untuk diberikan kepada pihak keluarga tempat tinggalnya.
 \fte to sulk, cause unrest; e.g. a person who stays silent and refuses to eat, or leaves home without saying anything to stay temporarily with relatives, but may return without persuasion (|fv{hoaba}); however, if they do not return for a long time, someone must go and invite them back (|fv{li pa ala ya}); in such cases, this may be done without bringing anything or by bringing a specific item (|fv{pa lipa ala waiɗanya}) to give to the host family where the person is staying.
-\syref EX0329 
+\syref EX0329
 
 \ref EX0329
 \tx kahaɗuk na nya
@@ -6871,7 +6901,7 @@ kesalahannya)
 \ref EX0336
 \tx maruhi pari
 \ftn panen padi
-\fte to cut of rice panicles
+\fte to cut off rice panicles
 
 \ref EX1425
 \tx daku amang, na rowi na wou-hangoɗang
@@ -6954,9 +6984,9 @@ kesalahannya)
 \fte the first-born child
 
 \ref EX1443
-\tx pa wunga wiki naja ɗa hapoti na
-\ftn dia yang memulai memelihara semua hewan yang ada
-\fte he was the first to start caring for all the animals
+\tx Pa wunga wiki naja ɗa hapoti na.
+\ftn Dia yang memulai memelihara semua hewan yang ada.
+\fte He was the first to start keeping/domesticating all the animals.
 
 \ref EX1444
 \tx wuĵi ɗangu beawa – kawangu ɗangu juka
@@ -6967,11 +6997,6 @@ kesalahannya)
 \tx wukukana hi dana weaku
 \ftn alasan apalagi sehingga dia tak merestuinya
 \fte there is no reason left for him not to approve it
-
-\ref EX1446
-\tx ma ĵaĵi kawunga
-\ftn yang lahir pertama; anak sulung
-\fte the first-born child
 
 \ref EX1447
 \tx pa wunga wiki naja ɗa hapoti na
@@ -7076,7 +7101,7 @@ kesalahannya)
 \ltn jangan merusak batu pijakan; jangan mematahkan tangga untuk naik
 \lte do not damage the stepping stone; do not break the ladder to climb
 \ftn jangan merusak sarana orang lain
-\fte do not destroy other people’s tools, resources etc. 
+\fte do not destroy other people’s tools, resources etc.
 
 \ref EX1468
 \tx roba kaka
@@ -7206,18 +7231,17 @@ kesalahannya)
 \ref EX1492
 \tx Ɗeki huri naja ɗa riti.
 \ftn Dia yang mencuri uang itu.
-\fte It is him who has stolen the money. 
+\fte It is him who has stolen the money.
 
 \ref EX1493
 \tx Tou da peangu huri ya.
 \ftn Dia orang yang tak tahu etika.
-\fte He is someone who doesn't know how to behave. 
+\fte He is someone who doesn't know how to behave.
 
 \ref EX1494
 \tx galu watu
 \ftn pagar dari batu-batu yang disusun berleretan dan tertata rapih sebagai pagar keliling area perkampungan atau kandang kerbau
 \fte stone fence built neatly around a village or buffalo pen
-
 
 \ref EX0045
 \tx wala ai
@@ -7228,3 +7252,176 @@ kesalahannya)
 \tx wulu ngora
 \ftn kumis
 \fte moustache
+
+\ref EX1495
+\tx Alli jagga na ngabang aka dekalnya
+\ftn Bukit itu terlalu curam untuk didaki
+\fte That hill is too steep to climb.
+
+\ref EX1496
+\tx Ali mutung na wei kopi daddi ku inung ngu
+\ftn Kopi ini terlalu panas untuk diminum
+\fte This coffee is too hot to drink.
+
+\ref EX1497
+\tx Ali buqatuna ana idih na ana keada merrahu kecil
+\ftn Keranjang itu terlalu berat untuk dibawa anak kecil
+\fte That basket is too heavy for a small child to carry.
+
+\ref EX1498
+\tx Anga urangu barawehang, dou ta uma iata
+\ftn Kalau besok hujan, kita akan tinggal di rumah
+\fte If it rains tomorrow, we will stay at home.
+
+\ref EX1499
+\tx Anga halaku daka, geha doiki daddi mamalung
+\ftn Kalau kita berangkat sekarang, kita akan sampai sebelum gelap
+\fte If we leave now, we will arrive before dark.
+
+\ref EX1500
+\tx Anga halaku, peaka iddih
+\ftn Kalau mau ikut, kasih tahu saja
+\fte If you want to join, just let me know.
+
+\ref EX1501
+\tx Na ɓoggar na nya na tana kahibu na wainya kataka tana
+\ftn Petani membalik tanah dengan cangkul.
+\fte The farmer turned the soil with a hoe.
+
+\ref EX1502
+\tx Na ɓogarananya na tana ka hamalu na pingi pou
+\ftn Mereka membongkar tanah untuk menanam pohon mangga.
+\fte They dug up the soil to plant a mango tree.
+
+\ref EX1503
+\tx Nyiema ɓoggara ma pa warahnnya na kahibu ka dadi amminya na urangu
+\ftn Kami mengolah lahan kebun sebelum musim hujan tiba.
+\fte We prepared the garden plot before the rainy season arrived.
+
+\ref EX1504
+\tx Na mawinni ɗaggang kaboku
+\ftn Perempuan itu menjual ikan
+\fte The woman sold fish.
+
+\ref EX1505
+\tx ɗaggananya na umma na ta Kota
+\ftn Dia menjual rumahnya di kota.
+\fte He sold his house in the city.
+
+\ref EX1506
+\tx ɗagga gu nya na wawi ta tou lihi umma
+\ftn Saya menjual babi kepada tetangga saya.
+\fte I sold a pig to my neighbor.
+
+\ref EX1507
+\tx Hii na nya na kaboku waling ta pasar
+\ftn Dia membeli kain di/dari pasar.
+\fte She bought cloth at the market.
+
+\ref EX1508
+\tx Ka ta hii na waling ta nelayan
+\ftn Kami membeli ikan dari si nelayan
+\fte We bought fish from the fisherman.
+
+\ref EX1509
+\tx Mu hii na nya na mahing? - Denga gu nya
+\ftn Apakah kamu membeli garam? - Maaf, lupaǃ
+\fte Did you buy salt? – Sorry, I forgot!
+
+\ref EX1510
+\tx Na ina paihu na ana na
+\ftn Ibu kasi mandi anaknya
+\fte The mother bathed her child.
+
+\ref EX1511
+\tx Na moni da na ihu madei na nya lappak ta ha miggu
+\ftn Laki-laki itu sudah seminggu tidak mandi gara-gara sedih
+\fte That man hasn’t bathed for a week because of grief.
+
+\ref EX1512
+\tx Na ahu apa na nya na wawi
+\ftn Anjing itu menangkap babi.
+\fte The dog caught the pig.
+
+\ref EX1513
+\tx Anak laki-laki itu menangkap ikan di sungai.
+\ftn Na lakeada apa kaboku ta loku
+\fte The boy caught a fish in the river.
+
+\ref EX1514
+\tx Apa na nya na polihi na ma keaddu
+\ftn Polisi menangkap pencuri itu.
+\fte The police caught the thief.
+
+\ref EX1515
+\tx Apa na nya na ballu
+\ftn Tangkap bola!
+\fte Catch the ball!
+
+\ref EX1516
+\tx Da ku peamanya na pa wimmung
+\ftn Saya tidak paham apa yang kamu katakan.
+\fte I don’t understand what you are saying.
+
+\ref EX1517
+\tx Mu peangu na pa tikki gu?
+\ftn Apakah kamu mengerti pertanyaan saya?
+\fte Do you understand my question?
+
+\ref EX1518
+\tx Na peangu na pa tikki na guru
+\ftn Dia paham kata-kata guru.
+\fte He understands the teacher’s words.
+
+\ref EX1202
+\tx dapatiki tamu - dapalunga ngara
+\ltn yang namaNya tak dikatakan - yang namaNya tak disebutkan
+\lte He whose name is not spoken - He whose name is not mentioned
+\fte God
+\ftn Tuhan
+\source Mitchell 2008
+
+\ref EX1519
+\tx Mu peangu paqngani?
+\ftn Apakah kamu bisa berenang?
+\fte Can you swim?
+
+\ref EX1520
+\tx Da na peangu paqngani, na tabillu nanya ta tahik
+\ftn Karena dia tidak bisa berenang, dia tenggelam di laut.
+\fte Because he could not swim, he drowned in the sea.
+
+\ref EX1521
+\tx Na lakeada ngani marai na ama na.
+\ftn Anak-anak berenang bersama ayahnya.
+\fte The children swam together with their father.
+
+\ref EX1522
+\tx Geha na palai na jara ta tahik.
+\ftn Kuda itu berlari dengan laju di pantai.
+\fte The horse ran fast on the beach.
+
+\ref EX1523
+\tx Nadding gu nya na oli gu madei, daddi ammih doko
+\ftn saya menunggu teman saya sudah setenggah jam, dia belum tiba
+\fte I waited for my friend for half an hour, but he has not arrived yet.
+
+\ref EX0871
+\tx ana-gu moni
+\ftn anak laki-laki saya
+\fte my son
+
+\ref EX0545
+\tx ana moni-gu
+\ftn saudara laki-laki saya
+\fte my brother
+
+\ref EX0546
+\tx ana-gu wini
+\ftn anak perempuan saya
+\fte my daughter
+
+\ref EX0872
+\tx ana wini-gu
+\ftn saudara perempuan saya
+\fte my daughter
