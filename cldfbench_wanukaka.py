@@ -1,5 +1,6 @@
 from collections import ChainMap, Counter
 import pathlib
+import re
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 
@@ -66,6 +67,19 @@ def preprocess(entry):
             assert marker_counts['de'] < 2, entry
 
     return entry
+
+
+def _remove_inline_markers(val):
+    val = re.sub(r'\|fv\{([^}]+)\}', r'‹\1›', val)
+    assert not re.search(r'\|\w+\{([^}]+)\}', val)
+    return val
+
+
+def remove_inline_markers(val):
+    if isinstance(val, list):
+        return list(map(_remove_inline_markers, val))
+    else:
+        return _remove_inline_markers(val)
 
 
 class Dataset(BaseDataset):
@@ -165,6 +179,16 @@ class Dataset(BaseDataset):
 
             entries = sfm2cldf.remove_senseless_entries(
                 senses, entries, cldf_log)
+
+        entries = [
+            {k: remove_inline_markers(v) for k, v in row.items()}
+            for row in entries]
+        senses = [
+            {k: remove_inline_markers(v) for k, v in row.items()}
+            for row in senses]
+        examples = [
+            {k: remove_inline_markers(v) for k, v in row.items()}
+            for row in examples]
 
         # output
 
