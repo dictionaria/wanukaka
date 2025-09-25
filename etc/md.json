@@ -34,6 +34,8 @@
             "Idiom": "Idiom",
             "Ninst": "Instrument_Noun",
             "Nug": "Undergoer_Noun",
+            "ParS": "Parallelism_Same",
+            "ParD": "Parallelism_Different",
             "Part": "Meronym",
             "Phase": "Phase",
             "Sim": "Similar",
@@ -62,7 +64,8 @@
         },
         "cross_references": [
             "syref", "Caus", "Compound", "Cpart", "Derivation", "Gen", "Idiom",
-            "Ninst", "Nug", "Part", "Phase", "Sim", "Sound", "Spec", "Whole"
+            "Ninst", "Nug", "ParS", "ParD", "Part", "Phase", "Sim", "Sound",
+            "Spec", "Whole"
         ],
         "metalanguages": {
             "gxx": "Indonesian"
@@ -70,7 +73,9 @@
         "labels": {
             "en": "Encyclopedic Info (Indonesian)",
             "ltn": "Literal Meaning (Indonesian)",
-            "ntn": "Comment (Indonesian)"
+            "ntn": "Comment (Indonesian)",
+            "ParS": "Parallelism (Same)",
+            "ParD": "Parallelism (Different)"
         },
         "custom_fields": []
     }

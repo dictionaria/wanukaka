@@ -20,7 +20,7 @@ def reorganize(sfm):
 
 KNOWN_CROSS_REFERENCES = {
     'Caus', 'Compound', 'Cpart', 'Derivation', 'Gen', 'Idiom', 'Ninst', 'Nug',
-    'Part', 'Phase', 'Sim', 'Sound', 'Spec', 'Whole',
+    'ParS', 'ParD', 'Part', 'Phase', 'Sim', 'Sound', 'Spec', 'Whole',
 }
 KNOWN_CF_TYPOS = {
     'Derivaton': 'Derivation',
