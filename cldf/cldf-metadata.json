@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "0acdb1b",
+            "dc:created": "d79696a",
             "dc:title": "Repository"
         },
         {
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 3442,
+            "dc:extent": 3656,
             "tableSchema": {
                 "columns": [
                     {
@@ -102,7 +102,88 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
+                        "name": "Entry_IDs"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Pronunciation"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Variant_Form",
+                        "titles": "Variant Form(s)"
+                    }
+                ],
+                "foreignKeys": [
+                    {
+                        "columnReference": [
+                            "Language_ID"
+                        ],
+                        "reference": {
+                            "resource": "languages.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Entry_IDs"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    }
+                ],
+                "primaryKey": [
+                    "ID"
+                ]
+            },
+            "url": "entries.csv"
+        },
+        {
+            "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
+            "dc:extent": 4220,
+            "tableSchema": {
+                "columns": [
+                    {
+                        "datatype": {
+                            "base": "string",
+                            "format": "[a-zA-Z0-9_\\-]+"
+                        },
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+                        "required": true,
+                        "name": "ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#description",
+                        "required": true,
+                        "name": "Description"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
+                        "required": true,
+                        "name": "Entry_ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Antonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
                         "name": "Causative"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
+                        "name": "Comment"
                     },
                     {
                         "datatype": "string",
@@ -121,8 +202,12 @@
                     },
                     {
                         "datatype": "string",
-                        "separator": " ; ",
-                        "name": "Entry_IDs"
+                        "name": "Encyclopedic_Info"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Encyclopedic_Info_Indonesian",
+                        "titles": "Encyclopedic Info (Indonesian)"
                     },
                     {
                         "datatype": "string",
@@ -151,8 +236,23 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Literal_Meaning"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Literal_Meaning_Indonesian",
+                        "titles": "Literal Meaning (Indonesian)"
+                    },
+                    {
+                        "datatype": "string",
                         "separator": " ; ",
                         "name": "Meronym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "Parallelism_Same",
+                        "titles": "Parallelism (Same)"
                     },
                     {
                         "datatype": "string",
@@ -161,7 +261,11 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Pronunciation"
+                        "name": "Scientific_Name"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Semantic_Domain"
                     },
                     {
                         "datatype": "string",
@@ -176,21 +280,44 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
+                        "name": "Synonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
                         "name": "Undergoer_Noun"
                     },
                     {
                         "datatype": "string",
-                        "name": "Variant_Form",
-                        "titles": "Variant Form(s)"
+                        "name": "Usage"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Usage_Indonesian"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "alt_translation1"
                     }
                 ],
                 "foreignKeys": [
                     {
                         "columnReference": [
-                            "Language_ID"
+                            "Entry_ID"
                         ],
                         "reference": {
-                            "resource": "languages.csv",
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Antonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
                             "columnReference": [
                                 "ID"
                             ]
@@ -232,17 +359,6 @@
                     {
                         "columnReference": [
                             "Derivation"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    },
-                    {
-                        "columnReference": [
-                            "Entry_IDs"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -319,6 +435,17 @@
                     },
                     {
                         "columnReference": [
+                            "Parallelism_Same"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Phase"
                         ],
                         "reference": {
@@ -352,128 +479,18 @@
                     },
                     {
                         "columnReference": [
-                            "Undergoer_Noun"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    }
-                ],
-                "primaryKey": [
-                    "ID"
-                ]
-            },
-            "url": "entries.csv"
-        },
-        {
-            "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 3841,
-            "tableSchema": {
-                "columns": [
-                    {
-                        "datatype": {
-                            "base": "string",
-                            "format": "[a-zA-Z0-9_\\-]+"
-                        },
-                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
-                        "required": true,
-                        "name": "ID"
-                    },
-                    {
-                        "datatype": "string",
-                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#description",
-                        "required": true,
-                        "name": "Description"
-                    },
-                    {
-                        "datatype": "string",
-                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
-                        "required": true,
-                        "name": "Entry_ID"
-                    },
-                    {
-                        "datatype": "string",
-                        "separator": " ; ",
-                        "name": "Antonym"
-                    },
-                    {
-                        "datatype": "string",
-                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
-                        "name": "Comment"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Encyclopedic_Info"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Encyclopedic_Info_Indonesian",
-                        "titles": "Encyclopedic Info (Indonesian)"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Literal_Meaning"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Literal_Meaning_Indonesian",
-                        "titles": "Literal Meaning (Indonesian)"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Scientific_Name"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Semantic_Domain"
-                    },
-                    {
-                        "datatype": "string",
-                        "separator": " ; ",
-                        "name": "Synonym"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Usage"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Usage_Indonesian"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "alt_translation1"
-                    }
-                ],
-                "foreignKeys": [
-                    {
-                        "columnReference": [
-                            "Entry_ID"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    },
-                    {
-                        "columnReference": [
-                            "Antonym"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    },
-                    {
-                        "columnReference": [
                             "Synonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Undergoer_Noun"
                         ],
                         "reference": {
                             "resource": "entries.csv",
@@ -491,7 +508,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 1386,
+            "dc:extent": 1410,
             "tableSchema": {
                 "columns": [
                     {
