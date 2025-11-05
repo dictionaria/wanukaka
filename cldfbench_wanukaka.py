@@ -21,7 +21,7 @@ def reorganize(sfm):
 
 KNOWN_CROSS_REFERENCES = {
     'Caus', 'Compound', 'Cpart', 'Derivation', 'Gen', 'Idiom', 'Ninst', 'Nug',
-    'ParS', 'ParD', 'Part', 'Phase', 'Sim', 'Sound', 'Spec', 'Whole',
+    'ParS', 'ParD', 'Part', 'Phase', 'Sim', 'Sound', 'Spec', 'SynL', 'Whole',
 }
 KNOWN_CF_TYPOS = {
     'Derivaton': 'Derivation',
@@ -189,6 +189,29 @@ class Dataset(BaseDataset):
         examples = [
             {k: remove_inline_markers(v) for k, v in row.items()}
             for row in examples]
+
+        # filter invalid crossrefs
+
+        entries_by_id = {e['ID']: e for e in entries}
+
+        def valid_crossref(sense, entry_id):
+            if entry_id in entries_by_id:
+                return True
+            else:
+                headword = entries_by_id[sense['Entry_ID']]['Headword']
+                print(f'\\lx {headword}: missing entry: {entry_id}')
+                return False
+
+        ref_fields = [
+            "Antonym", "Causative", "Compound", "Counterpart", "Derivation",
+            "Holonym", "Hypernym", "Hyponym", "Idiom", "Instrument_Noun",
+            "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "SynL",
+            "Synonym", "Undergoer_Noun",
+        ]
+        for sense in senses:
+            for field in ref_fields:
+                if (refs := sense.get(field)):
+                    sense[field] = [r for r in refs if valid_crossref(sense, r)]
 
         # output
 

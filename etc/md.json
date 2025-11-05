@@ -11,10 +11,11 @@
             "dn": "gxx",
             "ce": "ignoreme",
             "cn": "ignoreme",
+            "dt": "ignoreme",
+            "re": "ignoreme",
             "le": "ignoreme",
             "ln": "ignoreme",
             "mr": "ignoreme",
-            "re": "ignoreme",
             "rn": "ignoreme"
         },
         "entry_map": {
@@ -25,6 +26,8 @@
             "2p": "2nd_Person_Plural",
             "3s": "3rd_Person_Singular",
             "3p": "3rd_Person_Plural",
+            "nge": "Grammatical_Notes",
+            "ngn": "Grammatical_Notes_Indonesian",
             "ph": "Pronunciation"
         },
         "sense_map": {
@@ -36,6 +39,8 @@
             "en": "Encyclopedic_Info_Indonesian",
             "ue": "Usage",
             "un": "Usage_Indonesian",
+            "nae": "Anthropological_Notes",
+            "nan": "Anthropological_Notes_Indonesian",
             "Caus": "Causative",
             "Compound": "Compound",
             "Cpart": "Counterpart",
@@ -49,6 +54,7 @@
             "Part": "Meronym",
             "Phase": "Phase",
             "Sim": "Similar",
+            "SynL": "SynL",
             "Sound": "Sound",
             "Spec": "Hyponym",
             "Whole": "Holonym"
@@ -59,13 +65,12 @@
             "lte": "Literal_Meaning",
             "ltn": "Literal_Meaning_Indonesian",
             "nte": "Comment",
-            "ntn": "Comment_Indonesian",
-            "syref": "Synonym"
+            "ntn": "Comment_Indonesian"
         },
         "cross_references": [
-            "syref", "Caus", "Compound", "Cpart", "Derivation", "Gen", "Idiom",
-            "Ninst", "Nug", "ParS", "ParD", "Part", "Phase", "Sim", "Sound",
-            "Spec", "Whole"
+            "Caus", "Compound", "Cpart", "Derivation", "Gen", "Idiom", "Ninst",
+            "Nug", "ParS", "ParD", "Part", "Phase", "Sim", "Sound", "Spec",
+            "SynL", "Whole"
         ],
         "metalanguages": {
             "gxx": "Indonesian"
@@ -73,6 +78,8 @@
         "labels": {
             "en": "Encyclopedic Info (Indonesian)",
             "ltn": "Literal Meaning (Indonesian)",
+            "nan": "Anthropological Notes (Indonesian)",
+            "ngn": "Grammatical Notes (Indonesian)",
             "ntn": "Comment (Indonesian)",
             "ParS": "Parallelism (Same)",
             "ParD": "Parallelism (Different)"
