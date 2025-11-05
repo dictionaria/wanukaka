@@ -1,6 +1,7 @@
 from collections import ChainMap, Counter
 import pathlib
 import re
+import sys
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 
@@ -199,7 +200,8 @@ class Dataset(BaseDataset):
                 return True
             else:
                 headword = entries_by_id[sense['Entry_ID']]['Headword']
-                print(f'\\lx {headword}: missing entry: {entry_id}')
+                msg = f'ERROR \\lx {headword}: unresolved cross-reference: {entry_id}'
+                print(msg, file=sys.stderr)
                 return False
 
         ref_fields = [
