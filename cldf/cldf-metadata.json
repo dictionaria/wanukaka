@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "d79696a",
+            "dc:created": "6423e01",
             "dc:title": "Repository"
         },
         {
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 3656,
+            "dc:extent": 3787,
             "tableSchema": {
                 "columns": [
                     {
@@ -106,6 +106,15 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Grammatical_Notes"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Grammatical_Notes_Indonesian",
+                        "titles": "Grammatical Notes (Indonesian)"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Pronunciation"
                     },
                     {
@@ -146,7 +155,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 4220,
+            "dc:extent": 4398,
             "tableSchema": {
                 "columns": [
                     {
@@ -169,6 +178,15 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
                         "required": true,
                         "name": "Entry_ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Anthropological_Notes"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Anthropological_Notes_Indonesian",
+                        "titles": "Anthropological Notes (Indonesian)"
                     },
                     {
                         "datatype": "string",
@@ -276,6 +294,11 @@
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Sound"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
+                        "name": "SynL"
                     },
                     {
                         "datatype": "string",
@@ -479,6 +502,17 @@
                     },
                     {
                         "columnReference": [
+                            "SynL"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Synonym"
                         ],
                         "reference": {
@@ -508,7 +542,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 1410,
+            "dc:extent": 1419,
             "tableSchema": {
                 "columns": [
                     {
@@ -607,11 +641,6 @@
                     },
                     {
                         "datatype": "string",
-                        "separator": " ; ",
-                        "name": "Synonym"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "alt_translation1"
                     }
                 ],
@@ -644,17 +673,6 @@
                         ],
                         "reference": {
                             "resource": "senses.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    },
-                    {
-                        "columnReference": [
-                            "Synonym"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
                             "columnReference": [
                                 "ID"
                             ]
