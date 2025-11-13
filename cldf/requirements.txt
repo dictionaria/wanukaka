@@ -4,9 +4,9 @@ babel==2.17.0
 bibtexparser==2.0.0b8
 bs4==0.0.2
 cdstarcat==1.5.0
-certifi==2025.10.5
+certifi==2025.11.12
 cldfbench==1.14.2
--e git+https://github.com/dictionaria/wanukaka@6423e01d921341df99d9563a877fb46a147f39d4#egg=cldfbench_wanukaka
+-e git+https://github.com/dictionaria/wanukaka@d04451e8022ff9e7f4475822d57f3018e8848621#egg=cldfbench_wanukaka
 cldfcatalog==1.6.0
 cldfzenodo==2.1.2
 clldutils==3.24.2
@@ -36,7 +36,7 @@ pydictionaria==2.3
 pyglottolog==3.16.0
 Pygments==2.19.2
 pylatexenc==2.10
-pytest==8.4.2
+pytest==9.0.1
 python-dateutil==2.9.0.post0
 rdflib==7.4.0
 referencing==0.37.0
@@ -55,5 +55,6 @@ typing_extensions==4.15.0
 Unidecode==1.4.0
 uritemplate==4.2.0
 urllib3==2.5.0
+wcwidth==0.2.14
 webencodings==0.5.1
 zenodoclient==0.5.1

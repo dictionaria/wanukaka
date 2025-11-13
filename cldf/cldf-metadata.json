@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "6423e01",
+            "dc:created": "d04451e",
             "dc:title": "Repository"
         },
         {
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 3787,
+            "dc:extent": 3790,
             "tableSchema": {
                 "columns": [
                     {
@@ -115,6 +115,20 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Literal_Meaning"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Literal_Meaning_Indonesian",
+                        "titles": "Literal Meaning (Indonesian)"
+                    },
+                    {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "separator": " ; ",
+                        "name": "Media_IDs"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Pronunciation"
                     },
                     {
@@ -145,6 +159,28 @@
                                 "ID"
                             ]
                         }
+                    },
+                    {
+                        "columnReference": [
+                            "Media_IDs"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Media_IDs"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
                     }
                 ],
                 "primaryKey": [
@@ -155,7 +191,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 4398,
+            "dc:extent": 4402,
             "tableSchema": {
                 "columns": [
                     {
@@ -251,15 +287,6 @@
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Instrument_Noun"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Literal_Meaning"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Literal_Meaning_Indonesian",
-                        "titles": "Literal Meaning (Indonesian)"
                     },
                     {
                         "datatype": "string",
@@ -542,7 +569,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 1419,
+            "dc:extent": 1428,
             "tableSchema": {
                 "columns": [
                     {
@@ -635,6 +662,11 @@
                         "titles": "Literal Meaning (Indonesian)"
                     },
                     {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "separator": " ; ",
+                        "name": "Media_IDs"
+                    },
+                    {
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Sense_IDs"
@@ -669,6 +701,28 @@
                     },
                     {
                         "columnReference": [
+                            "Media_IDs"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Media_IDs"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Sense_IDs"
                         ],
                         "reference": {
@@ -687,7 +741,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#MediaTable",
-            "dc:extent": 0,
+            "dc:extent": 421,
             "tableSchema": {
                 "columns": [
                     {
