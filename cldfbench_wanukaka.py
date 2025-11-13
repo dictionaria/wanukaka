@@ -29,6 +29,12 @@ KNOWN_CF_TYPOS = {
     'part': 'Part',
 }
 
+REF_FIELDS = [
+    "Antonym", "Causative", "Compound", "Counterpart", "Derivation",
+    "Holonym", "Hypernym", "Hyponym", "Idiom", "Instrument_Noun",
+    "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "SynL",
+    "Synonym", "Undergoer_Noun",
+]
 
 def fix_crossreference_label(label):
     label = label.strip()
@@ -68,6 +74,17 @@ def preprocess(entry):
             assert marker_counts['de'] < 2, entry
 
     return entry
+
+
+def fix_sfx(pair):
+    if pair[0] == 'sound':
+        return 'sfx', pair[1].replace('D:\\Output1\\', '')
+    else:
+        return pair
+
+
+def preprocess_example(example):
+    return example.__class__(map(fix_sfx, example))
 
 
 def _remove_inline_markers(val):
@@ -141,6 +158,7 @@ class Dataset(BaseDataset):
 
         sfm = reorganize(sfm)
         sfm.visit(preprocess)
+        examples.visit(preprocess_example)
 
         # processing
 
@@ -204,14 +222,8 @@ class Dataset(BaseDataset):
                 print(msg, file=sys.stderr)
                 return False
 
-        ref_fields = [
-            "Antonym", "Causative", "Compound", "Counterpart", "Derivation",
-            "Holonym", "Hypernym", "Hyponym", "Idiom", "Instrument_Noun",
-            "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "SynL",
-            "Synonym", "Undergoer_Noun",
-        ]
         for sense in senses:
-            for field in ref_fields:
+            for field in REF_FIELDS:
                 if (refs := sense.get(field)):
                     sense[field] = [r for r in refs if valid_crossref(sense, r)]
 

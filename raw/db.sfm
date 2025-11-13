@@ -80,8 +80,8 @@
 
 \lx ahu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_a.wav
-\sound D:\Output1\Hendrik_Bera_ahu.wav
+\sound Rada_Boku_a.wav
+\sound Hendrik_Bera_ahu.wav
 \ps n
 \gn anjing
 \ge dog
@@ -91,7 +91,7 @@
 \ln anak anjing
 \le puppy
 \xref EX0011
-\sound D:\Output1\Hendrik_Bera_ahu.wav
+\sound Hendrik_Bera_ahu.wav
 \va aː
 \sd Mammal
 \sd Domesticated animal 
@@ -114,14 +114,14 @@ dimakan)
 \lte forest dog
 \gn kera
 \ge monkey
-\sy ɓoati
+\sy ɓoti
 \sd Mammal
 \bb Mithcell 2008
 
 \lx ai
-\sound D:\Output1\Hendrik_Bera_ai.wav
+\sound Hendrik_Bera_ai.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_ai.wav
+\sound Benyamin_Bora_ai.wav
 \ps n
 \sn 1
 \gn kayu
@@ -207,7 +207,6 @@ dimakan)
 \lf Spec = pingi kabu
 \lf Spec = pedang
 \lf Spec = pou
-\lf Spec = pou ratu
 \lf Spec = rangu
 \lf Spec = rami
 \lf Spec = rauta
@@ -316,7 +315,7 @@ pestle
 
 \lx ama
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_ama.wav
+\sound Hili_Gali_ama.wav
 \ps n
 \sn 1
 \gn bapak; ayah
@@ -358,9 +357,9 @@ melalui kelahiran
 \sd Old person
 
 \lx aming
-\sound D:\Output1\Hendrik_Bera_amingu.wav
+\sound Hendrik_Bera_amingu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_amming.wav
+\sound Rahel_Rada_amming.wav
 \ps v
 \sn 1
 \gn datang
@@ -396,8 +395,8 @@ important for its kind
 \ltn anak yang masih menyusu
 \ps n
 \gn bayi yang belum disapih
-\ge baby that still depends on its
-mother’s milk for nourishment
+\ge baby that still depends on its mother’s milk for nourishment
+\lf Phase = lakeaɗa
 \bb Gunawan
 \sd Baby
 
@@ -415,7 +414,7 @@ mother’s milk for nourishment
 ZC
 \lf Cpart = loaka
 \sd Related by birth 
-\sound D:\Output1\Hendrik_Bera_ana_kaɓini.wav
+\sound Hendrik_Bera_ana_kaɓini.wav
 
 \lx ana kaɓini watu mata
 \ps n
@@ -442,6 +441,7 @@ usia masih menyusui
 \ps n
 \gn buah pinang yang masih muda
 \ge young areca nut
+\lf Phase = winu
 
 \lx ana kara
 \ps n
@@ -466,6 +466,7 @@ usia masih menyusui
 \gn sampan, perahu
 \ge rowboat, canoe
 \va ana kora
+\sd Boat
 
 \lx ana kuhi
 \ps n
@@ -517,7 +518,8 @@ menikah
 \gn pria sebagai saudara dari saudari wanitanya
 \ge brother of a sister
 \lf Cpart = ana wini
-\sound D:\Output1\Hendrik_Bera_anmoni.wav
+\sound Hendrik_Bera_anmoni.wav
+\sd Related by birth
 \xref EX0871
 \xref EX0545
 
@@ -526,6 +528,7 @@ menikah
 \ps n
 \gn kakak tertua
 \ge eldest sibling
+\sd Related by birth
 \bb Mitchell 2008
 
 \lx ana panaka
@@ -533,6 +536,7 @@ menikah
 \gn anak lebih muda
 \ge younger child
 \sy kamuri
+\sd Related by birth
 \bb Mitchell 2008
 
 \lx ana panuangu
@@ -545,6 +549,7 @@ menikah
 \ps n
 \gn bayi, anak yang masih kecil
 \ge baby
+\lf Phase = lakeaɗa
 \sd Baby
 
 \lx ana ta uma
@@ -575,7 +580,7 @@ house, junior to a great house
 \xref EX0546
 \xref EX0872
 \lf Cpart = ana moni
-\sound D:\Output1\Hendrik_Bera_anwini.wav
+\sound Hendrik_Bera_anwini.wav
 
 \lx anakarai
 \ps n
@@ -597,8 +602,8 @@ house, junior to a great house
 \lx angu
 \hm 1
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_angu.wav
-\sound D:\Output1\Hendrik_Bera_angu.wav
+\sound Bertha_Be'i_angu.wav
+\sound Hendrik_Bera_angu.wav
 \ps v
 \gn makan, memakan makanan
 \de to eat, to have a meal
@@ -667,7 +672,7 @@ compounds below)
 
 \lx apar
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_apar.wav
+\sound Alexander_Bora_apar.wav
 \ps n
 \gn lemak
 \ge fat
@@ -686,9 +691,9 @@ compounds below)
 \lf Compound = api powar
 \lf Compound = api ratu
 \lf Compound = api takul
-\sound D:\Output1\Hendrik_Bera_apy.wav
+\sound Hendrik_Bera_apy.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_apy.wav
+\sound Joni_Jowa_Keju_apy.wav
 
 \lx api powar
 \ps n
@@ -741,7 +746,7 @@ somewhere
 
 \lx aqa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_aqa.wav
+\sound Bertha_Be'i_aqa.wav
 \ps n
 \sn 1
 \gn mulut
@@ -759,11 +764,11 @@ somewhere
 \lx arawei
 \ps n
 \ph ar(a)wei
-\sound D:\Output1\Hendrik_Bera_arwei.wav
+\sound Hendrik_Bera_arwei.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_arwei.wav
-\le spouse
-\ln suami atau isteri
+\sound Hili_Gali_arwei.wav
+\ge wife
+\gn isteri
 \sd Related by marriage 
 \lf Cpart = lá
 \lf Gen = oli uma
@@ -795,7 +800,7 @@ happening which will be faced
 \ue impolite
 \un kurang sopan
 \sd Social class
-\sound D:\Output1\Hendrik_Bera_ata.wav
+\sound Hendrik_Bera_ata.wav
 \sy ana ta uma
 \lf Cpart = maraba
 
@@ -821,9 +826,9 @@ happening which will be faced
 \sd Social class
 
 \lx ati
-\sound D:\Output1\Hendrik_Bera_ati.wav
+\sound Hendrik_Bera_ati.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_ati.wav
+\sound Bertha_Be'i_ati.wav
 \ps n
 \gn hati, organ hati
 \ge liver
@@ -851,13 +856,14 @@ happening which will be faced
 
 \lx awang
 \ps n
+\ph ˈawã(ŋ)
 \sn 1
 \gn langit, angkasa
 \ge sky
 \xref EX1020
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_awang.wav
-\sound D:\Output1\Hendrik_Bera_awang.wav
+\sound Joni_Jowa_Keju_awang.wav
+\sound Hendrik_Bera_awang.wav
 \sd Sky 
 \sn 2
 \gn surga
@@ -865,9 +871,9 @@ happening which will be faced
 \sy hurga
 
 \lx awu
-\sound D:\Output1\Hendrik_Bera_aw.wav
+\sound Hendrik_Bera_aw.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_awu.wav
+\sound Joni_Jowa_Keju_awu.wav
 \ps n
 \gn abu; warna abu-abu
 \ge ashes; grey
@@ -882,7 +888,7 @@ happening which will be faced
 \xref EX0033
 
 \lx aya
-\sound D:\Output1\Hendrik_Bera_aya.wav
+\sound Hendrik_Bera_aya.wav
 \ps n
 \sn 1
 \gn kakak
@@ -897,7 +903,7 @@ happening which will be faced
 \bb Mitchell 2008
 
 \lx babaru
-\sound D:\Output1\Hendrik_Bera_babaru.wav
+\sound Hendrik_Bera_babaru.wav
 \va baru
 \ps n
 \gn pagi
@@ -929,8 +935,8 @@ happening which will be faced
 \ps v
 \ph bah(a)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_bah.wav
-\sound D:\Output1\Hendrik_Bera_baha.wav
+\sound Joni_Jowa_Keju_bah.wav
+\sound Hendrik_Bera_baha.wav
 \gn basah
 \ge wet
 \sd Wet
@@ -1140,10 +1146,10 @@ keponakan
 
 \lx baru wehang
 \ps adv
-\ph bar(u) ˈwehãŋ
+\ph bar(u) ˈwehɑ̃(ŋ)
 \gn besok
 \ge tomorrow
-\sound D:\Output1\Hendrik_Bera_baru_wehong.wav
+\sound Hendrik_Bera_baru_wehong.wav
 \sd Yesterday, today, tomorrow 
 
 \lx bata
@@ -1164,7 +1170,7 @@ keponakan
 \va bawu
 \va bou
 \ph ba(w)u
-\sound D:\Output1\Hendrik_Bera_bawu.wav
+\sound Hendrik_Bera_bawu.wav
 \ps v
 \gn bengkak
 \ge to swell, swollen
@@ -1234,7 +1240,7 @@ things
 
 \lx belar
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_belar.wav
+\sound Joni_Jowa_Keju_belar.wav
 \ps v
 \gn lebar
 \ge wide
@@ -1334,6 +1340,7 @@ things
 \ps n
 \gn dayung; mendayung
 \ge paddle, oar; to row
+\sd Boat
 
 \lx boili
 \ps n
@@ -1385,7 +1392,7 @@ things
 \bb Mitchell 2008
 
 \lx boja
-\sound D:\Output1\Tomas_Tagu_Dodu_boja.wav
+\sound Tomas_Tagu_Dodu_boja.wav
 \ps n
 \gn ketimun besar
 \ge k.o. squash plant
@@ -1532,7 +1539,7 @@ birth, as in adoption
 \bb Gunawan
 
 \lx bowa
-\sound D:\Output1\Hendrik_Bera_bowa.wav
+\sound Hendrik_Bera_bowa.wav
 \ps n
 \sn 1
 \gn lubang
@@ -1553,8 +1560,8 @@ penampungan bocor
 \lx buatu
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_buot.wav
-\sound D:\Output1\Hendrik_Bera_buatu.wav
+\sound Joni_Jowa_Keju_buot.wav
+\sound Hendrik_Bera_buatu.wav
 \gn berat; berat bobotnya
 \ge heavy
 \sd Weigh
@@ -1569,8 +1576,7 @@ penampungan bocor
 \va bura
 \ps v
 \gn jaraknya sangat jauh, nyaris tak
-terlihat; terlihat sayup-sayup karena
-objeknya jauh
+terlihat; terlihat sayup-sayup karena objeknya jauh
 \ge distant, barely visible; faintly visible in the distance
 \xref EX0117
 
@@ -1585,9 +1591,10 @@ objeknya jauh
 \sn 2
 \gn habis dimakan binatang
 \ge eaten by an animal
+\xref EX1524
 
 \lx buha
-\sound D:\Output1\Hendrik_Bera_buha.wav
+\sound Hendrik_Bera_buha.wav
 \ps n
 \gn busa
 \ge foam
@@ -1734,7 +1741,7 @@ stick as a tool to dig holes.
 
 \lx ɓadil
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_ɓadil.wav
+\sound Hili_Gali_ɓadil.wav
 \ps n
 \sn 1
 \gn bedil, senapan
@@ -1762,13 +1769,13 @@ fighting
 \gn gonggong
 \ge to bark
 \xref EX0409
-\sound D:\Output1\Hendrik_Bera_ɓagga.wav
+\sound Hendrik_Bera_ɓagga.wav
 \sd Animal sounds
 \cf ahu
 
 \lx ɓaggi
 \va ɓagi
-\sound D:\Output1\Hendrik_Bera_ɓagi.wav
+\sound Hendrik_Bera_ɓagi.wav
 \ps n
 \sy meiku
 \gn pinggang
@@ -1807,7 +1814,7 @@ fighting
 
 \lx ɓakul
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_ɓakul.wav
+\sound Joni_Jowa_Keju_ɓakul.wav
 \ps v
 \sy tuka
 \an merah
@@ -1847,7 +1854,7 @@ fighting
 \gn kembali, pulang
 \ge to come back, return home
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_ɓali.wav
+\sound Rahel_Rada_ɓali.wav
 \sd Return
 
 \lx ɓali ɓugi
@@ -1929,9 +1936,8 @@ husband’s brothers |fv{ɓalu}.
 
 \lx ɓalu
 \hm 2
-\ps adj
-\gn buah menjelang masak
-(modok)
+\ps v
+\gn buah menjelang masak (modok)
 \ge almost ripe
 \xref EX0042
 
@@ -1993,7 +1999,7 @@ husband’s brothers |fv{ɓalu}.
 \lx ɓari
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_ɓari.wav
+\sound Benyamin_Bora_ɓari.wav
 \gn bagi, membagi-bagikan
 \ge to divide up, distribute
 \cf haɓaring
@@ -2054,7 +2060,7 @@ forehead
 \lx ɓeara
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_ɓeara.wav
+\sound Benyamin_Bora_ɓeara.wav
 \sn 1
 \gn belah, membelah, memecahkan sesuatu benda
 \de to split, break apart
@@ -2104,7 +2110,7 @@ forehead
 \ge thumb
 
 \lx ɓei rapu
-\sound D:\Output1\Hendrik_Bera_ɓei_rapu.wav
+\sound Hendrik_Bera_ɓei_rapu.wav
 \ps n
 \gn tungku api di ruang bagian
 tengah rumah
@@ -2276,7 +2282,7 @@ the house
 
 \lx ɓina
 \ps n
-\sound D:\Output1\Hendrik_Bera_ɓina.wav
+\sound Hendrik_Bera_ɓina.wav
 \sn 1
 \gn pintu; gerbang
 \ge door; gate
@@ -2576,7 +2582,7 @@ self-important
 
 \lx ɓoru
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_ɓoru.wav
+\sound Alexander_Bora_ɓoru.wav
 \ps n
 \gn tamban, sardin
 \ge sardines, herrings, sprats
@@ -2720,7 +2726,7 @@ self-important
 
 \lx ɓuku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_buk.wav
+\sound Riada_Yagi_buk.wav
 \ps n
 \hm 1
 \gn siput atau keong di darat
@@ -2929,9 +2935,9 @@ reconcile
 \bb Mitchell 2008
 
 \lx daqah
-\sound D:\Output1\Hendrik_Bera_daqah.wav
+\sound Hendrik_Bera_daqah.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_daqah.wav
+\sound Riada_Yagi_daqah.wav
 \ps part
 \ge not
 \gn tidak
@@ -2968,7 +2974,7 @@ reconcile
 \gn berdiri, mendirikan
 \sd Posture
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_dedi.wav
+\sound Hili_Gali_dedi.wav
 
 \lx dedi
 \hm 2
@@ -3222,9 +3228,9 @@ lacking
 
 \lx doungu
 \hm 1
-\sound D:\Output1\Hendrik_Bera_dowungu.wav
+\sound Hendrik_Bera_dowungu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_doung.wav
+\sound Joni_Jowa_Keju_doung.wav
 \ps n
 \gn tahun
 \ge year
@@ -3266,7 +3272,7 @@ bergerak
 
 \lx duka
 \ps v
-\sound D:\Output1\Hendrik_Bera_dukka.wav
+\sound Hendrik_Bera_dukka.wav
 \gn habis, selesai
 \ge be be finished, used up, run out of
 \sy japu
@@ -3430,7 +3436,8 @@ form is |fv{na}.
 \ge to crawl, creep
 
 \lx ɗaga(ng)
-\sound D:\Output1\Hendrik_Bera_ɗagang.wav
+\sound Hendrik_Bera_ɗagang.wav
+\ph ˈɗagɑ̃(ŋ)
 \ps v
 \sn 1
 \gn jual, menjual
@@ -3443,20 +3450,20 @@ form is |fv{na}.
 \lx ɗaggu
 \ps v
 \gn selalu dibawa serta; selalu bersama-sama
-\ge to always carry along; always be  together
+\ge to always carry along; always be together
 \xref EX0031
 
 \lx ɗagit
 \ps adv
 \sn 1
 \gn tak jauh
-\ge not far
+\ge near, not far
 \xref EX0135
 \xref EX0121
 \xref EX1488
 \sn 2
 \gn tak lama
-\ge not long
+\ge not long (time)
 
 \lx ɗahing
 \ps v
@@ -3491,7 +3498,7 @@ form is |fv{na}.
 \ps v
 \sn 1
 \gn tak bisa
-\ge to cannot, be impossible
+\ge to not be able to, be impossible
 \xref EX0166
 \sn 2
 \gn siap dihadapi, siap dilawan
@@ -3506,7 +3513,7 @@ form is |fv{na}.
 \xref EX0170
 
 \lx ɗangu
-\sound D:\Output1\Hendrik_Bera_ɗangu.wav
+\sound Hendrik_Bera_ɗangu.wav
 \ps quant
 \sy majangi
 \sy madaupu
@@ -3557,11 +3564,14 @@ kena api (terbakar)
 \an wawa
 \sd Up
 
-\lx ɗeatang
+\lx ɗeata(ng)
+\ph ˈɗeatɑ̃(ŋ)
 \ps v
 \gn naik
-\ge to go up
-\sound D:\Output1\Hendrik_Bera_ɗeatang.wav
+\ge to go up; to climb up
+\an puru(ng)
+\xref EX0001
+\sound Hendrik_Bera_ɗeatang.wav
 
 \lx ɗebak
 \ps v
@@ -3594,8 +3604,9 @@ objek tertentu
 \gn angkat ke atas, tinggikan.
 
 \lx ɗeha(ng)
+\ph ˈɗehɑ̃(ŋ)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_ɗehang.wav
+\sound Joni_Jowa_Keju_ɗehang.wav
 \ps v
 \gn naik
 \ge go up
@@ -3919,7 +3930,7 @@ deep sea
 \ge midnight
 
 \lx ɗua maɗung
-\sound D:\Output1\Hendrik_Bera_ɗua_maɗung.wav
+\sound Hendrik_Bera_ɗua_maɗung.wav
 \ps adv
 \gn lusa
 \ge the day after tomorrow
@@ -3936,7 +3947,7 @@ deep sea
 
 \lx ɗua-maquna
 \ph ɗu(a)maʔon(a)
-\sound D:\Output1\Hendrik_Bera_ɗomaqon.wav
+\sound Hendrik_Bera_ɗomaqon.wav
 \ps adv
 \gn kemarin dulu
 \ge the day before yesterday
@@ -3950,7 +3961,7 @@ deep sea
 \xref EX0221
 
 \lx ɗuda
-\sound D:\Output1\Hendrik_Bera_taɗuɗa.wav
+\sound Hendrik_Bera_taɗuɗa.wav
 \ps pron
 \gn kita
 \ge we (incl)
@@ -4138,7 +4149,7 @@ deep sea
 \sd Rain 
 
 \lx eingu
-\sound D:\Output1\Hendrik_Bera_einguna.wav
+\sound Hendrik_Bera_einguna.wav
 \ps v
 \gn mempunyai, memiliki
 \ge to have, possess, own, to exist
@@ -4216,7 +4227,7 @@ deep sea
 
 \lx galu
 \va gallu
-\sound D:\Output1\Hendrik_Bera_gallu.wav
+\sound Hendrik_Bera_gallu.wav
 \ps n
 \sn 1
 \gn pagar; memagari
@@ -4244,7 +4255,7 @@ the village spirits
 \lx gana nya
 \va gananya
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_ganany.wav
+\sound Riada_Yagi_ganany.wav
 \ps adv
 \gn apa
 \ge what
@@ -4358,14 +4369,14 @@ matrilineal house
 \lx geara ya
 \va gera ya
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_gerey.wav
+\sound Riada_Yagi_gerey.wav
 \ps adv
 \gn siapa
 \ge who
-\xref EX1205
+\xref EX1421
 
 \lx gegi
-\sound D:\Output1\Hendrik_Bera_gegi.wav
+\sound Hendrik_Bera_gegi.wav
 \ps n
 \gn laba-laba
 \ge spider
@@ -4435,16 +4446,8 @@ the ritual |fv{Ɓijalung} in
 
 \lx geqa tuku watu
 \ps n
-\gn rumah mitra yang memegang
-kewajiban ritual timbal-balik
-untuk mengantar roh leluhur
-keluar kampung pada upacara
-kematian, sambil mengetukkan
-dua buah batu
-\ge ritual partner house
-responsible for escorting
-spirits of the dead from the
-village
+\gn rumah mitra yang memegang kewajiban ritual timbal-balik untuk mengantar roh leluhur keluar kampung pada upacara kematian, sambil mengetukkan dua buah batu
+\ge ritual partner house responsible for escorting spirits of the dead from the village
 \bb Gunawan
 \cf geqa
 
@@ -4603,7 +4606,7 @@ memperhatikan
 \ge rel
 
 \lx habali
-\sound D:\Output1\Hendrik_Bera_nu_habali.wav
+\sound Hendrik_Bera_nu_habali.wav
 \ps n
 \gn luar
 \ge outside
@@ -4629,7 +4632,7 @@ memperhatikan
 \lf Sim = nyiba
 
 \lx habayang
-\sound D:\Output1\Hendrik_Bera_habayang.wav
+\sound Hendrik_Bera_habayang.wav
 \ps v
 \ge to pray
 \gn sembahyang, ibada, doa
@@ -4685,9 +4688,9 @@ memperhatikan
 
 \lx habuang
 \ph habuaŋ(u)
-\sound D:\Output1\Hendrik_Bera_habuangu.wav
+\sound Hendrik_Bera_habuangu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_habuang.wav
+\sound Joni_Jowa_Keju_habuang.wav
 \ps n
 \gn kabut; udara berkabut
 \ge fog; misty air
@@ -4725,7 +4728,7 @@ memperhatikan
 \sd Container 
 
 \lx haburung
-\sound D:\Output1\Hendrik_Bera_haburung.wav
+\sound Hendrik_Bera_haburung.wav
 \ps n
 \gn embun
 \ge dew
@@ -4890,7 +4893,7 @@ norms.
 \sd Ceremony 
 
 \lx haɓali(ng)
-\sound D:\Output1\Hendrik_Bera_habaling.wav
+\sound Hendrik_Bera_habaling.wav
 \ps v
 \gn balik; membalikkan posisi
 badan; ganti; balik posisi
@@ -4998,7 +5001,7 @@ jumlah banyak
 \va haɓoqu
 \va haɓuɓu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_haɓoqu.wav
+\sound Bertha_Be'i_haɓoqu.wav
 \ps v
 \sn 1
 \gn isap; mengisap
@@ -5044,7 +5047,7 @@ kayu)
 \lx hadanga
 \ph hadang(a)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_hadang.wav
+\sound Joni_Jowa_Keju_hadang.wav
 \ps v
 \gn sempit; tidak lebar; tidak luas
 \ge narrow; not wide; not spacious
@@ -5110,11 +5113,8 @@ kayu)
 
 \lx hadoka
 \ps n
-\gn kamar muka; kamar tempat
-tidur untuk anak-anak yang
-sudah besar
-\ge front room; room used for
-older children to sleep
+\gn kamar muka; kamar tempat tidur untuk anak-anak yang sudah besar
+\ge front room; room used for older children to sleep
 \bb Gunawan
 \bb Mitchell 2008
 
@@ -5524,7 +5524,7 @@ spirits
 
 \lx haka
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_haka.wav
+\sound Rada_Boku_haka.wav
 \ps v
 \gn gali; menggali lubang
 \ge to dig; to excavate a hole
@@ -5625,7 +5625,7 @@ school
 \sd Clothing
 
 \lx hakuɗu
-\sound D:\Output1\Hendrik_Bera_hakuɗuk.wav
+\sound Hendrik_Bera_hakuɗuk.wav
 \ps quant
 \gn sedikit
 \ge a little; a small amount
@@ -5672,8 +5672,8 @@ school
 
 \lx halaku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_halaku.wav
-\sound D:\Output1\Hendrik_Bera_halaku.wav
+\sound Rahel_Rada_halaku.wav
+\sound Hendrik_Bera_halaku.wav
 \ps v
 \gn jalan; berjalan
 \ge to walk
@@ -5906,9 +5906,10 @@ still containing empty grains
 \sd Fishing
 
 \lx hamanu
-\sound D:\Output1\Hendrik_Bera_hamanu.wav
+\ph haˈman(u)
+\sound Hendrik_Bera_hamanu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_haman.wav
+\sound Benyamin_Bora_haman.wav
 \ps v
 \gn memegang
 \ge to hold, keep
@@ -5920,8 +5921,8 @@ still containing empty grains
 
 \lx hamati
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_hamati.wav
-\sound D:\Output1\Hendrik_Bera_hamati.wav
+\sound Benyamin_Bora_hamati.wav
+\sound Hendrik_Bera_hamati.wav
 \mr ha-mati
 \ps v
 \gn membunuh
@@ -5940,7 +5941,7 @@ still containing empty grains
 
 \lx hameara
 \ps v
-\sound D:\Output1\Hendrik_Bera_hamera.wav
+\sound Hendrik_Bera_hamera.wav
 \gn sama; sama besar; sama ukuran
 \ge same; of equal size
 \sy meara
@@ -5993,8 +5994,8 @@ menjinakkan diri, menyerah
 
 \lx hamula
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_hamula.wav
-\sound D:\Output1\Hendrik_Bera_hamula.wav
+\sound Benyamin_Bora_hamula.wav
+\sound Hendrik_Bera_hamula.wav
 \ps v
 \gn tanam; menanam anakan benih
 tanaman padi, pisang, dan
@@ -6084,12 +6085,12 @@ legumes, and others.
 \gn seratus; seratus buah
 \ge one hundred
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_hangahu.wav
+\sound Bertha_Be'i_hangahu.wav
 \sd Cardinal numbers
 
 \lx hangahu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_hangahu.wav
+\sound Bertha_Be'i_hangahu.wav
 \hm 2
 \ps v
 \sn 1
@@ -6174,7 +6175,7 @@ breath
 \gn panjat; memanjat pohon
 \ge to climb (a tree)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_hang.wav
+\sound Joni_Jowa_Keju_hang.wav
 
 \lx hangu
 \hm 2
@@ -6706,7 +6707,7 @@ adalah: |fv{palolu(ng)} atau
 
 \lx hawanguk
 \ps v
-\sound D:\Output1\Hendrik_Bera_hawangu.wav
+\sound Hendrik_Bera_hawangu.wav
 \gn individu yang lainnya
 \ge another person; another individual
 
@@ -6879,7 +6880,7 @@ adalah: |fv{palolu(ng)} atau
 \sd Parts of a building
 
 \lx heɗa(ng)
-\sound D:\Output1\Hendrik_Bera_hedang.wav
+\sound Hendrik_Bera_hedang.wav
 \ps n
 \gn rak, tempat simpanan
 \ge rack; shelf; storage space (made of bamboo or wood, used for storing household items)
@@ -6988,7 +6989,7 @@ livestock barter value).
 \ge to escape; to be spared, to not be affected by, to dodge
 \xref EX0394
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_heqit.wav
+\sound Rahel_Rada_heqit.wav
 
 \lx herang
 \ps v
@@ -7026,7 +7027,7 @@ livestock barter value).
 \lx hí
 \hm 1
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_hi.wav
+\sound Rada_Boku_hi.wav
 \ps v
 \sn 1
 \gn beli; membeli
@@ -7080,9 +7081,9 @@ livestock barter value).
 \lx hiɗu
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_hit.wav
+\sound Joni_Jowa_Keju_hit.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_hiɗu.wav
+\sound Joni_Jowa_Keju_hiɗu.wav
 \sy kadauku
 \sy kapiala
 \gn sakit; sakit berat dalam waktu lama
@@ -7172,6 +7173,15 @@ are directed at someone else.
 \gn menyikuti
 \ge to jab with the elbow
 
+\lx uli
+\hm 1
+\ps n
+\ge rudder
+\gn kemudi (pada perahu)
+\bb Mitchell 2008
+\lf Cpart = leaɗu teana
+\sd Boat
+
 \lx hika
 \ps v
 \gn pisah; memisahkan; asing; mengasingkan
@@ -7219,7 +7229,7 @@ are directed at someone else.
 \lx hina
 \ps n
 \mr hi-na
-\sound D:\Output1\Hendrik_Bera_hina.wav
+\sound Hendrik_Bera_hina.wav
 \gn harganya; nilainya
 \ge price, value
 
@@ -7301,6 +7311,7 @@ are directed at someone else.
 \lf Derivation = pahiwi
 \le anchorage
 \ln pelabuhan
+\sd Boat
 
 \lx hoaɗa
 \ps v
@@ -7337,6 +7348,7 @@ are directed at someone else.
 \xref EX0415
 
 \lx hoba
+\hm 1
 \ps v
 \gn bujuk; membujuk
 \ge to coax; to soothe
@@ -7344,6 +7356,7 @@ are directed at someone else.
 \xref EX0417
 
 \lx hoba
+\hm 2
 \va hoaba
 \ps n
 \gn kubangan; telaga; danau kecil
@@ -7552,7 +7565,7 @@ a stranger
 
 \lx hou
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_hou.wav
+\sound Bertha_Be'i_hou.wav
 \ps v
 \sy dangu
 \gn menangis
@@ -7650,7 +7663,7 @@ preparation
 
 \lx huhu
 \ps n
-\sound D:\Output1\Hendrik_Bera_huhu1.wav
+\sound Hendrik_Bera_huhu1.wav
 \sn 1
 \gn susu; air susu; menyusui
 \ge milk; to nurse
@@ -7687,7 +7700,7 @@ house-set (|fv{uma} or
 \gn menghukum
 \ge to punish
 \xref EX0437
-\sound D:\Output1\Hendrik_Bera_hukum.wav
+\sound Hendrik_Bera_hukum.wav
 \sd Teach
 
 \lx hulat
@@ -7858,7 +7871,7 @@ father’s house
 \sd Move 
 
 \lx iata
-\sound D:\Output1\Hendrik_Bera_ɗeta.wav
+\sound Hendrik_Bera_ɗeta.wav
 \ps pron
 \gn kita
 \ge we; us (inclusive)
@@ -8028,7 +8041,7 @@ plum)
 \lx ina
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_iana.wav
+\sound Hili_Gali_iana.wav
 \va iana
 \np The variant |fv{iana} is
 considered more polite.
@@ -8072,7 +8085,7 @@ atau |fv{kabisu})
 
 \lx inu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_inung.wav
+\sound Bertha_Be'i_inung.wav
 \ps v
 \gn minum; meminum
 \ge to drink
@@ -8099,7 +8112,7 @@ atau |fv{kabisu})
 
 \lx iru
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_iru.wav
+\sound Bertha_Be'i_iru.wav
 \ps n
 \gn hidung
 \ge nose
@@ -8113,15 +8126,15 @@ atau |fv{kabisu})
 \sy ɓoti
 \sd Sense, perceive
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_ita.wav
+\sound Bertha_Be'i_ita.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_ita.wav
-\sound D:\Output1\Hendrik_Bera_ita.wav
+\sound Benyamin_Bora_ita.wav
+\sound Hendrik_Bera_ita.wav
 
 \lx itang
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_itang.wav
+\sound Benyamin_Bora_itang.wav
 \gn melihat sesuatu benda atau objek
 \ge to look at; to observe
 
@@ -8172,7 +8185,7 @@ plain or implosive
 \ps v
 \hm 1
 \sy hala
-\sy doku-
+\sy doku
 \gn salah; bersalah
 \ge wrong; guilty
 
@@ -8325,9 +8338,9 @@ things
 \xref EX0018
 
 \lx juɗa
-\sound D:\Output1\Hendrik_Bera_juɗa.wav
+\sound Hendrik_Bera_juɗa.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_juɗa.wav
+\sound Hili_Gali_juɗa.wav
 \ps v
 \ge to sleep
 \gn tidur
@@ -8339,7 +8352,7 @@ things
 \ge drowsy, sleepy
 
 \lx juja
-\sound D:\Output1\Hendrik_Bera_juja.wav
+\sound Hendrik_Bera_juja.wav
 \ps v
 \gn gosok
 \ge to scratch, rub
@@ -8359,7 +8372,7 @@ things
 \lx jura
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_jura.wav
+\sound Rada_Boku_jura.wav
 \gn tinju; meninju
 \ge to box; to punch
 \xref EX0495
@@ -8382,7 +8395,7 @@ genggaman tangan
 \lx ĵaga
 \ph ʄag(a)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_ʄag.wav
+\sound Joni_Jowa_Keju_ʄag.wav
 \ps v
 \gn tinggi
 \ge tall, high
@@ -8580,7 +8593,7 @@ lain
 \ge only this; nothing else
 
 \lx ĵiata
-\sound D:\Output1\Hendrik_Bera_ɗeta.wav
+\sound Hendrik_Bera_ɗeta.wav
 \ps pron
 \gn kita
 \ge we (incl)
@@ -8693,7 +8706,7 @@ boleh
 \ge enough
 
 \lx ĵou
-\sound D:\Output1\Hendrik_Bera_ʄiwu.wav
+\sound Hendrik_Bera_ʄiwu.wav
 \ps n
 \lf Gen = kaboku
 \gn ikan hiu
@@ -8823,12 +8836,18 @@ guitar
 \ge receive, accept
 \xref EX0497
 
-\lx ka
+\lx =ka
 \ps adv
+\ng Indicates perfective aspect. 
 \gn sudah
 \ge already
+\xref EX0118
+\xref EX0183
+\xref EX0184
+\xref EX0182
+\xref EX0373
 
-\lx ka-
+\lx ka=
 \ps conj
 \gn agar ... segera lakukan sesuatu
 \ge so that, in order to
@@ -8842,7 +8861,7 @@ guitar
 \1i kada
 
 \lx kaba
-\sound D:\Output1\Hendrik_Bera_kaba.wav
+\sound Hendrik_Bera_kaba.wav
 \ps n
 \sn 1
 \gn kapas 
@@ -8868,7 +8887,7 @@ guitar
 \sd Hit 
 \gn tampar; menampar pada bagian pipi dengan telapak jari tangan
 \ge slap (on cheek with fingers)
-\sound D:\Output1\Hendrik_Bera_kababa_ya.wav
+\sound Hendrik_Bera_kababa_ya.wav
 \sy kapaku2
 
 \lx kabaɗik
@@ -8883,7 +8902,7 @@ guitar
 \ge difficult; hard
 
 \lx kabaku
-\sound D:\Output1\Hendrik_Bera_kabaku.wav
+\sound Hendrik_Bera_kabaku.wav
 \ps n
 \gn lutut
 \ge knee
@@ -8977,7 +8996,7 @@ vomit fruit, awl tree, cheesefruit
 
 \lx kabei
 \ps n
-\sound D:\Output1\Hendrik_Bera_kabei.wav
+\sound Hendrik_Bera_kabei.wav
 \sn 1
 \gn kacang; kacang tanah
 \ge peanut; nut
@@ -9072,9 +9091,9 @@ bulk
 \ge to gather; crowd together
 
 \lx kaboku
-\sound D:\Output1\Hendrik_Bera_kaboku.wav
+\sound Hendrik_Bera_kaboku.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_kaboku.wav
+\sound Alexander_Bora_kaboku.wav
 \ps n
 \gn ikan
 \ge fish
@@ -9125,7 +9144,7 @@ consumption
 \bb Gunawan
 
 \lx kabotu
-\sound D:\Output1\Hendrik_Bera_kabotu.wav
+\sound Hendrik_Bera_kabotu.wav
 \ps n
 \gn alat kelamin wanita
 \ge vagina
@@ -9149,8 +9168,8 @@ riverbank
 \lx kabu
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kabu.wav
-\sound D:\Output1\Hendrik_Bera_kabu.wav
+\sound Bertha_Be'i_kabu.wav
+\sound Hendrik_Bera_kabu.wav
 \sn 1
 \gn perut, bagian perut
 \ge belly, abdomen, stomach
@@ -9192,7 +9211,7 @@ plain or implosive
 
 \lx kabungu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kabungu.wav
+\sound Hili_Gali_kabungu.wav
 \ps n
 \gn bubungan rumah
 \ge ridge of a house roof
@@ -9214,7 +9233,7 @@ plain or implosive
 
 \lx kabutik
 \ps v
-\sound D:\Output1\Hendrik_Bera_kabutit.wav
+\sound Hendrik_Bera_kabutit.wav
 \gn bicara dengan suara berbisik-bisik
 \ge to whisper
 \sd Communication
@@ -9254,7 +9273,7 @@ plain or implosive
 
 \lx kaɓaki
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kaɓaki.wav
+\sound Hili_Gali_kaɓaki.wav
 \ps n
 \gn bahu; pundak
 \ge shoulder
@@ -9345,7 +9364,7 @@ magic
 \xref EX0514
 
 \lx kaɓalla
-\sound D:\Output1\Hendrik_Bera_kaɓala.wav
+\sound Hendrik_Bera_kaɓala.wav
 \ps n
 \gn guntur; petir
 \ge thunder; lightning
@@ -9409,7 +9428,7 @@ defecation or childbirth)
 
 \lx kaɓeana
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_kaɓeana.wav
+\sound Rada_Boku_kaɓeana.wav
 \ps v
 \gn lempar; melempar
 \ge to throw
@@ -9426,7 +9445,7 @@ defecation or childbirth)
 
 \lx kaɓeawu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_kabeau.wav
+\sound Riada_Yagi_kabeau.wav
 \ps n
 \gn katak; kodok
 \ge frog; toad
@@ -9531,7 +9550,7 @@ preparation
 \sy kapaki
 
 \lx kaɓihu
-\sound D:\Output1\Hendrik_Bera_kaɓihu.wav
+\sound Hendrik_Bera_kaɓihu.wav
 \ps n
 \sn 1
 \gn sudut
@@ -9655,7 +9674,7 @@ preparation
 \lx kaɓoku
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_kaɓoku.wav
+\sound Alexander_Bora_kaɓoku.wav
 \gn ular besar
 \ge large snake
 \sd Snake
@@ -9677,7 +9696,7 @@ preparation
 \ge large gathering of people at a place, causing much expense and material loss for the hosting family
 
 \lx kaɓoqak
-\sound D:\Output1\Hendrik_Bera_kaɓoak.wav
+\sound Hendrik_Bera_kaɓoak.wav
 \ps n
 \gn kupu-kupu
 \ge butterfly
@@ -9820,7 +9839,7 @@ berguling diri di tanah
 
 \lx kaɓuni(ng)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kaɓoning.wav
+\sound Joni_Jowa_Keju_kaɓoning.wav
 \ps v
 \gn sembunyi, menyembunyikan, bersembunyi
 \ge to hide
@@ -9897,11 +9916,11 @@ gajah
 \ge sick, ill, hurt
 \sy hiɗu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kadauk.wav
+\sound Joni_Jowa_Keju_kadauk.wav
 
 \lx kadekal
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kadekal.wav
+\sound Joni_Jowa_Keju_kadekal.wav
 \ps v
 \gn naik, mendaki
 \ge go up, ascend to
@@ -9944,7 +9963,7 @@ gajah
 
 \lx kadoku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kadok.wav
+\sound Joni_Jowa_Keju_kadok.wav
 \ps v
 \gn kering, mengering
 \ge dry; become dry
@@ -10015,7 +10034,7 @@ plain or implosive
 
 \lx kaduqu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_kaduqu.wav
+\sound Benyamin_Bora_kaduqu.wav
 \ps v
 \gn tumpul
 \ge blunt, dull
@@ -10152,7 +10171,7 @@ umbi-umbian
 \lx kaɗeanga
 \va kaɗenga
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kaɗeanga.wav
+\sound Bertha_Be'i_kaɗeanga.wav
 \ps n
 \gn tubuh bagian belakang, sisi bagian belakang
 \ge back part of the body; rear side
@@ -10475,7 +10494,7 @@ departing a host’s house
 
 \lx kaɗu
 \ps n
-\sound D:\Output1\Hendrik_Bera_kaɗu.wav
+\sound Hendrik_Bera_kaɗu.wav
 \sn 1
 \gn tanduk
 \ge horn
@@ -10494,7 +10513,7 @@ departing a host’s house
 \ge hesitant; doubtful
 
 \lx kaɗuɗa
-\sound D:\Output1\Hendrik_Bera_kaɗuɗa.wav
+\sound Hendrik_Bera_kaɗuɗa.wav
 \ps pron
 \gn mereka
 \ge they
@@ -10509,9 +10528,8 @@ departing a host’s house
 \lf Whole = woala
 \sn 2
 \gn kegiatan menyumbat lubang/celah di antara papan-papan perahu dengan bahan berserat halus yang kedap air
-\ge caulking activity: plugging gaps
-between boat planks with fine
-waterproof fibers
+\ge caulking: plugging gaps between boat planks with fine waterproof fibers
+\sd Boat
 
 \lx kaɗuɗu
 \hm 2
@@ -10522,7 +10540,7 @@ waterproof fibers
 
 \lx kaɗuguh
 \ps n
-\sound D:\Output1\Hendrik_Bera_kaɗugguh.wav
+\sound Hendrik_Bera_kaɗugguh.wav
 \sn 1
 \gn serangga walang sangit
 \ge rice bug
@@ -10546,7 +10564,7 @@ waterproof fibers
 
 \lx kaɗuhuk
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kaɗuhuk.wav
+\sound Hili_Gali_kaɗuhuk.wav
 \ps v
 \gn menusuk, tusuk
 \ge pierce
@@ -10623,9 +10641,9 @@ wadahnya bergoyang
 \lf Phase = ihi
 
 \lx kaguruk
-\sound D:\Output1\Hendrik_Bera_kaguruk.wav
+\sound Hendrik_Bera_kaguruk.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kagurruk.wav
+\sound Joni_Jowa_Keju_kagurruk.wav
 \ps n
 \gn guntur
 \ge thunder
@@ -10647,7 +10665,7 @@ pedas)
 \xref EX0329
 
 \lx kahaɗung
-\sound D:\Output1\Hendrik_Bera_kahaɗung.wav
+\sound Hendrik_Bera_kahaɗung.wav
 \ps n
 \gn semut
 \ge ant
@@ -10706,7 +10724,7 @@ pedas)
 
 \lx kahanga
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_kahanga.wav
+\sound Alexander_Bora_kahanga.wav
 \ps n
 \sn 1
 \gn cabang pohon, cabang jalan
@@ -10807,7 +10825,7 @@ warga selingkungan
 \sd Bird 
 
 \lx kahibu
-\sound D:\Output1\Hendrik_Bera_kahibu.wav
+\sound Hendrik_Bera_kahibu.wav
 \ps n
 \gn kebun, ladang
 \ge cultivated dry land
@@ -10836,7 +10854,7 @@ rope in house construction
 
 \lx kahilu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kahilu.wav
+\sound Bertha_Be'i_kahilu.wav
 \ps v
 \gn dengar, mendengarkan
 \ge hear; listen
@@ -10865,7 +10883,7 @@ rope in house construction
 
 \lx kahirik
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kahirik.wav
+\sound Joni_Jowa_Keju_kahirik.wav
 \ps v
 \gn menggigil, badan rasa meriang
 \ge to shake from fever, chills
@@ -10894,7 +10912,7 @@ rope in house construction
 \xref EX0634
 
 \lx kahuɗi
-\sound D:\Output1\Hendrik_Bera_kahuɗi.wav
+\sound Hendrik_Bera_kahuɗi.wav
 \ps n
 \gn pisau, parang
 \ge knife; machete
@@ -10955,8 +10973,8 @@ yang mulai timbul)
 
 \lx kaja
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_kaja.wav
-\sound D:\Output1\Hendrik_Bera_kaja.wav
+\sound Benyamin_Bora_kaja.wav
+\sound Hendrik_Bera_kaja.wav
 \ps v
 \gn garuk, menggaruk
 \ge scratch; to scratch
@@ -10974,7 +10992,7 @@ yang mulai timbul)
 
 \lx kajakar
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_kajakar.wav
+\sound Rada_Boku_kajakar.wav
 \ps v
 \gn balik tanah, membalik tanah kebun
 \ge to turn soil; till soil, to dig up (not deep)
@@ -11039,7 +11057,7 @@ yang mulai timbul)
 \sd Land
 
 \lx kajoara
-\sound D:\Output1\Hendrik_Bera_kajoara.wav
+\sound Hendrik_Bera_kajoara.wav
 \ps v
 \gn tumpul
 \ge dull, blunt
@@ -11272,7 +11290,7 @@ participate. (see note on
 \lx kaka
 \hm 1
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kak.wav
+\sound Joni_Jowa_Keju_kak.wav
 \ps v
 \gn putih, warna putih
 \ge white
@@ -11328,7 +11346,7 @@ participate. (see note on
 \ge watery; diluted mixture
 
 \lx kalaɗak
-\sound D:\Output1\Hendrik_Bera_kalaɗak.wav
+\sound Hendrik_Bera_kalaɗak.wav
 \ps n
 \sn 1
 \gn lalat
@@ -11430,7 +11448,7 @@ coconut milk
 
 \lx kalaru(ng)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kalarung.wav
+\sound Hili_Gali_kalarung.wav
 \ps n
 \gn tali
 \ge rope; cord
@@ -11449,7 +11467,7 @@ coconut milk
 \gn wadah anyaman yang digantung di rumah untuk menyimpan bahan makanan dan peralatan
 \ge hanging woven container for storing food and utensils
 \sd Container 
-\sound D:\Output1\Hendrik_Bera_kalawat.wav
+\sound Hendrik_Bera_kalawat.wav
 
 
 \lx kalawat gegi
@@ -11528,7 +11546,7 @@ drying rice
 \sd Growing rice
 
 \lx kaleli
-\sound D:\Output1\Hendrik_Bera_kaleli.wav
+\sound Hendrik_Bera_kaleli.wav
 \ps v
 \gn kejar, mengejar; usir, mengusir
 \ge to chase; drive away
@@ -11550,6 +11568,7 @@ drying rice
 \sn 3
 \gn berlabuh
 \ge to anchor (of a boat)
+\sd Boat
 
 \lx kaleti
 \ps v
@@ -11635,7 +11654,7 @@ dimakan
 \lx kalitu
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kalittu.wav
+\sound Bertha_Be'i_kalittu.wav
 \sn 1
 \gn kulit hewan
 \ge animal skin; hide
@@ -11652,7 +11671,7 @@ dimakan
 
 \lx kaloa
 \ps n
-\sound D:\Output1\Hendrik_Bera_kaloa.wav
+\sound Hendrik_Bera_kaloa.wav
 \gn pisang, tanaman pisang
 \ge banana
 \sd Growing bananas
@@ -11674,7 +11693,7 @@ dimakan
 \lx kalogang
 \ps n
 \gn wanita yang tidak berada dalam fase hamil dan tidak sedang menyusui anaknya
-\ge woman not pregnant nor nursing
+\ge woman who is not pregnant nor nursing
 \sd Male, female
 
 \lx kaloiki
@@ -11705,7 +11724,7 @@ dimakan
 
 \lx kalola
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kalona.wav
+\sound Hili_Gali_kalona.wav
 \ps v
 \gn berburu hewan liar di hutan (rusa, babi hutan)
 \ge to hunt, to go hunting in the forest
@@ -11723,14 +11742,11 @@ dimakan
 \lx kaloqak
 \ps n
 \sn 1
-\gn bagian area yang lebih dalam
-genangan airnya
+\gn bagian area yang lebih dalam genangan airnya
 \ge deeper part of a flooded area
 \xref EX0668
 \sn 2
-\gn bagian tempat yang tergenang
-air agak dalam di area meting
-laut
+\gn bagian tempat yang tergenang air agak dalam di area meting laut
 \ge deeper water spot in the tidal area
 \xref EX0669
 
@@ -11749,6 +11765,7 @@ laut
 \ps v
 \gn tak bertenaga jika belum makanan
 \ge to be weak from hunger
+\sd Hungry, thirsty
 
 \lx kaluɗuk
 \ps n
@@ -11787,7 +11804,7 @@ laut
 \lx kalung
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kalung.wav
+\sound Joni_Jowa_Keju_kalung.wav
 \sn 1
 \gn baik, bagus
 \ge good
@@ -12139,10 +12156,12 @@ when eaten
 \sd Catch
 
 \lx kanaqu
-\sound D:\Output1\Hendrik_Bera_kanaqu.wav
+\sound Hendrik_Bera_kanaqu.wav
 \ps v
 \gn jatuh, terjatuh
 \ge fall; tumble
+\xref EX0010
+\xref EX0513
 
 \lx kanawa
 \ps n
@@ -12155,6 +12174,7 @@ when eaten
 \ps n
 \gn lebah madu
 \ge honeybee
+\sd Insect
 
 \lx kaneana
 \hm 2
@@ -12215,10 +12235,7 @@ fence around a village
 
 \lx kangali watu
 \ps n
-\gn tumpukan batu yang tertata
-rapih di bagian serambi rumah,
-pagar kebun, kampung atau
-kandang kerbau
+\gn tumpukan batu yang tertata rapih di bagian serambi rumah, pagar kebun, kampung atau kandang kerbau
 \ge neatly arranged stone piles at the veranda, garden fence, village, or buffalo pen
 
 \lx kanganguk
@@ -12305,8 +12322,8 @@ kandang kerbau
 
 \lx kangoqa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_kangoqa.wav
-\sound D:\Output1\Hendrik_Bera_kangoqa.wav
+\sound Alexander_Bora_kangoqa.wav
+\sound Hendrik_Bera_kangoqa.wav
 \ps n
 \gn nyamuk
 \ge mosquito
@@ -12433,7 +12450,7 @@ the garden, yard debris
 
 \lx kanu pakanyuru
 \mr kanu pa-kanyuru
-\sound D:\Output1\Hendrik_Bera_kanu_pakanyuru.wav
+\sound Hendrik_Bera_kanu_pakanyuru.wav
 \ps v
 \gn memberkati
 \ge to bless
@@ -12538,9 +12555,9 @@ baik
 
 \lx kapa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_kapan.wav
+\sound Rada_Boku_kapan.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_kapa.wav
+\sound Alexander_Bora_kapa.wav
 \ps n
 \gn sayap
 \ge wing
@@ -12574,7 +12591,7 @@ baik
 \sd Tree 
 
 \lx kapaki
-\sound D:\Output1\Hendrik_Bera_kapaki.wav
+\sound Hendrik_Bera_kapaki.wav
 \ps n
 \sn 1
 \gn katak, kodok
@@ -12641,9 +12658,9 @@ baik
 \sd Body functions
 
 \lx kapea
-\sound D:\Output1\Hendrik_Bera_kapea.wav
+\sound Hendrik_Bera_kapea.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kapea.wav
+\sound Joni_Jowa_Keju_kapea.wav
 \ps n
 \gn bintang
 \ge star
@@ -12872,7 +12889,7 @@ baik
 \lx kapori
 \va kapoari
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kapoar.wav
+\sound Joni_Jowa_Keju_kapoar.wav
 \ps n
 \sn 1
 \gn penyakit bagi manusia atau hewan
@@ -12901,7 +12918,7 @@ baik
 \ge to spray; sprinkle
 
 \lx kapu
-\sound D:\Output1\Hendrik_Bera_kapu.wav
+\sound Hendrik_Bera_kapu.wav
 \ps n
 \gn kapur; kapur sirih
 \ge lime; betel lime
@@ -12912,7 +12929,7 @@ baik
 \ge to roll around on the ground
 
 \lx kapubung
-\sound D:\Output1\Hendrik_Bera_kapubung.wav
+\sound Hendrik_Bera_kapubung.wav
 \ps n
 \gn lahan padang rumput
 \ge grassland; pasture
@@ -13045,7 +13062,6 @@ baik
 \ps n
 \gn gayung air dari tempurung kelapa
 \ge coconut shell water scoop
-\xref EX0499
 
 \lx kaqa holar
 \ps n
@@ -13059,7 +13075,6 @@ baik
 \gn tempurung kelapa
 \ge coconut shell
 \sd Growing coconuts
-\xref EX0500
 
 \lx kaqa mata
 \ps n
@@ -13067,7 +13082,7 @@ baik
 \ge forehead
 \lf Whole = katiku
 \sd Head 
-\sound D:\Output1\Hendrik_Bera_kaqmak.wav
+\sound Hendrik_Bera_kaqmak.wav
 
 \lx kaqa rowi
 \ps n
@@ -13152,8 +13167,8 @@ baik
 
 \lx karagga
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_karagga.wav
-\sound D:\Output1\Hendrik_Bera_karagga.wav
+\sound Alexander_Bora_karagga.wav
+\sound Hendrik_Bera_karagga.wav
 \ps n
 \sn 1
 \gn ranting dan carang pohon
@@ -13170,7 +13185,7 @@ baik
 \lf Compound = karagga wihi
 
 \lx karagga lima
-\sound D:\Output1\Hendrik_Bera_karagga_limma.wav
+\sound Hendrik_Bera_karagga_limma.wav
 \ps n
 \gn jari-jari tangan
 \ge fingers
@@ -13320,7 +13335,7 @@ pakaian, dupa wangi-wangian
 \lx karara
 \ps n
 \lf Gen = ai
-\sound D:\Output1\Hendrik_Bera_karara.wav
+\sound Hendrik_Bera_karara.wav
 \gn sukun
 \ge breadfruit
 \ee Stems and leaves are similar to
@@ -13564,7 +13579,7 @@ used for construction
 \lx karoanga
 \va karonga
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_karoanga.wav
+\sound Benyamin_Bora_karoanga.wav
 \ps v
 \gn tumpul; mata parang tumpul
 atau rusus; pisau tak tajam
@@ -13579,8 +13594,7 @@ atau rusus; pisau tak tajam
 \lx karobang
 \ps v
 \gn rasa lapar, kelaparan
-\ge to feel hungry, hunger,
-starvation, famine
+\ge to feel hungry; hunger, starvation, famine
 \xref EX1322
 \an kawinga
 \an keingang
@@ -13890,7 +13904,7 @@ tanaman
 
 \lx katiku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_katiku.wav
+\sound Bertha_Be'i_katiku.wav
 \ps n
 \sn 1
 \gn kepala
@@ -13924,7 +13938,7 @@ bagian atas yang lebih tinggi
 \lx katirou
 \va ketirou
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_ketirou.wav
+\sound Alexander_Bora_ketirou.wav
 \ps n
 \gn potongan kecil daging hewan
 \ge small piece of meat
@@ -13934,7 +13948,7 @@ bagian atas yang lebih tinggi
 \lx katiwuk
 \va kaɗiwuk
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_katiwuk.wav
+\sound Joni_Jowa_Keju_katiwuk.wav
 \ps v
 \gn sakit yang rasa menusuk
 \ge stabbing pain
@@ -14076,7 +14090,7 @@ kotor
 \xref EX0743
 
 \lx kawa
-\sound D:\Output1\Hendrik_Bera_kawa.wav
+\sound Hendrik_Bera_kawa.wav
 \ps n
 \gn mata kail
 \ge fish hook
@@ -14104,7 +14118,7 @@ kotor
 \lx kawaka
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kawaka.wav
+\sound Bertha_Be'i_kawaka.wav
 \sn 1
 \gn menguak, menguak karena rasa kantuk
 \ge yawn (from drowsiness)
@@ -14114,12 +14128,12 @@ kotor
 
 \lx kawalik
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kawalik.wav
+\sound Joni_Jowa_Keju_kawalik.wav
 \ps n
 \sn 1
 \gn cahaya kilat di angkasa
 \ge lightning
-\sy kaɓala1
+\sy kaɓalla
 \sy wiɗak-wiɗak
 \sn 2
 \gn cahaya bunga api
@@ -14127,7 +14141,7 @@ kotor
 
 \lx kawanar
 \ps v
-\sound D:\Output1\Hendrik_Bera_kawanar.wav
+\sound Hendrik_Bera_kawanar.wav
 \gn diam tinggal tempat; tenang; jangan berbicara
 \ge to be silent; stay still
 \sy katenar
@@ -14172,7 +14186,7 @@ kotor
 
 \lx kaweaɗa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kaweaɗ.wav
+\sound Joni_Jowa_Keju_kaweaɗ.wav
 \ps v
 \sn 1
 \gn umur tua; usia usur
@@ -14223,6 +14237,7 @@ kotor
 \ps v
 \gn lembek, isinya tak padat
 \ge soft; not dense
+\sd Soft, flimsy
 
 \lx kaweka
 \ps v
@@ -14550,7 +14565,7 @@ ramai, beramai-ramai
 \ge coir, coconut fibre
 
 \lx kawuruk
-\sound D:\Output1\Hendrik_Bera_kawurruk.wav
+\sound Hendrik_Bera_kawurruk.wav
 \ps v
 \gn rintik-rintik; hujan turun rintik-rintik
 \ge light (of rain)
@@ -14582,7 +14597,7 @@ ramai, beramai-ramai
 
 \lx keaba
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_keaba.wav
+\sound Riada_Yagi_keaba.wav
 \ps n
 \gn rayap; anai-anai, serangga
 perusak bahan bangunan rumah
@@ -14641,7 +14656,7 @@ rotasi
 \lx keɗu
 \va keaɗu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_keɗu.wav
+\sound Benyamin_Bora_keɗu.wav
 \ps v
 \gn curi, mencuri
 \ge to steal
@@ -14676,7 +14691,7 @@ rotasi
 
 \lx keiku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_keiku.wav
+\sound Alexander_Bora_keiku.wav
 \ps n
 \gn ekor, bagian ekor
 \ge tail
@@ -14730,7 +14745,7 @@ rotasi
 
 \lx kera(ng)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_kerang.wav
+\sound Benyamin_Bora_kerang.wav
 \ps v
 \gn kerja, bekerja
 \ge work; to work
@@ -14826,11 +14841,8 @@ soil in roof lofts
 
 \lx kihi
 \ps n
-\gn berbagai pohon yang berdaun
-menyirip besar
-\ge name for trees with large
-pinnate leaves (not botanically
-related)
+\gn berbagai pohon yang berdaun menyirip besar
+\ge name for trees with large pinnate leaves (not botanically related)
 \lf Gen = ai
 \lf Spec = kihi bou
 \lf Spec = kihi ĵawa
@@ -14961,11 +14973,11 @@ menjadi rasa geli sangat hebat
 \ge brain
 \xref EX0798
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kitu.wav
+\sound Hili_Gali_kitu.wav
 
 \lx kitu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_kitu.wav
+\sound Hili_Gali_kitu.wav
 \hm 2
 \ps v
 \gn jahit, menjahit
@@ -15162,7 +15174,7 @@ preparation
 
 \lx koĵa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_koja.wav
+\sound Hili_Gali_koja.wav
 \ps v
 \gn tikam
 \ge to stab, pierce
@@ -15183,7 +15195,7 @@ used for carrying a large pig
 
 \lx koku
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_koku.wav
+\sound Bertha_Be'i_koku.wav
 \ps n
 \gn leher, bagian leher
 \ge neck
@@ -15249,7 +15261,7 @@ atau di laut
 
 \lx komomang
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_komomang.wav
+\sound Joni_Jowa_Keju_komomang.wav
 \ps v
 \gn sejuk
 \ge cool, chilly
@@ -15271,7 +15283,7 @@ pinang
 \ge coffee
 
 \lx kopi
-\sound D:\Output1\Hendrik_Bera_koapi.wav
+\sound Hendrik_Bera_koapi.wav
 \hm 2
 \va koapi
 \ps n
@@ -15294,9 +15306,9 @@ pinang
 \ge perforated or with a hole in the middle
 
 \lx korah
-\sound D:\Output1\Hendrik_Bera_korroh.wav
+\sound Hendrik_Bera_korroh.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_korroh.wav
+\sound Joni_Jowa_Keju_korroh.wav
 \ps n
 \va koroh
 \gn pasir
@@ -15337,9 +15349,9 @@ pinang
 \sd Fire
 \xref EX0813
 \sy hibu
-\sound D:\Output1\Hendrik_Bera_kutung.wav
+\sound Hendrik_Bera_kutung.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kotun.wav
+\sound Joni_Jowa_Keju_kotun.wav
 
 \lx kotur
 \ps n
@@ -15350,7 +15362,7 @@ pinang
 \sd Tree 
 
 \lx kouɗa
-\sound D:\Output1\Hendrik_Bera_kouɗa.wav
+\sound Hendrik_Bera_kouɗa.wav
 \ps n
 \gn belalang berukuran relatif besar
 \ge large grasshopper
@@ -15376,7 +15388,7 @@ pinang
 
 \lx kowak
 \ps n
-\sound D:\Output1\Hendrik_Bera_kowak.wav
+\sound Hendrik_Bera_kowak.wav
 \gn sirih; tanaman sirih
 \ge betel vine
 \sy kuta
@@ -15445,9 +15457,9 @@ pinang
 \ps n
 \gn debu, debu tanah
 \ge dust
-\sound D:\Output1\Hendrik_Bera_kubur.wav
+\sound Hendrik_Bera_kubur.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kubur.wav
+\sound Bertha_Be'i_kubur.wav
 
 \lx kuɓuruk
 \ps v
@@ -15500,7 +15512,7 @@ pinang
 \xref EX0823
 
 \lx kula
-\sound D:\Output1\Hendrik_Bera_kulla.wav
+\sound Hendrik_Bera_kulla.wav
 \ps n
 \gn tamu, orang yang datang bertamu
 \ge guest; visitor
@@ -15542,7 +15554,7 @@ dengan pohon |fv{karara}.
 
 \lx kunyi
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kunyi.wav
+\sound Joni_Jowa_Keju_kunyi.wav
 \ps v
 \sn 1
 \gn warna kuning
@@ -15578,8 +15590,8 @@ dengan pohon |fv{karara}.
 
 \lx kuru
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kuru.wav
-\sound D:\Output1\Hendrik_Bera_kuru.wav
+\sound Bertha_Be'i_kuru.wav
+\sound Hendrik_Bera_kuru.wav
 \ps n
 \gn dada, bagian dada
 \ge chest
@@ -15610,7 +15622,7 @@ dengan pohon |fv{karara}.
 \lx lá
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_lan.wav
+\sound Hili_Gali_lan.wav
 \gn suami
 \ge husband
 \lf Cpart = arawei
@@ -15656,7 +15668,7 @@ dengan pohon |fv{karara}.
 \ge lineage; generation (descended from an elder)
 
 \lx labiku
-\sound D:\Output1\Hendrik_Bera_laɓiku.wav
+\sound Hendrik_Bera_laɓiku.wav
 \ps n
 \gn musang
 \ge civet, polecat
@@ -15741,13 +15753,13 @@ obat penyakit cacar
 \lx laɗu
 \ps n
 \sn 1
-\sound D:\Output1\Hendrik_Bera_laɗo.wav
+\sound Hendrik_Bera_laɗo.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_laɗ.wav
+\sound Joni_Jowa_Keju_laɗ.wav
 \gn matahari
 \ge sun
 \sd Sun 
-\xref EX0833
+\xref EX0997
 \sn 2
 \gn siang hari
 \ge daytime
@@ -15855,7 +15867,7 @@ dianggap kata makian
 
 \lx lai
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_lai.wav
+\sound Joni_Jowa_Keju_lai.wav
 \ps v
 \gn mengalir; aliran
 \ge flow; stream
@@ -15874,9 +15886,12 @@ dianggap kata makian
 
 \lx lakeaɗa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_lakeaɗa.wav
+\sound Hili_Gali_lakeaɗa.wav
 \ps n
 \gn anak, kanak-kanak
+\lf Phase = ana huhu
+\lf Phase = ana rara
+\lf Phase = nini
 \ge child
 \sd Child
 
@@ -15948,7 +15963,7 @@ married out of a clan
 
 \lx lalei
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_lalei.wav
+\sound Bertha_Be'i_lalei.wav
 \ps v
 \sn 1
 \gn kiri
@@ -15988,7 +16003,7 @@ married out of a clan
 \ge tongue
 \xref EX0848
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_lema.wav
+\sound Rahel_Rada_lema.wav
 
 \lx lamoqit
 \ps n
@@ -16078,7 +16093,7 @@ cheesewood
 \lx lara
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_lara.wav
+\sound Bertha_Be'i_lara.wav
 \sn 1
 \gn jalan, arah jalan
 \ge way, road
@@ -16091,8 +16106,8 @@ cheesewood
 \lx larangi
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_larangi.wav
-\sound D:\Output1\Hendrik_Bera_larangi.wav
+\sound Rahel_Rada_larangi.wav
+\sound Hendrik_Bera_larangi.wav
 \gn jalan
 \ge way, road
 \sy lara
@@ -16156,8 +16171,8 @@ cheesewood
 \lx lawana
 \ps adv
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_lawana.wav
-\sound D:\Output1\Hendrik_Bera_lawana.wav
+\sound Rahel_Rada_lawana.wav
+\sound Hendrik_Bera_lawana.wav
 \sn 1
 \gn kanan; arah kanan
 \ge right (direction)
@@ -16174,10 +16189,12 @@ cheesewood
 \ge to carry on the back
 \sy wowar
 
-\lx leaɗu-teana
+\lx leaɗu teana
 \ps n
 \gn lunas perahu (bagian dasar perahu yang terbuat dari sebatang kayu sebagai dasar tumpuan kerangka dan badan perahu)
 \ge keel of a boat (base log forming the frame)
+\lf Cpart = uli1
+\sd Boat
 
 \lx leaku
 \ps n
@@ -16207,13 +16224,14 @@ sehingga mudah ditangkap
 \sd Tide
 
 \lx learu
-\sound D:\Output1\Hendrik_Bera_leru.wav
+\sound Hendrik_Bera_leru.wav
 \ps n
 \gn layar perahu
 \ge sail (of a boat)
 \lf Compound = learu halaka
 \lf Derivation = halearu
 \lf Derivation = palearu
+\sd Boat
 
 \lx learu halaka
 \ps n
@@ -16330,7 +16348,7 @@ holds 200 kg
 
 \lx leqa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_leqa.wav
+\sound Rada_Boku_leqa.wav
 \ps v
 \gn buang, membuang
 \ge to throw away; to discard
@@ -16343,7 +16361,7 @@ holds 200 kg
 
 \lx leti
 \hm 1
-\sound D:\Output1\Hendrik_Bera_lettin.wav
+\sound Hendrik_Bera_lettin.wav
 \ps n
 \gn bukit, gunung
 \ge hill; mountain
@@ -16386,7 +16404,6 @@ holds 200 kg
 \sd Move toward something
 \xref EX0213
 \xref EX0064
-\xref EX0162
 
 \lx lia
 \ps n
@@ -16484,8 +16501,8 @@ people
 \sd Small animals
 \cf boili
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_lila.wav
-\sound D:\Output1\Hendrik_Bera_lilla.wav
+\sound Alexander_Bora_lila.wav
+\sound Hendrik_Bera_lilla.wav
 
 \lx lilengang
 \ps v
@@ -16494,8 +16511,8 @@ people
 
 \lx lima
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_lima.wav
-\sound D:\Output1\Hendrik_Bera_limma.wav
+\sound Rahel_Rada_lima.wav
+\sound Hendrik_Bera_limma.wav
 \ps n
 \sn 1
 \gn tangan, lengan
@@ -16629,7 +16646,7 @@ gong atau tambur)
 
 \lx loara
 \va lora
-\sound D:\Output1\Hendrik_Bera_loara.wav
+\sound Hendrik_Bera_loara.wav
 \ps n
 \gn biawak; kadal
 \ge monitor lizard; lizard
@@ -16690,7 +16707,7 @@ gong atau tambur)
 
 \lx logi
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_logi.wav
+\sound Bertha_Be'i_logi.wav
 \ps v
 \va loagi
 \gn rambut
@@ -16721,7 +16738,7 @@ gong atau tambur)
 \sd Communication
 
 \lx loku
-\sound D:\Output1\Hendrik_Bera_loku.wav
+\sound Hendrik_Bera_loku.wav
 \ps n
 \gn sungai, kali
 \ge river; stream
@@ -16733,7 +16750,7 @@ gong atau tambur)
 \gn tidak dapat hasil; nihil hasilnya; sia-sia usahanya
 \ge to be fruitless; to end without result
 \xref EX0883
-\sound D:\Output1\Hendrik_Bera_loku.wav
+\sound Hendrik_Bera_loku.wav
 
 \lx loling
 \ps n
@@ -16743,7 +16760,7 @@ gong atau tambur)
 
 \lx lolu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_lolu.wav
+\sound Alexander_Bora_lolu.wav
 \ps n
 \sn 1
 \gn akar
@@ -16777,13 +16794,13 @@ sesuatu topik
 
 \lx lolung
 \ps n
+\sn 1
 \gn jembatan saluran air irigasi
 \ge irrigation channel bridge
 \sn 2
 \gn banyak orang yang jalan
 beriringan
-\ge line of people walking in single
-file
+\ge line of people walking in single file
 
 \lx lopah
 \ps v
@@ -16861,7 +16878,7 @@ and sheets
 
 \lx luaru
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_luar.wav
+\sound Joni_Jowa_Keju_luar.wav
 \ps v
 \gn luas
 \ge wide; spacious
@@ -17053,7 +17070,7 @@ ketela pohon
 \lx maɓua(ng)
 \mr ma-ɓua
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_mabuang.wav
+\sound Joni_Jowa_Keju_mabuang.wav
 \ps v
 \gn baru
 \ge new
@@ -17174,7 +17191,7 @@ to lose water content
 
 \lx madu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_mad.wav
+\sound Alexander_Bora_mad.wav
 \ps n
 \gn ular
 \ge snake
@@ -17203,7 +17220,7 @@ plain or implosive
 \ge destroyed; perished; dead (plants)
 
 \lx maɗaga
-\sound D:\Output1\Hendrik_Bera_maɗaga.wav
+\sound Hendrik_Bera_maɗaga.wav
 \ps n
 \gn hewan peliharaan
 \ge domesticated animal, cattle, chickens etc.
@@ -17315,7 +17332,7 @@ slander or misfortune
 \sd Growing rice
 
 \lx maɗuga
-\sound D:\Output1\Hendrik_Bera_maɗug.wav
+\sound Hendrik_Bera_maɗug.wav
 \ps adv
 \ph maɗug(a)
 \gn kemarin; sehari yang lalu
@@ -17416,13 +17433,13 @@ slander or misfortune
 \sy koiki ati
 
 \lx mahala
-\sound D:\Output1\Hendrik_Bera_mahala.wav
+\sound Hendrik_Bera_mahala.wav
 \ps v
 \gn bersalah
 \ge to do wrong
 
 \lx mahamati
-\sound D:\Output1\Hendrik_Bera_mahamati.wav
+\sound Hendrik_Bera_mahamati.wav
 \ps n
 \gn pembunuhan
 \ge murder, killing
@@ -17441,7 +17458,7 @@ menyetujui
 \lx mahing
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_mahing.wav
+\sound Joni_Jowa_Keju_mahing.wav
 \gn garam
 \ge salt
 
@@ -17580,7 +17597,7 @@ plain or implosive
 \lx makapal
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_makapal.wav
+\sound Joni_Jowa_Keju_makapal.wav
 \gn tebal
 \ge thick
 \sy tebi
@@ -17598,7 +17615,7 @@ plain or implosive
 
 \lx maki
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_maki.wav
+\sound Joni_Jowa_Keju_maki.wav
 \ps v
 \gn malu; rasa malu; gugup
 \ge ashamed; shy; embarrassed
@@ -17616,6 +17633,7 @@ plain or implosive
 \gn pulen; agak pulut
 \ge soft and sticky (rice)
 \xref EX0917
+\sd Soft, flimsy
 
 \lx makumang
 \va makupang
@@ -17642,8 +17660,8 @@ plain or implosive
 \sy maɗeata
 \an kamutuh
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_malai.wav
-\sound D:\Output1\Hendrik_Bera_malayi.wav
+\sound Joni_Jowa_Keju_malai.wav
+\sound Hendrik_Bera_malayi.wav
 
 \lx malaja
 \ps n
@@ -17712,8 +17730,8 @@ plain or implosive
 
 \lx malawu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_malawu.wav
-\sound D:\Output1\Hendrik_Bera_malawu.wav
+\sound Alexander_Bora_malawu.wav
+\sound Hendrik_Bera_malawu.wav
 \ps n
 \gn tikus
 \ge rat; mouse
@@ -17758,7 +17776,7 @@ plain or implosive
 
 \lx malik
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_malik.wav
+\sound Bertha_Be'i_malik.wav
 \ps v
 \gn tertawa; menertawakan
 \ge to laugh; to mock
@@ -17770,7 +17788,7 @@ plain or implosive
 \ge goods stolen by someone
 
 \lx malira
-\sound D:\Output1\Hendrik_Bera_malirra.wav
+\sound Hendrik_Bera_malirra.wav
 \ps n
 \gn perkakas tenun
 \ge k.o. tool (for weaving)
@@ -17826,8 +17844,7 @@ plain or implosive
 
 \lx maloya(ng)
 \ps v
-\gn sabar; penyabar; orang yang
-panjang sabar
+\gn sabar; penyabar; orang yang panjang sabar
 \ge to be patient; enduring
 
 \lx maluba
@@ -17839,7 +17856,8 @@ panjang sabar
 \lx maluĵang
 \ps v
 \gn lunak; lembek; tak bertenaga
-\ge soft; limp; powerless
+\ge soft; mushy; lacking strength
+\sd Soft, flimsy
 
 \lx malung
 \ps n
@@ -17849,7 +17867,7 @@ panjang sabar
 
 \lx mama
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_mama.wav
+\sound Bertha_Be'i_mama.wav
 \ps v
 \gn kunyah, mamah, mengunyah
 lalu ditelan
@@ -17859,7 +17877,7 @@ lalu ditelan
 
 \lx mamalangu
 \mr ma-malangu
-\sound D:\Output1\Hendrik_Bera_mamalangu.wav
+\sound Hendrik_Bera_mamalangu.wav
 \ps v
 \gn kudus
 \ge holy, sacred
@@ -17874,7 +17892,7 @@ lalu ditelan
 
 \lx mami
 \ps v
-\sound D:\Output1\Hendrik_Bera_mami.wav
+\sound Hendrik_Bera_mami.wav
 \gn masak; matang (bahan makanan dimasak cukup matang)
 \ge cooked, ready to be eaten
 \sd Food preparation
@@ -17905,7 +17923,7 @@ lalu ditelan
 
 \lx manadang
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_manadang.wav
+\sound Joni_Jowa_Keju_manadang.wav
 \ps v
 \gn cantik
 \ge beautiful
@@ -17933,7 +17951,7 @@ lalu ditelan
 
 \lx manaqu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_manaqu.wav
+\sound Rada_Boku_manaqu.wav
 \ps v
 \gn jatuh
 \ge to fall
@@ -18012,7 +18030,7 @@ membersihkan rumput gulma
 
 \lx mangeqat
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_mangeqat.wav
+\sound Bertha_Be'i_mangeqat.wav
 \ps v
 \gn takut; ketakutan; penakut
 \ge to be afraid; frightened; coward
@@ -18121,7 +18139,7 @@ pile
 
 \lx manipih
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_manipih.wav
+\sound Joni_Jowa_Keju_manipih.wav
 \ps v
 \gn tipis
 \ge thin
@@ -18163,7 +18181,8 @@ pile
 
 \lx manu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_man.wav
+\sound Riada_Yagi_man.wav
+\ph maːn(u)
 \ps n
 \gn ayam
 \ge chicken, fowl
@@ -18342,7 +18361,7 @@ outside the clan
 \bb Gunawan
 
 \lx mapaleawa
-\sound D:\Output1\Hendrik_Bera_mapaleawa.wav
+\sound Hendrik_Bera_mapaleawa.wav
 \ps v
 \gn memerintah
 \ge to govern
@@ -18397,7 +18416,7 @@ perundingan)
 \ge surface of land no longer waterlogged after rain
 
 \lx maraba
-\sound D:\Output1\Hendrik_Bera_maraba.wav
+\sound Hendrik_Bera_maraba.wav
 \ps n
 \gn bangsawan
 \ge noble; aristocrat
@@ -18408,7 +18427,7 @@ perundingan)
 \lf Compound = maraba rara kaɗeanga
 \lf Compound = maraba tana mema
 \lf Cpart = ata
-\sound D:\Output1\Hendrik_Bera_marabba.wav
+\sound Hendrik_Bera_marabba.wav
 
 
 \lx maraba rara kaɗeanga
@@ -18641,7 +18660,7 @@ laughing
 
 \lx marihak
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_marihak.wav
+\sound Bertha_Be'i_marihak.wav
 \ps v
 \gn kotor; jorok
 \ge dirty, filthy; messy
@@ -18663,9 +18682,9 @@ laughing
 \lx mari-mamitung
 \va ri-mamitung
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_mrimamitung.wav
+\sound Joni_Jowa_Keju_mrimamitung.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_rimamitung.wav
+\sound Joni_Jowa_Keju_rimamitung.wav
 \ps v
 \sn 1
 \gn hangat
@@ -18675,7 +18694,7 @@ laughing
 
 \lx maringu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_maring.wav
+\sound Joni_Jowa_Keju_maring.wav
 \ps v
 \sn 1
 \gn dingin; rasa dingin
@@ -18738,7 +18757,7 @@ supernatural danger
 \sd Tree 
 
 \lx maruahu
-\sound D:\Output1\Hendrik_Bera_marlohu.wav
+\sound Hendrik_Bera_marlohu.wav
 \ps n
 \gn beras; beras padi
 \ge unhusked rice; rice grain
@@ -18775,7 +18794,7 @@ supernatural danger
 \hm 1
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_mata.wav
+\sound Bertha_Be'i_mata.wav
 \sn 1
 \gn mata; organ mata
 \ge eye
@@ -18793,7 +18812,7 @@ supernatural danger
 \ge raw; undercooked
 \xref EX0973
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_mata.wav
+\sound Bertha_Be'i_mata.wav
 
 \lx mata api
 \ps n
@@ -18820,7 +18839,7 @@ supernatural danger
 
 \lx mati
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_mati.wavs
+\sound Benyamin_Bora_mati.wavs
 \ps v
 \gn mati
 \ge to die (of animals or plants)
@@ -18870,7 +18889,7 @@ supernatural danger
 
 \lx maturu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_maturu.wav
+\sound Hili_Gali_maturu.wav
 \ps v
 \gn berbaring; membaringkan badan
 \ge to lie down; to recline
@@ -18936,7 +18955,7 @@ being soaked)
 \lx mawini
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_mawini.wav
+\sound Hili_Gali_mawini.wav
 \gn wanita; perempuan
 \ge woman
 \sd Male, female
@@ -18991,9 +19010,9 @@ dengan pohon |fv{kataga}.
 
 \lx mawurung
 \mr ma-wuru(ng)
-\sound D:\Output1\Hendrik_Bera_mawurung.wav
+\sound Hendrik_Bera_mawurung.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_mawurung.wav
+\sound Rada_Boku_mawurung.wav
 \ps n
 \gn burung
 \ge bird
@@ -19110,6 +19129,7 @@ dengan pohon |fv{kataga}.
 \gn lembek
 \ge soft; mushy
 \xref EX0988
+\sd Soft, flimsy
 
 \lx meqi
 \hm 1
@@ -19129,7 +19149,7 @@ dengan pohon |fv{kataga}.
 \va meroh
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_merah.wav
+\sound Joni_Jowa_Keju_merah.wav
 \gn kecil, berukuran kecil
 \ge small, little
 \sd Big
@@ -19147,7 +19167,7 @@ dengan pohon |fv{kataga}.
 
 \lx meting
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_meting.wav
+\sound Joni_Jowa_Keju_meting.wav
 \ps v
 \gn hitam; warna hitam
 \ge black
@@ -19197,7 +19217,7 @@ dengan pohon |fv{kataga}.
 
 \lx mila
 \ps v
-\sound D:\Output1\Hendrik_Bera_mila.wav
+\sound Hendrik_Bera_mila.wav
 \sn 1
 \gn miskin
 \ge poor
@@ -19265,6 +19285,7 @@ dengan pohon |fv{kataga}.
 \gn empuk
 \ge soft; easy to chew
 \xref EX1000
+\sd Soft, flimsy
 
 \lx moɗah
 \ps v
@@ -19367,7 +19388,7 @@ plain or implosive
 \sy mohu
 
 \lx molung mata
-\sound D:\Output1\Hendrik_Bera_molung_mata.wav
+\sound Hendrik_Bera_molung_mata.wav
 \ps n
 \gn tukang sehir
 \ge sorcerer
@@ -19397,7 +19418,7 @@ marriage proposal
 \va moani
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_moni.wav
+\sound Hili_Gali_moni.wav
 \gn pria, laki-laki
 \ge man
 \sd Male, female
@@ -19411,6 +19432,7 @@ marriage proposal
 \gn halus; empuk; lembut
 \ge soft; gentle
 \sd Smooth
+\sd Soft, flimsy
 \xref EX1009
 
 \lx morak
@@ -19421,7 +19443,7 @@ marriage proposal
 \lx morik
 \va murik
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_morik.wav
+\sound Benyamin_Bora_morik.wav
 \ps v
 \gn hidup; selamat
 \ge to be alive, to live
@@ -19429,7 +19451,7 @@ marriage proposal
 
 \lx moru
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_moru.wav
+\sound Joni_Jowa_Keju_moru.wav
 \ps v
 \sn 1
 \gn warna hijau atau biru
@@ -19488,7 +19510,7 @@ marriage proposal
 
 \lx muhu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_muhu.wav
+\sound Alexander_Bora_muhu.wav
 \ps n
 \gn suk?
 \ge ?
@@ -19508,7 +19530,7 @@ marriage proposal
 \xref EX1018
 
 \lx murah
-\sound D:\Output1\Hendrik_Bera_murrah.wav
+\sound Hendrik_Bera_murrah.wav
 \ps v
 \sn 1
 \gn bersih
@@ -19536,7 +19558,7 @@ marriage proposal
 
 \lx muta
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_mutta.wav
+\sound Bertha_Be'i_mutta.wav
 \ps v
 \gn muntah; memuntahkan
 \ge to vomit
@@ -19628,7 +19650,7 @@ marriage proposal
 \sy kanaĵik
 
 \lx naka
-\sound D:\Output1\Hendrik_Bera_nakka.wav
+\sound Hendrik_Bera_nakka.wav
 \ps n
 \gn adik
 \ge younger sibling
@@ -19758,10 +19780,10 @@ marriage proposal
 \gn tarian wanita
 \ge women’s dance
 \sd Dance
-\sound D:\Output1\Hendrik_Bera_neagu.wav
+\sound Hendrik_Bera_neagu.wav
 
 \lx nei
-\sound D:\Output1\Hendrik_Bera_nei.wav
+\sound Hendrik_Bera_nei.wav
 \ps dem
 \gn ini
 \ge this
@@ -19778,7 +19800,7 @@ marriage proposal
 \ps dem
 \gn itu di sana; objeknya dekat dan dapat dilihat
 \ge that one there (visible)
-\sound D:\Output1\Hendrik_Bera_nilawu.wav
+\sound Hendrik_Bera_nilawu.wav
 
 \lx ngaba(ng)
 \ps n
@@ -19837,7 +19859,7 @@ marriage proposal
 \ge to get; to find; to reach
 
 \lx ngalung
-\sound D:\Output1\Hendrik_Bera_ngalung.wav
+\sound Hendrik_Bera_ngalung.wav
 \ps n
 \gn ombak; gelombang laut
 \ge wave; sea swell
@@ -19857,7 +19879,7 @@ marriage proposal
 \an geaha
 
 \lx ngani
-\sound D:\Output1\Hendrik_Bera_ngani.wav
+\sound Hendrik_Bera_ngani.wav
 \ps v
 \gn renang; berenang
 \ge to swim
@@ -19873,13 +19895,13 @@ marriage proposal
 
 \lx ngara
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_ngara.wav
+\sound Hili_Gali_ngara.wav
 \ps n
 \gn nama
 \ge name
 
 \lx ngawu
-\sound D:\Output1\Hendrik_Bera_ngawu.wav
+\sound Hendrik_Bera_ngawu.wav
 \ps n
 \gn pakaian
 \ge clothing
@@ -19944,7 +19966,7 @@ beras
 
 \lx ngidu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_ngidu.wav
+\sound Bertha_Be'i_ngidu.wav
 \ps n
 \gn gigi; gigi-geligi
 \ge tooth; teeth
@@ -19962,7 +19984,7 @@ beras
 \ge to kiss; to smell
 
 \lx ngihi
-\sound D:\Output1\Hendrik_Bera_nihing.wav
+\sound Hendrik_Bera_nihing.wav
 \ps n
 \gn lesung; alat untuk menumbuk bahan pangan
 \ge mortar (for pounding food)
@@ -19972,9 +19994,9 @@ pestle
 \sd Cooking utensil 
 
 \lx ngilu
-\sound D:\Output1\Hendrik_Bera_ngilu.wav
+\sound Hendrik_Bera_ngilu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_ngilu.wav
+\sound Joni_Jowa_Keju_ngilu.wav
 \ps n
 \sn 1
 \gn angin
@@ -19995,7 +20017,7 @@ pestle
 \sd Actions of the hand
 
 \lx ngoara
-\sound D:\Output1\Hendrik_Bera_ngoara.wav
+\sound Hendrik_Bera_ngoara.wav
 \va ngora
 \ps n
 \gn muka; bagian muka
@@ -20003,10 +20025,10 @@ pestle
 
 \lx ngoɗu
 \ps v
-\sound D:\Output1\Hendrik_Bera_ngodu.wav
+\sound Hendrik_Bera_ngodu.wav
 \va ngoɗo
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_ngodo.wav
+\sound Hili_Gali_ngodo.wav
 \gn duduk
 \ge to sit
 \sd Posture
@@ -20058,6 +20080,7 @@ pestle
 \ps n
 \gn bayi/anak yang baru belajar berdiri dan berjalan sambil memegang sesuatu pegangan
 \ge toddler beginning to stand and walk with support
+\lf Phase = lakeaɗa
 \sd Child
 
 \lx ninu
@@ -20079,8 +20102,8 @@ wujudnya
 
 \lx nipi
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_nipi.wav
-\sound D:\Output1\Hendrik_Bera_nipi.wav
+\sound Hili_Gali_nipi.wav
+\sound Hendrik_Bera_nipi.wav
 \ps v
 \gn mimpi; mimpi saat tidur
 \ge to dream (during sleep)
@@ -20095,7 +20118,7 @@ wujudnya
 
 \lx nokerang
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_nokerang.wav
+\sound Benyamin_Bora_nokerang.wav
 \mr no-kera\ng
 \ps n
 \ge work
@@ -20177,7 +20200,7 @@ wujudnya
 \ge to disturb; to bother
 
 \lx nyiama
-\sound D:\Output1\Hendrik_Bera_nyama.wav
+\sound Hendrik_Bera_nyama.wav
 \ps pron
 \gn kami
 \ge we (exclusive)
@@ -20191,7 +20214,7 @@ wujudnya
 
 \lx nyiemi
 \va nyiami
-\sound D:\Output1\Hendrik_Bera_nyemi.wav
+\sound Hendrik_Bera_nyemi.wav
 \ps pron
 \ge you (pl)
 \gn kalian
@@ -20474,9 +20497,10 @@ bahan; panen
 \ge gold item
 
 \lx omang
-\sound D:\Output1\Hendrik_Bera_ommang.wav
+\ph om(ː)ɑ̃(ŋ)
+\sound Hendrik_Bera_ommang.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_omang.wav
+\sound Joni_Jowa_Keju_omang.wav
 \ps n
 \sn 1
 \gn hutan
@@ -20511,7 +20535,7 @@ bahan; panen
 \ge guard; to supervise
 
 \lx opung
-\sound D:\Output1\Hendrik_Bera_oppung.wav
+\sound Hendrik_Bera_oppung.wav
 \ps n
 \gn gempa bumi
 \ge earthquake
@@ -20671,7 +20695,7 @@ ingredients
 \sd Long
 \xref EX0444
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_padak.wav
+\sound Joni_Jowa_Keju_padak.wav
 
 \lx padamuri
 \ps n
@@ -20701,9 +20725,9 @@ ingredients
 \xref EX1093
 
 \lx padeitu
-\sound D:\Output1\Hendrik_Bera_padeitu.wav
+\sound Hendrik_Bera_padeitu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_padeitu.wav
+\sound Hili_Gali_padeitu.wav
 \ps n
 \gn jarum jahit
 \ge needle
@@ -20729,8 +20753,8 @@ ingredients
 \va padoni
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_paɗoni.wav
-\sound D:\Output1\Hendrik_Bera_padowini.wav
+\sound Bertha_Be'i_paɗoni.wav
+\sound Hendrik_Bera_padowini.wav
 \gn ludah; meludah
 \ge to spit
 \xref EX1102
@@ -21031,7 +21055,7 @@ lawan bicara
 
 \lx pagapi(ng)
 \ps v
-\sound D:\Output1\Hendrik_Bera_pagaping.wav
+\sound Hendrik_Bera_pagaping.wav
 \gn jawab; menjawab; menyahut; tanggapi
 \ge to answer; to respond
 \sd Communication
@@ -21138,7 +21162,7 @@ their proper share
 \gn pasar
 \ge market
 \sy paragang
-\sound D:\Output1\Hendrik_Bera_pahar.wav
+\sound Hendrik_Bera_pahar.wav
 
 \lx paharikung
 \ps v
@@ -21175,7 +21199,7 @@ bercerai
 
 \lx pahela
 \ps v
-\sound D:\Output1\Hendrik_Bera_pahela_ya.wav
+\sound Hendrik_Bera_pahela_ya.wav
 \gn lepas; dilepas-bebaskan
 \ge to release; to set free
 
@@ -21226,6 +21250,7 @@ bercerai
 \ps n
 \ge harbor, anchorage
 \gn tempat berlabuh, pelabuhan
+\sd Boat
 
 \lx pahola
 \ps n
@@ -21265,7 +21290,7 @@ bercerai
 
 \lx pahu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_paho.wav
+\sound Benyamin_Bora_paho.wav
 \ps v
 \sn 1
 \gn peras; memeras
@@ -21326,7 +21351,7 @@ bercerai
 others
 
 \lx paihu
-\sound D:\Output1\Hendrik_Bera_paihu.wav
+\sound Hendrik_Bera_paihu.wav
 \ps v
 \gn memandikan
 \ge to wash someone
@@ -21422,7 +21447,7 @@ tinju berlawanan
 \ge to be used as a basis/reason
 
 \lx pakabu
-\sound D:\Output1\Hendrik_Bera_pakabu.wav
+\sound Hendrik_Bera_pakabu.wav
 \ps v
 \gn bunting pada hewan atau
 manusia
@@ -21565,7 +21590,7 @@ dalam rombongan
 \xref EX1126
 
 \lx pakiɗi
-\sound D:\Output1\Hendrik_Bera_pakiɗi.wav
+\sound Hendrik_Bera_pakiɗi.wav
 \ps v
 \gn membangunkan
 \ge to wake up somebody
@@ -21722,7 +21747,7 @@ from the point, derail
 \ge to soak; to immerse in water
 
 \lx palangi
-\sound D:\Output1\Hendrik_Bera_palangi.wav
+\sound Hendrik_Bera_palangi.wav
 \ps n
 \gn pelangi
 \ge rainbow
@@ -21785,13 +21810,14 @@ preparation
 
 \lx palearu
 \mr pa-learu
-\sound D:\Output1\Hendrik_Bera_paleru.wav
+\sound Hendrik_Bera_paleru.wav
 \ps v
 \gn berlayar
 \ge to sail
+\sd Boat
 
 \lx paleawa
-\sound D:\Output1\Hendrik_Bera_paleawa.wav
+\sound Hendrik_Bera_paleawa.wav
 \ps v
 \gn suruh; menyuruh; utus; diutus
 \ge to order; to send; to dispatch
@@ -21922,7 +21948,7 @@ someone else.
 
 \lx palu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_palu.wav
+\sound Hili_Gali_palu.wav
 \ps n
 \gn alat pemukul; pukul; memukuli
 \ge hammer; striking tool; to hit; to beat (with a hammer)
@@ -21990,9 +22016,9 @@ bahan pengikat kayu bangunan
 \sd Grass, herb, vine
 
 \lx panewi
-\sound D:\Output1\Hendrik_Bera_penewinya.wav
+\sound Hendrik_Bera_penewinya.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_penewi.wav
+\sound Hili_Gali_penewi.wav
 \va penewi
 \ps v
 \gn bicara; berbicara
@@ -22123,7 +22149,7 @@ life
 
 \lx pangaɗa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_pangaɗang.wav
+\sound Bertha_Be'i_pangaɗang.wav
 \ps v
 \gn pikir; berpikir
 \ge to think
@@ -22141,7 +22167,7 @@ life
 \xref EX1142
 
 \lx pangali
-\sound D:\Output1\Hendrik_Bera_pangali.wav
+\sound Hendrik_Bera_pangali.wav
 \ps n
 \gn kayu tugal; alat untuk membalik tanah
 \ge dibble stick; tool for turning soil
@@ -22167,7 +22193,7 @@ life
 \gn berciuman
 \ge to kiss (reciprocal)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_pangiɗih.wav
+\sound Bertha_Be'i_pangiɗih.wav
 
 \lx pangu
 \ps cls
@@ -22233,7 +22259,7 @@ person regarding inheritance)
 \sd Disease
 
 \lx panu
-\sound D:\Output1\Hendrik_Bera_panu.wav
+\sound Hendrik_Bera_panu.wav
 \hm 2
 \ps n
 \gn busur
@@ -22241,7 +22267,7 @@ person regarding inheritance)
 \sd Weapon, shoot
 
 \lx panu wuda
-\sound D:\Output1\Hendrik_Bera_panu_wudda.wav
+\sound Hendrik_Bera_panu_wudda.wav
 \ps n
 \gn anak panah
 \ge arrow
@@ -22297,7 +22323,7 @@ person regarding inheritance)
 \sy palolu(ng)
 
 \lx papanewingu
-\sound D:\Output1\Hendrik_Bera_papanewingu.wav
+\sound Hendrik_Bera_papanewingu.wav
 \ps n
 \gn perjanjian
 \ge agreement, promice
@@ -22308,7 +22334,7 @@ person regarding inheritance)
 \ge household items; materials in the house
 
 \lx papiara
-\sound D:\Output1\Hendrik_Bera_papyara.wav
+\sound Hendrik_Bera_papyara.wav
 \ps n
 \gn unggas
 \ge fowl
@@ -22483,7 +22509,7 @@ pressing manner
 \cf waqit
 
 \lx paraingu
-\sound D:\Output1\Hendrik_Bera_paraingu.wav
+\sound Hendrik_Bera_paraingu.wav
 \ps n
 \gn kampung; perkampungan
 \ge village; settlement
@@ -22672,7 +22698,7 @@ beberapa macam pekerjaan
 \ge intention; determination to finish a task quickly
 
 \lx parungu
-\sound D:\Output1\Hendrik_Bera_parungu.wav
+\sound Hendrik_Bera_parungu.wav
 \ps n
 \gn sumpah; bersumpah
 \ge oath; to swear an oath
@@ -22761,7 +22787,7 @@ adat-istiadat; budaya
 \ge to oppose; to argue; to resist
 
 \lx patau
-\sound D:\Output1\Hendrik_Bera_patau.wav
+\sound Hendrik_Bera_patau.wav
 \ps v
 \sn 1
 \gn berkelahi
@@ -22934,7 +22960,7 @@ melihat
 \sd Communication
 
 \lx patudu
-\sound D:\Output1\Hendrik_Bera_patudu.wav
+\sound Hendrik_Bera_patudu.wav
 \ps v
 \gn tuduh, menuduh
 \ge to accuse
@@ -23032,7 +23058,7 @@ anaknya
 
 \lx peaka
 \ps v
-\sound D:\Output1\Hendrik_Bera_peaka.wav
+\sound Hendrik_Bera_peaka.wav
 \sn 1
 \gn beritahu; memberitahukan
 \ge to tell; to inform
@@ -23071,7 +23097,7 @@ anaknya
 \gn kakek
 \ge grandfather
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_kupeangu.wav
+\sound Bertha_Be'i_kupeangu.wav
 
 \lx peangu ɓaka
 \ps v
@@ -23111,7 +23137,7 @@ anaknya
 
 \lx pedi
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_pedi.wav
+\sound Benyamin_Bora_pedi.wav
 \ps v
 \gn pilih; seleksi
 \ge to choose; to select
@@ -23356,7 +23382,7 @@ threats)
 \lf Compound = pinu tana
 
 \lx pinu tana
-\sound D:\Output1\Hendrik_Bera_pinu_tana.wav
+\sound Hendrik_Bera_pinu_tana.wav
 \ps n
 \gn bumi
 \ge world
@@ -23379,7 +23405,7 @@ threats)
 \ps adv
 \gn berapa? 
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_pira.wav
+\sound Joni_Jowa_Keju_pira.wav
 \ge how much? how many?
 
 \lx piraka
@@ -23394,9 +23420,10 @@ threats)
 \cf pirang
 
 \lx pirang
+\ph pir(ː)ɑ̃(ŋ)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_pirang.wav
-\sound D:\Output1\Hendrik_Bera_pirang.wav
+\sound Joni_Jowa_Keju_pirang.wav
+\sound Hendrik_Bera_pirang.wav
 \ps adv
 \gn kapan waktunya
 \ge when
@@ -23426,7 +23453,7 @@ threats)
 
 \lx pi(ng)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_ping.wav
+\sound Hili_Gali_ping.wav
 \ps v
 \gn ikat; mengikatkan tali
 \ge to tie; to fasten with rope
@@ -23439,7 +23466,7 @@ threats)
 \ge stem (of a plant)
 
 \lx poati
-\sound D:\Output1\Hendrik_Bera_poati.wav
+\sound Hendrik_Bera_poati.wav
 \ps v
 \gn kaya
 \ge rich
@@ -23469,9 +23496,9 @@ threats)
 \cf keɗuk
 
 \lx pogu
-\sound D:\Output1\Hendrik_Bera_pogu.wav
+\sound Hendrik_Bera_pogu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_pogu.wav
+\sound Benyamin_Bora_pogu.wav
 \ps v
 \gn potong; memotong pohon
 \ge to cut; to fell (a tree)
@@ -23563,7 +23590,7 @@ pegangan tangan
 \hm 1
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_pou.wav
+\sound Joni_Jowa_Keju_pou.wav
 \gn mangga
 \ge mango
 \lf Gen = ai
@@ -23571,7 +23598,7 @@ pegangan tangan
 
 \lx pou
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_pou.wav
+\sound Joni_Jowa_Keju_pou.wav
 \hm 2
 \ps v
 \gn tiup; meniup
@@ -23606,7 +23633,7 @@ kayu besar
 \ge large fire using big logs
 
 \lx puala
-\sound D:\Output1\Hendrik_Bera_puala.wav
+\sound Hendrik_Bera_puala.wav
 \ps n
 \gn perhiasan pada telinga; anting-anting
 \ge earring
@@ -23701,12 +23728,12 @@ disebutkan secara langsung)
 \ps v
 \sn 1
 \gn turun; menurun ke bawah
-\ge to descend; to go down
+\ge to go down; descend
 \an ɗeata(ng)
 \sn 2
 \gn ritual atau kegiatan yang melibatkan banyak orang dalam masa yang bersamaan
 \ge collective activity; communal ritual
-\sd Ceremony 
+\sd 4.2.2.1 Ceremony • Upacara
 \xref EX1218
 
 \lx puta
@@ -23731,7 +23758,7 @@ posts
 
 \lx rabba
 \ps n
-\sound D:\Output1\Hendrik_Bera_rabba.wav
+\sound Hendrik_Bera_rabba.wav
 \gn kasau, kayu palang dengan posisi menyilang pada kerangka menara rumah
 \ge rafter, crossbeam in the frame of a house tower
 \lf Whole = uma
@@ -23739,7 +23766,7 @@ posts
 
 \lx rabing
 \va rabi
-\sound D:\Output1\Hendrik_Bera_rabing.wav
+\sound Hendrik_Bera_rabing.wav
 \ps n
 \sn 1
 \gn kain sarung
@@ -23761,7 +23788,7 @@ somewhere
 
 \lx radi
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_radi.wav
+\sound Riada_Yagi_radi.wav
 \ps n
 \gn bebek; itik
 \ge duck
@@ -23820,7 +23847,7 @@ somewhere
 \xref EX1226
 
 \lx rahi
-\sound D:\Output1\Hendrik_Bera_rahi.wav
+\sound Hendrik_Bera_rahi.wav
 \ps n
 \sn 1
 \gn kekang (kuda)
@@ -23928,6 +23955,7 @@ atau kecil lubang celahnya
 \ps n
 \gn kayu sayap pada perahu sampan
 \ge outrigger beam of a canoe
+\sd Boat
 
 \lx rama(ng)
 \ps v
@@ -23964,7 +23992,7 @@ silk plant
 
 \lx rangu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_rangu.wav
+\sound Bertha_Be'i_rangu.wav
 \hm 1
 \ps v
 \sn 1
@@ -23979,7 +24007,7 @@ silk plant
 
 \lx rangu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_rangu.wav
+\sound Bertha_Be'i_rangu.wav
 \hm 2
 \ps n
 \gn pohon kapok 
@@ -23989,7 +24017,7 @@ silk plant
 \sd Tree 
 
 \lx rani ɗamu
-\sound D:\Output1\Hendrik_Bera_reqnamu.wav
+\sound Hendrik_Bera_reqnamu.wav
 \va reni ɗamu
 \ph ran(i) ˈɗamu, ren(i) ˈɗamu
 \ps n
@@ -24049,7 +24077,7 @@ silk plant
 
 \lx rara
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_rar.wav
+\sound Joni_Jowa_Keju_rar.wav
 \ps v
 \sn 1
 \gn merah, warna merah
@@ -24061,7 +24089,7 @@ kuning/oranye
 \ge orange, yellow (of ripe fruits)
 
 \lx rati
-\sound D:\Output1\Hendrik_Bera_rati.wav
+\sound Hendrik_Bera_rati.wav
 \ps n
 \sn 1
 \gn kuburan
@@ -24170,7 +24198,7 @@ birthing nest
 \xref EX1253
 
 \lx reawa
-\sound D:\Output1\Hendrik_Bera_reawa.wav
+\sound Hendrik_Bera_reawa.wav
 \ps n
 \gn kalung
 \ge necklace
@@ -24302,8 +24330,8 @@ panen padi
 
 \lx rí
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_ri.wav
-\sound D:\Output1\Hendrik_Bera_ri.wav
+\sound Bertha_Be'i_ri.wav
+\sound Hendrik_Bera_ri.wav
 \ps n
 \sn 1
 \gn duri tajam
@@ -24362,9 +24390,9 @@ panen padi
 \gn gelap
 \ge darkness
 \xref EX1264
-\sound D:\Output1\Hendrik_Bera_ɗiɗung.wav
+\sound Hendrik_Bera_ɗiɗung.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_ridung.wav
+\sound Joni_Jowa_Keju_ridung.wav
 
 \lx riɗu(ng)
 \hm 2
@@ -24423,7 +24451,7 @@ panen padi
 \ps n
 \gn uang
 \ge money
-\sound D:\Output1\Hendrik_Bera_riti.wav
+\sound Hendrik_Bera_riti.wav
 \sd Finance
 
 \lx ritu
@@ -24464,7 +24492,7 @@ kulit
 \gn membongkar hasil pekerjaan yang salah lalu dibuat kembali
 \ge to undo work done bad and redo it
 
-\lx robang
+\lx roba(ng)
 \ps n
 \gn awan
 \ge cloud
@@ -24562,7 +24590,7 @@ somewhere
 \lx rou
 \hm 1
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_rou.wav
+\sound Alexander_Bora_rou.wav
 \ps n
 \gn daging hewan
 \ge meat
@@ -24572,7 +24600,7 @@ somewhere
 \lx rou
 \hm 2
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_rou.wav
+\sound Alexander_Bora_rou.wav
 \ps n
 \gn daun tumbuhan
 \ge leaf
@@ -24583,7 +24611,7 @@ somewhere
 \hm 3
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_rou.wav
+\sound Alexander_Bora_rou.wav
 \sn 1
 \gn meraba di bagian tersembunyi atau tempat gelap
 \ge to grope in a hidden or dark place
@@ -24731,7 +24759,7 @@ orchid tree
 \lx rutu
 \ps n
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_rutu.wav
+\sound Alexander_Bora_rutu.wav
 \sn 1
 \gn rumput; rerumputan
 \ge grass
@@ -24759,7 +24787,7 @@ pestle
 \lx rá
 \va raqa
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_ra.wav
+\sound Bertha_Be'i_ra.wav
 \ps n
 \sn 1
 \gn darah
@@ -24994,7 +25022,7 @@ menghargai
 
 \lx tadung
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_tadung.wav
+\sound Benyamin_Bora_tadung.wav
 \ps v
 \gn tanam biji benih tanaman (misalnya jagung, kacang-kacangan)
 \ge to sow seeds (corn, legumes)
@@ -25027,7 +25055,7 @@ pisang, dll.)
 \xref EX1286
 
 \lx taɗanu
-\sound D:\Output1\Hendrik_Bera_taɗanu.wav
+\sound Hendrik_Bera_taɗanu.wav
 \ps n
 \lf Gen = kaboku
 \gn ikan paus
@@ -25109,15 +25137,15 @@ pisang, dll.)
 \ge hard; firm
 
 \lx tahanya
-\sound D:\Output1\Hendrik_Bera_tahanya.wav
+\sound Hendrik_Bera_tahanya.wav
 \ps v
 \gn mempertahankan, membela
 \ge defend
 
 \lx tahik
-\sound D:\Output1\Hendrik_Bera_tahik.wav
+\sound Hendrik_Bera_tahik.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_tahek.wav
+\sound Joni_Jowa_Keju_tahek.wav
 \ps n
 \gn laut; laut samudera
 \ge sea; ocean
@@ -25170,7 +25198,7 @@ Gerakan air
 \sy ukur
 
 \lx taki
-\sound D:\Output1\Hendrik_Bera_taki.wav
+\sound Hendrik_Bera_taki.wav
 \ps n
 \gn tokek
 \ge house lizard
@@ -25204,7 +25232,7 @@ somewhere
 \sd Tool
 
 \lx takung
-\sound D:\Output1\Hendrik_Bera_takung.wav
+\sound Hendrik_Bera_takung.wav
 \ps n
 \sn 1
 \gn tongkat
@@ -25231,7 +25259,7 @@ subur (cepat panjang)
 \xref EX1297
 
 \lx talaka
-\sound D:\Output1\Hendrik_Bera_talaka.wav
+\sound Hendrik_Bera_talaka.wav
 \ps n
 \gn sawah
 \ge rice field
@@ -25323,9 +25351,9 @@ subur (cepat panjang)
 \sd Win
 
 \lx tama
-\sound D:\Output1\Hendrik_Bera_tama.wav
+\sound Hendrik_Bera_tama.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_tama.wav
+\sound Benyamin_Bora_tama.wav
 \ps v
 \sn 1
 \gn masuk
@@ -25372,14 +25400,14 @@ subur (cepat panjang)
 
 \lx tamihik
 \ps n
-\sound D:\Output1\Hendrik_Bera_tamihik.wav
+\sound Hendrik_Bera_tamihik.wav
 \gn kalajengking
 \ge scorpion
 
 \lx tamma
-\sound D:\Output1\Hendrik_Bera_tamma.wav
+\sound Hendrik_Bera_tamma.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_tamma.wav
+\sound Joni_Jowa_Keju_tamma.wav
 \ps n
 \sn 1
 \gn danau
@@ -25425,7 +25453,7 @@ posisinya, berbelok arah
 \ge to leave a gathering quietly
 
 \lx tana
-\sound D:\Output1\Hendrik_Bera_tana.wav
+\sound Hendrik_Bera_tana.wav
 \ps n
 \gn tanah
 \ge land, earth
@@ -25459,10 +25487,11 @@ posisinya, berbelok arah
 \gn jangkar perahu
 \ge anchor
 \xref EX1306
+\sd Boat
 
 \lx tanei
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_tanei.wav
+\sound Bertha_Be'i_tanei.wav
 \ps n
 \sn 1
 \gn usus; saluran pencernaan
@@ -25559,7 +25588,7 @@ pelepah daun pinang
 \ge character; disposition
 
 \lx tanoma
-\sound D:\Output1\Hendrik_Bera_tanoma.wav
+\sound Hendrik_Bera_tanoma.wav
 \ps n
 \gn penyu
 \ge turtle
@@ -25604,7 +25633,7 @@ spring, animal blood, etc.)
 Gerakan air
 
 \lx tapu
-\sound D:\Output1\Hendrik_Bera_tapu.wav
+\sound Hendrik_Bera_tapu.wav
 \ps n
 \gn tikar
 \ge mat
@@ -25641,7 +25670,7 @@ Gerakan air
 \sd Eating utensil
 
 \lx tara
-\sound D:\Output1\Hendrik_Bera_tara.wav
+\sound Hendrik_Bera_tara.wav
 \ps v
 \sn 1
 \gn tajam
@@ -25855,7 +25884,7 @@ rusak; dirusaki
 \sd Hair
 
 \lx tawuru
-\sound D:\Output1\Hendrik_Bera_tawuru.wav
+\sound Hendrik_Bera_tawuru.wav
 \ps n
 \gn cincin; cincin jari tangan
 \ge ring
@@ -25866,10 +25895,12 @@ rusak; dirusaki
 \ge to rampage in anger or disappointment
 
 \lx teana
+\va tena
 \ps n
-\sound D:\Output1\Hendrik_Bera_teana.wav
+\sound Hendrik_Bera_teana.wav
 \gn perahu
 \ge boat
+\sd Boat
 
 \lx teangteka
 \ps v
@@ -25945,7 +25976,7 @@ rusak; dirusaki
 \ge to recover from illness
 
 \lx tei
-\sound D:\Output1\Hendrik_Bera_tei.wav
+\sound Hendrik_Bera_tei.wav
 \ps n
 \gn kotoran; feses
 \ge excrement; feces
@@ -26134,7 +26165,7 @@ light at night
 
 \lx tilu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_tilu.wav
+\sound Alexander_Bora_tilu.wav
 \hm 1
 \ps num
 \gn tiga
@@ -26145,8 +26176,8 @@ light at night
 
 \lx tilu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_tilu.wav
-\sound D:\Output1\Hendrik_Bera_tillu.wav
+\sound Alexander_Bora_tilu.wav
+\sound Hendrik_Bera_tillu.wav
 \hm 2
 \ps n
 \sn 1
@@ -26196,7 +26227,7 @@ light at night
 \sy youra
 
 \lx tinung
-\sound D:\Output1\Hendrik_Bera_tinung.wav
+\sound Hendrik_Bera_tinung.wav
 \ps v
 \gn tenun; menenun kain
 \ge to weave
@@ -26272,7 +26303,7 @@ perpisahan)
 \ge wooden stake trap; caltrop
 
 \lx todol
-\sound D:\Output1\Hendrik_Bera_todol.wav
+\sound Hendrik_Bera_todol.wav
 \ps v
 \gn tumpul
 \ge blunt, dull
@@ -26287,7 +26318,7 @@ perpisahan)
 \ps v
 \gn pukul; memukul
 \ge to strike; to hit
-\sound D:\Output1\Hendrik_Bera_todung.wav
+\sound Hendrik_Bera_todung.wav
 \sd Hit 
 
 \lx toɗi
@@ -26511,7 +26542,7 @@ vegetables
 
 \lx tou
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_tou.wav
+\sound Hili_Gali_tou.wav
 \ps n
 \gn orang, manusia
 \ge person, human being
@@ -26524,7 +26555,7 @@ vegetables
 \bb Gunawan
 
 \lx tou tama
-\sound D:\Output1\Hendrik_Bera_tutama.wav
+\sound Hendrik_Bera_tutama.wav
 \ps n
 \ge stranger
 \gn orang asing
@@ -26558,7 +26589,7 @@ vegetables
 
 \lx tubu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_tubu.wav
+\sound Benyamin_Bora_tubu.wav
 \ps v
 \gn tumbuh; bertumbuh
 \ge to grow
@@ -26695,7 +26726,7 @@ vegetables
 
 \lx tunu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_tunu.wav
+\sound Joni_Jowa_Keju_tunu.wav
 \ps v
 \gn bakar; membakar
 \ge to roast; to burn
@@ -26728,7 +26759,7 @@ vegetables
 \sy patu
 
 \lx tura
-\sound D:\Output1\Hendrik_Bera_turra.wav
+\sound Hendrik_Bera_turra.wav
 \ps n
 \sn 1
 \gn linggis
@@ -26753,7 +26784,7 @@ vegetables
 \sd Kinship
 
 \lx tutul
-\sound D:\Output1\Hendrik_Bera_tutul.wav
+\sound Hendrik_Bera_tutul.wav
 \ps v
 \gn jongkok
 \ge to squat (e.g. at the toilet)
@@ -26786,7 +26817,7 @@ poison); to poison fish
 \sd Tree 
 
 \lx ubu
-\sound D:\Output1\Hendrik_Bera_ubu.wav
+\sound Hendrik_Bera_ubu.wav
 \ps n
 \gn cucu; pihak anak-cucu
 \ge grandchild; descendants
@@ -26866,9 +26897,11 @@ mencontohi
 \ge event; activity
 
 \lx uli
+\hm 2
 \ps n
 \gn gigi taring
 \ge canine tooth
+\lf Compound = uli wawi
 
 \lx uli wawi
 \ps n
@@ -26877,6 +26910,7 @@ mencontohi
 \un hurufiah
 \gn taring babi
 \ge pig tusk
+\cf uli2
 \sn 2
 \ue metaphorical
 \un majasi
@@ -26901,9 +26935,9 @@ mencontohi
 \gn rumah
 \ge house
 \sd House
-\sound D:\Output1\Hendrik_Bera_uma.wav
+\sound Hendrik_Bera_uma.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Hili_Gali_uma.wav
+\sound Hili_Gali_uma.wav
 \xref EX0196
 \xref EX0112
 \xref EX0335
@@ -27042,9 +27076,10 @@ during bright sunlight
 
 \lx ura(ng)
 \ps n
-\sound D:\Output1\Hendrik_Bera_urang.wav
+\sound Hendrik_Bera_urang.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_urang.wav
+\sound Joni_Jowa_Keju_urang.wav
+\ph ˈur(ː)ɑ̃(ŋ)
 \gn hujan
 \ge rain
 \lf Spec = kawuruk
@@ -27066,7 +27101,7 @@ during bright sunlight
 
 \lx urukung
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Benyamin_Bora_urukung.wav
+\sound Benyamin_Bora_urukung.wav
 \ps v
 \gn meramas (roti)
 \ge knead
@@ -27100,7 +27135,7 @@ preparation
 \lx uting
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Bertha_Be'i_utting.wav
+\sound Bertha_Be'i_utting.wav
 \ge to cook
 \gn masak
 \sd Food preparation
@@ -27224,7 +27259,7 @@ preparation
 
 \lx wajal
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_wajal.wav
+\sound Joni_Jowa_Keju_wajal.wav
 \ps v
 \gn panas; hangat
 \ge hot; warm
@@ -27256,7 +27291,7 @@ preparation
 \ge to crack; to split open
 
 \lx wakaba
-\sound D:\Output1\Hendrik_Bera_wakaba.wav
+\sound Hendrik_Bera_wakaba.wav
 \ps n
 \gn benang
 \ge thread
@@ -27264,22 +27299,33 @@ preparation
 
 \lx wala
 \hm 1
+\va walla
 \ps n
 \bb Lovestrand et al. 2020
 \sound D:\Output1\Alexander_Bora_wala.wav
 \sn 1
 \gn bunga; berbunga
 \ge flower; to flower
-\sd Parts of a plant
+\sd 1.5.5 Parts of a plant
 \sn 2
 \gn keturunan garis generasi
 \ge lineage; descendants
+\lf Compound = wala uma
+
+\lx wala uma
+\va walla uma
+\ps n
+\lte flowers of the house
+\ltn bunga rumah
+\gn keturunan; keturunan dalam satu garis ibu
+\ge descendants; descendants of the same matrilineal line
+\bb Mitchell 2008
 
 \lx wala
 \hm 2
 \ps v
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_wala.wav
+\sound Alexander_Bora_wala.wav
 \sn 1
 \gn mata terbuka
 \ge to open eyes
@@ -27331,7 +27377,7 @@ during a funeral
 \ge in vain; useless
 
 \lx waletu
-\sound D:\Output1\Hendrik_Bera_waletu.wav
+\sound Hendrik_Bera_waletu.wav
 \ps v
 \gn pinjam, meminjam
 \ge to borrow, loan
@@ -27373,7 +27419,7 @@ during a funeral
 \xref EX1382
 
 \lx wanya
-\sound D:\Output1\Hendrik_Bera_wanya.wav
+\sound Hendrik_Bera_wanya.wav
 \ps v
 \gn menyerahkan
 \ge to surrender
@@ -27428,9 +27474,9 @@ pada lembaran pipih
 \sd Move something
 
 \lx watu
-\sound D:\Output1\Hendrik_Bera_watu.wav
+\sound Hendrik_Bera_watu.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_watu.wav
+\sound Joni_Jowa_Keju_watu.wav
 \ps n
 \gn batu
 \ge stone; rock
@@ -27459,7 +27505,7 @@ pada lembaran pipih
 \cf watu
 
 \lx watu katarak
-\sound D:\Output1\Hendrik_Bera_wat_katarrak.wav
+\sound Hendrik_Bera_wat_katarrak.wav
 \ps n
 \gn batu karang
 \ge coral
@@ -27585,6 +27631,7 @@ pada lembaran pipih
 \ge soft, flexible; swaying
 \sy wiĵu
 \an hapadil
+\sd Soft, flimsy
 
 \lx weadu
 \ps v
@@ -27698,9 +27745,9 @@ hidup di pinggir sungai / muara
 \sd Tear down
 
 \lx wei
-\sound D:\Output1\Hendrik_Bera_wei.wav
+\sound Hendrik_Bera_wei.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_wei.wav
+\sound Joni_Jowa_Keju_wei.wav
 \ps n
 \gn air
 \ge water
@@ -27966,7 +28013,7 @@ leaf tip for rice seedbeds
 \lx wihi
 \hm 1
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rahel_Rada_wihi.wav
+\sound Rahel_Rada_wihi.wav
 \ps n
 \sn 1
 \gn kaki
@@ -28066,10 +28113,11 @@ perkawinan
 \ps n
 \gn pinang; pohon pinang
 \ge areca nut; betel palm
+\lf Phase = ana kapoaki
 \xref EX1407
 
 \lx wira
-\sound D:\Output1\Hendrik_Bera_wirra.wav
+\sound Hendrik_Bera_wirra.wav
 \ps n
 \gn ingus
 \ge mucus; snot
@@ -28179,7 +28227,7 @@ biru untuk benang kapas
 
 \lx woata
 \va wota
-\sound D:\Output1\Hendrik_Bera_wota.wav
+\sound Hendrik_Bera_wota.wav
 \ps n
 \gn alat kelamin pria (jarang
 digunakan; dianggap kata
@@ -28198,7 +28246,7 @@ makian)
 
 \lx woaya
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Riada_Yagi_wuay.wav
+\sound Riada_Yagi_wuay.wav
 \ps n
 \gn buaya
 \ge crocodile
@@ -28247,9 +28295,9 @@ nonsense
 \lx woɗu malira
 \va kawoɗu malira
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_woɗu_malira.wav
+\sound Joni_Jowa_Keju_woɗu_malira.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_kawoɗu_malira.wav
+\sound Joni_Jowa_Keju_kawoɗu_malira.wav
 \ps n
 \gn tulang kering
 \ge shinbone, tibia
@@ -28546,7 +28594,7 @@ animals)
 \lf Sim = teɗil
 
 \lx wu
-\sound D:\Output1\Hendrik_Bera_wuna.wav
+\sound Hendrik_Bera_wuna.wav
 \ps n
 \gn kuku; kuku jari tangan dan jari kaki
 \ge fingernail; toenail
@@ -28556,7 +28604,7 @@ animals)
 
 \lx wua
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_wua.wav
+\sound Alexander_Bora_wua.wav
 \ps n
 \gn buah; berbuah
 \ge fruit; to bear fruit
@@ -28755,9 +28803,10 @@ animals)
 
 \lx wulang
 \ps n
-\sound D:\Output1\Hendrik_Bera_wulang.wav
+\ph ˈwulɑ̃(ŋ)
+\sound Hendrik_Bera_wulang.wav
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Joni_Jowa_Keju_wulang.wav
+\sound Joni_Jowa_Keju_wulang.wav
 \gn bulan
 \ge moon; month
 \sd Sun 
@@ -28776,8 +28825,8 @@ animals)
 
 \lx wulu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Rada_Boku_wulu.wav
-\sound D:\Output1\Hendrik_Bera_wulu.wav
+\sound Rada_Boku_wulu.wav
+\sound Hendrik_Bera_wulu.wav
 \ps n
 \sn 1
 \gn rambut
@@ -28903,7 +28952,7 @@ mendahului
 
 \lx wuru(ng)
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_wurung.wav
+\sound Alexander_Bora_wurung.wav
 \ps v
 \gn terbang
 \ge to fly
@@ -28923,7 +28972,7 @@ mendahului
 
 \lx wutu
 \bb Lovestrand et al. 2020
-\sound D:\Output1\Alexander_Bora_wutu.wav
+\sound Alexander_Bora_wutu.wav
 \ps n
 \gn kutu
 \ge louse

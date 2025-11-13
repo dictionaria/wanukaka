@@ -9,6 +9,7 @@
         "entry_sep": "\\lx ",
         "marker_map": {
             "dn": "gxx",
+            "sound": "sf",
             "ce": "ignoreme",
             "cn": "ignoreme",
             "dt": "ignoreme",
@@ -26,15 +27,15 @@
             "2p": "2nd_Person_Plural",
             "3s": "3rd_Person_Singular",
             "3p": "3rd_Person_Plural",
+            "lt": "Literal_Meaning",
+            "lte": "Literal_Meaning",
+            "ltn": "Literal_Meaning_Indonesian",
             "nge": "Grammatical_Notes",
             "ngn": "Grammatical_Notes_Indonesian",
             "ph": "Pronunciation"
         },
         "sense_map": {
             "gxx": "alt_translation1",
-            "lt": "Literal_Meaning",
-            "lte": "Literal_Meaning",
-            "ltn": "Literal_Meaning_Indonesian",
             "ee": "Encyclopedic_Info",
             "en": "Encyclopedic_Info_Indonesian",
             "ue": "Usage",
