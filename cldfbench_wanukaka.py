@@ -32,7 +32,7 @@ KNOWN_CF_TYPOS = {
 REF_FIELDS = [
     "Antonym", "Causative", "Compound", "Counterpart", "Derivation",
     "Holonym", "Hypernym", "Hyponym", "Idiom", "Instrument_Noun",
-    "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "SynL",
+    "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "Loan_Synonym",
     "Synonym", "Undergoer_Noun",
 ]
 

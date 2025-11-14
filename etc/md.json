@@ -55,7 +55,7 @@
             "Part": "Meronym",
             "Phase": "Phase",
             "Sim": "Similar",
-            "SynL": "SynL",
+            "SynL": "Loan_Synonym",
             "Sound": "Sound",
             "Spec": "Hyponym",
             "Whole": "Holonym"
