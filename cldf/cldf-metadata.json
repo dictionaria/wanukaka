@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "90b64b7",
+            "dc:created": "080ec68",
             "dc:title": "Repository"
         },
         {
@@ -291,6 +291,11 @@
                     {
                         "datatype": "string",
                         "separator": " ; ",
+                        "name": "Loan_Synonym"
+                    },
+                    {
+                        "datatype": "string",
+                        "separator": " ; ",
                         "name": "Meronym"
                     },
                     {
@@ -321,11 +326,6 @@
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Sound"
-                    },
-                    {
-                        "datatype": "string",
-                        "separator": " ; ",
-                        "name": "SynL"
                     },
                     {
                         "datatype": "string",
@@ -474,6 +474,17 @@
                     },
                     {
                         "columnReference": [
+                            "Loan_Synonym"
+                        ],
+                        "reference": {
+                            "resource": "entries.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
                             "Meronym"
                         ],
                         "reference": {
@@ -519,17 +530,6 @@
                     {
                         "columnReference": [
                             "Sound"
-                        ],
-                        "reference": {
-                            "resource": "entries.csv",
-                            "columnReference": [
-                                "ID"
-                            ]
-                        }
-                    },
-                    {
-                        "columnReference": [
-                            "SynL"
                         ],
                         "reference": {
                             "resource": "entries.csv",
