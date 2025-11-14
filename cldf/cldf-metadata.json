@@ -14,7 +14,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "d04451e",
+            "dc:created": "90b64b7",
             "dc:title": "Repository"
         },
         {
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 3790,
+            "dc:extent": 3791,
             "tableSchema": {
                 "columns": [
                     {
@@ -191,7 +191,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 4402,
+            "dc:extent": 4403,
             "tableSchema": {
                 "columns": [
                     {
