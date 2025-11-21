@@ -9,12 +9,13 @@
     "dc:creator": "Leif Asplund and Tomas Tagu Dodu and Allahverdi Verdizade",
     "dc:identifier": "https://dictionaria.clld.org/contributions/wanukaka",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
+    "dc:source": "sources.bib",
     "dcat:accessURL": "https://github.com/dictionaria/wanukaka",
     "prov:wasDerivedFrom": [
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "a382d73",
+            "dc:created": "1f44182",
             "dc:title": "Repository"
         },
         {
@@ -130,6 +131,12 @@
                     {
                         "datatype": "string",
                         "name": "Pronunciation"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
+                        "separator": ";",
+                        "name": "Source"
                     },
                     {
                         "datatype": "string",
