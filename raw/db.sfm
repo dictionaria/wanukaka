@@ -310,8 +310,7 @@ dimakan)
 \le mortar
 \sd Cooking utensil
 \sd Pounding tool
-\sd Pound in mortar and
-pestle
+\sd Pound in mortar and pestle
 
 \lx ama
 \bb Lovestrand et al. 2020
@@ -942,7 +941,6 @@ happening which will be faced
 \sd Wet
 \xref EX0034
 \xref EX0035
-\xref EX0925
 \xref EX0990
 
 \lx baha
@@ -14353,7 +14351,6 @@ ramai, beramai-ramai
 \ge to slice thinly, slice finely
 \sd Cut
 \xref EX0762
-\xref EX0780
 
 \lx kawua
 \ps v
@@ -15293,12 +15290,13 @@ pinang
 \lx ku
 \hm 2
 \ps v
+\sn 1
 \gn cubit, mencubit bagian kulit orang lain dengan kuku jari tangan
 \ge to pinch
 \xref EX0817
 \sy ĵubit
 \sd Actions of the hand
-\sn 3
+\sn 2
 \gn petik, memetik daun
 \ge to pluck; pick (leaves)
 \xref EX0818
@@ -15875,6 +15873,7 @@ married out of a clan
 \xref EX0026
 \xref EX0845
 \xref EX0846
+\sy apar
 
 \lx lama
 \ps n
@@ -17652,7 +17651,7 @@ plain or implosive
 \gn basah kuyup
 \ge drenched; soaked
 \sd Wet
-\xref EX0925
+\xref EX0035
 
 \lx malik
 \bb Lovestrand et al. 2020
@@ -19872,8 +19871,7 @@ beras
 \gn lesung; alat untuk menumbuk bahan pangan
 \ge mortar (for pounding food)
 \lf Cpart = alu
-\sd Pound in mortar and
-pestle
+\sd Pound in mortar and pestle
 \sd Cooking utensil 
 
 \lx ngilu
@@ -20121,8 +20119,7 @@ wujudnya
 
 \lx nyogar
 \ps v
-\gn membongkar pagar atau
-tumpukan batu |fv{kangali}
+\gn membongkar pagar atau tumpukan batu |fv{kangali}
 \ge to dismantle a fence or stone pile
 \sy nyagar
 
@@ -23233,7 +23230,7 @@ threats)
 \en Akar dan batangnya dipakai sebagai pewarna kuning untuk benang kapas.
 \ge noni tree
 \ee Used as a source of yellow dye.
-\sd 1.5.1 Tree • Pohon
+\sd Tree
 \lf Gen = ai
 \lx pingu
 \ps v
@@ -23615,7 +23612,7 @@ disebutkan secara langsung)
 \sn 2
 \gn ritual atau kegiatan yang melibatkan banyak orang dalam masa yang bersamaan
 \ge collective activity; communal ritual
-\sd 4.2.2.1 Ceremony • Upacara
+\sd Ceremony
 \xref EX1218
 
 \lx puta
@@ -24659,8 +24656,7 @@ orchid tree
 \gn ulik; menghancurkan atau menghaluskan bahan dengan alat ulik
 \ge to grind or pound with a
 mortar
-\sd Pound in mortar and
-pestle
+\sd Pound in mortar and pestle
 \sd Grind
 
 \lx rá
@@ -27185,7 +27181,7 @@ preparation
 \sn 1
 \gn bunga; berbunga
 \ge flower; to flower
-\sd 1.5.5 Parts of a plant
+\sd Parts of a plant
 \sn 2
 \gn keturunan garis generasi
 \ge lineage; descendants

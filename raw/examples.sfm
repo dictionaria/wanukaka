@@ -1,5 +1,3 @@
-\id dictionary examples
-
 \ref EX0001
 \tx abi mu ɓeara ɗiya na watu na patogul - abi mu pata ɗiya na panuangu ɗeatang
 \ftn janganlah kamu memecahkan batu untuk tumpuan kaki - janganlah kamu mematahkan tangga untuk naik (di rumah kita)
@@ -1023,8 +1021,8 @@
 
 \ref EX0205
 \tx Ana halaku doring manyegang angu nanya.
-\fte Dia jalan-jalan terus semata-mata untuk mendapatkan makannya.
-\ftn He keeps walking just to get something to eat.
+\ftn Dia jalan-jalan terus semata-mata untuk mendapatkan makannya.
+\fte He keeps walking just to get something to eat.
 
 \ref EX0206
 \tx ɗoru rou wawi
@@ -1664,14 +1662,14 @@ malam hari
 \fte the rice is slightly sticky; glutinous
 
 \ref EX0328
-\tx na hanuwal na loagi na
-\ftn rambutnya acak tak disisir rapih
-\fte his hair is messy, not combed neatly
+\tx Na hanuwal na loagi na.
+\ftn Rambutnya acak tak disisir rapih.
+\fte His hair is messy, not combed neatly.
 
 \ref EX0330
-\tx haraɗia nanya na ati gu
-\ftn linglung (stress) perasaan saya
-\fte my feelings are dazed/stressed
+\tx Haraɗia nanya na ati gu.
+\ftn Linglung (stress) perasaan saya.
+\fte My feelings are dazed/stressed.
 
 \ref EX0331
 \tx wajal laɗu
@@ -1679,9 +1677,9 @@ malam hari
 \fte the blazing heat of the midday sun
 
 \ref EX0332
-\tx abi idilai diya na pata mu dama kalung
-\ftn jangan membawa terus sifat tidak baik kamu
-\fte don't keep carrying your bad habits
+\tx Abi idilai diya na pata mu dama kalung.
+\ftn Jangan membawa terus sifat tidak baik kamu.
+\fte Don't keep carrying your bad habits.
 
 \ref EX0333
 \tx huwa na ihi na talaka
@@ -1739,9 +1737,9 @@ malam hari
 \fte I punched him with all my strength
 
 \ref EX0345
-\tx na loagi na na hakoɗir
-\ftn rambutnya keriting
-\fte his hair is curly
+\tx Na loagi na na hakoɗir.
+\ftn Rambutnya keriting.
+\fte His hair is curly.
 
 \ref EX0346
 \tx wei maĵalung
@@ -2307,8 +2305,7 @@ malam hari
 
 \ref EX0457
 \tx palu pa ĵarra wainya ai
-\ftn pukuli(rotani) dia dengan ranting kayu agar bertobat (konteks memberi didikan kepada anak-anak agartidak mengulangi
-kesalahannya)
+\ftn pukuli(rotani) dia dengan ranting kayu agar bertobat (konteks memberi didikan kepada anak-anak agartidak mengulangi kesalahannya)
 \fte beat him with a stick so he will repent
 
 \ref EX0458
@@ -2377,14 +2374,14 @@ kesalahannya)
 \fte he cursed as if at everyone present
 
 \ref EX0797
-\tx higilu kimi ma ɗangu
-\ftn maaf ya, untuk kamu orang banyak janganlah mendengarkan ucapan-ucapanku karena saya tujukan hanya kepada dia.
-\fte sorry, all of you, please don't listen to my words because I am directing them only at him
+\tx Higilu kimi ma ɗangu.
+\ftn Maaf ya, untuk kamu orang banyak janganlah mendengarkan ucapan-ucapanku karena saya tujukan hanya kepada dia.
+\fte Sorry, all of you, please don't listen to my words because I am directing them only at him.
 
 \ref EX0472
-\tx ɗa jari ɗa wulu ngengi na
-\ftn bulu jenggot bertumbuh lebat
-\fte his beard hair grew thick
+\tx Ɗa jari ɗa wulu ngengi na.
+\ftn Bulu jenggot bertumbuh lebat.
+\fte His beard hair grew thick
 
 \ref EX0473
 \tx pa ĵirit ya a pi nya na laru jara
@@ -3022,8 +3019,8 @@ kesalahannya)
 
 \ref EX0599
 \tx rou kaɗoiki laka – rou haɗairu tana
-\ftn pada zaman dahulu dalam masa kelaparan, penduduk memanfaatkan daun dan pucuk tanaman kaɗoiki dan hatairu sebagai bahan pangan
-\fte in the old days, during times of famine, people used the leaves and shoots of kaɗoiki and hatairu plants as food
+\ftn pada zaman dahulu dalam masa kelaparan, penduduk memanfaatkan daun dan pucuk tanaman |fv{kaɗoiki} dan hatairu sebagai bahan pangan
+\fte in the old days, during times of famine, people used the leaves and shoots of |fv{kaɗoiki} and |fv{hatairu} plants as food
 
 \ref EX0600
 \tx na karbau inu kaɗoining wei na nya
@@ -3925,11 +3922,6 @@ kesalahannya)
 \ftn asap api mengepul
 \fte the smoke of the fire is billowing
 
-\ref EX0780
-\tx kawu baku
-\ftn mengiris-iris halus daun tembakau
-\fte slicing tobacco leaves finely
-
 \ref EX0781
 \tx ura kawuruk
 \ftn hujan turun rintik-rintik
@@ -4632,11 +4624,6 @@ kesalahannya)
 \tx patotu malearung
 \ftn nonton dari jarak jauh
 \fte watching from a distance
-
-\ref EX0925
-\tx na baha maletak ana hungu urang
-\ftn dia basah kuyup karena terkena air hujan
-\fte he was drenched because of the rain
 
 \ref EX0926
 \tx kera malit ɗanya
@@ -7301,7 +7288,7 @@ kesalahannya)
 \tx tana kakaɗita
 \ftn tanah liar
 \fte clay
-\sound D:\Output1\Hendrik_Bera_tana_kakaɗita.wav
+\sound D:\Output1\Hendrik_Bera_tana_kaɗita.wav
 
 \ref EX1470
 \tx watu merah

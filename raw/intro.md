@@ -479,21 +479,21 @@ _heingu_ / _heina_ ‘one (animal)’, _ɗeingu_ ‘two (animals)’, _ɗuba_ �
  * BPS (Badan Pusat Statistik), Kabupaten Sumba Barat. 2024. _Kecamatan Wanokaka dalam angka / Wanokaka District in Figures 2024._
  * Coward, David. F., Grimes, Chales E. 2000. Making Dictionaries: A guide to lexicography and the Multi-Dictionary Formatter. SIL International
  * Djawa, Alex. 2015. _Buku pelajaran Hilu Wanukaka..._ (not seen)
- * Eberhard, David M., Gary F. Simons & Charles D. Fennig (eds.). 2025.  _Ethnologue: Languages of the World_ (28th ed.).  [https://www.ethnologue.com](https://www.ethnologue.com)
- * ELP (Endangered Languages Project). n.d.  _Wanukaka._ [https://endangeredlanguages.com/](https://endangeredlanguages.com/)
+ * Eberhard, David M., Gary F. Simons & Charles D. Fennig (eds.). 2025. _Ethnologue: Languages of the World_ (28th ed.). [https://www.ethnologue.com](https://www.ethnologue.com)
+ * ELP (Endangered Languages Project). n.d. _Wanukaka._ [https://endangeredlanguages.com/](https://endangeredlanguages.com/)
  * Fox, James J. (ed.). 1988. _To speak in pairs: Essays on the ritual languages of eastern Indonesia._ Cambridge: Cambridge University Press.
  * Fox, J. J. & S. A. Wurm. 1983. “Lesser Sunda Islands and Timor.” Map 40 in Wurm & Hattori.
- * Gunawan, Istutiah. 2000. _Hierarchy and balance..._ Canberra: ANU.
+ * Gunawan, Istutiah. 2000. _Hierarchy and balance : a study of Wanokaka social organization_ Canberra: ANU.
  * Hammarström, Harald, Robert Forkel, Martin Haspelmath & Sebastian Bank. 2025.  _Glottolog 5.2._ [https://glottolog.org](https://glottolog.org)
  * Jagalimu, R. U. P. & Ni Wayan Kasni. 2018. “The meaning of the sign of Pasola...” _Retorika_ 4(1): 1–14.  [https://ejournal.warmadewa.ac.id/index.php/jret](https://ejournal.warmadewa.ac.id/index.php/jret)
  * Klamer, Marian. 1998. _A grammar of Kambera._ Berlin–New York: Mouton de Gruyter.
  * Lovestrand, Joseph et al. 2020. _Wanukaka wordlist._ [https://dx.doi.org/10.26278/5f453591885cb](https://dx.doi.org/10.26278/5f453591885cb)
  * Lovestrand, Joseph. 2019. _Lamboya and Wanukaka orthography workshops: Consultant report._
  * Lovestrand, Joseph. 2020. _Sumba wordlist and phrases._ [https://catalog.paradisec.org.au/collections/JL4](https://catalog.paradisec.org.au/collections/JL4)
- * Lovestrand, Joseph. 2021. Languages of Sumba: State of the field.  _NUSA_ 70: 39–60.
+ * Lovestrand, Joseph. 2021. Languages of Sumba: State of the field. _NUSA_ 70: 39–60.
  * Mitchell, David. n.d. _Sounds and spellings in the Wanukaka language._ (formerly online)
  * Mitchell, David. 1988. Method in the metaphor: the ritual language of Wanukaka. In James J. Fox, (ed.) _To speak in pairs: essays on the ritual languages of eastern Indonesia._ 64–86.
- * Mitchell, David. 2008a. _Hilu Wanukaka: a working dictionary of the Wanukaka language. _ (formerly online)
+ * Mitchell, David. 2008a. _Hilu Wanukaka: a working dictionary of the Wanukaka language._ (formerly online)
  * Mitchell, David. 2008b. _Pola peribahasa Wanukaka / 100 metaphoric couplets used in Wanukaka_ (formerly online)
  * Putra, A. A. Putu. 2007. _Segmentasi dialektal bahasa Sumba di pulau Sumba: suatu kajian dialektologi._ PhD thesis, Udayana University.
  * Verdizade, Allahverdi. 2019. _Selected topics in the phonology and morphosyntax of Laboya._ MA thesis, Stockholm University.
