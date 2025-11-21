@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "1f44182",
+            "dc:created": "8f87328",
             "dc:title": "Repository"
         },
         {
@@ -677,6 +677,12 @@
                         "datatype": "string",
                         "separator": " ; ",
                         "name": "Sense_IDs"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source",
+                        "separator": ";",
+                        "name": "Source"
                     },
                     {
                         "datatype": "string",
