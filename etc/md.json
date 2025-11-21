@@ -73,6 +73,10 @@
             "Nug", "ParS", "ParD", "Part", "Phase", "Sim", "Sound", "Spec",
             "SynL", "Whole"
         ],
+        "sources": {
+            "bb": "lx",
+            "source": "xv"
+        },
         "metalanguages": {
             "gxx": "Indonesian"
         },

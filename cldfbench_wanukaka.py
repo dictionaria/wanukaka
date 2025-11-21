@@ -55,6 +55,28 @@ def crossrefs_from_lf(entry):
     return entry.__class__(map(transform_lf, entry))
 
 
+BIBKEY_MAP = {
+    'Mitchell 2008': 'Mitchell2008',
+    'Gunawan': 'Gunawan2000',
+    'Lovestrand et al. 2020': 'LovestrandEtal2020',
+}
+
+
+def fix_source(pair):
+    if pair[0] == 'bb' or pair[0] == 'source':
+        if (bibkey := BIBKEY_MAP.get(pair[1], '').strip()):
+            return pair[0], bibkey
+        else:
+            print(f'\\{pair[0]} {pair[1]}: unknown citation')
+            return None
+    else:
+        return pair
+
+
+def fix_sources(entry):
+    return entry.__class__(filter(None, map(fix_source, entry)))
+
+
 def preprocess(entry):
     """Use this function if you need to change the contents of an entry before
     any other processing.
@@ -64,6 +86,7 @@ def preprocess(entry):
     entry = crossrefs_from_lf(entry)
     entry = marker_fallback_sense(entry, 'de', 'ge')
     entry = marker_fallback_sense(entry, 'gxx', 'gn')
+    entry = fix_sources(entry)
 
     # check if there're multiple meaning descriptions within the same sense
     marker_counts = Counter(m for m, _ in entry)
@@ -84,7 +107,9 @@ def fix_sfx(pair):
 
 
 def preprocess_example(example):
-    return example.__class__(map(fix_sfx, example))
+    example = example.__class__(map(fix_sfx, example))
+    example = fix_sources(example)
+    return example  # noqa: RET504
 
 
 def _remove_inline_markers(val):
