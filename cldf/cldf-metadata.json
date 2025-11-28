@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "8f87328",
+            "dc:created": "550a218",
             "dc:title": "Repository"
         },
         {
@@ -28,7 +28,7 @@
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.10.18"
+            "dc:description": "3.10.19"
         },
         {
             "dc:title": "python-packages",

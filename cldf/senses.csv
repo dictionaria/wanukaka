@@ -24,12 +24,12 @@ SN000022,"to eat privately, only sharing with one’s immediate family",LX000003
 SN000023,"pick up a person, welcome by picking up",ala,,,,,,,,,,,,,,,,,,,,,,,,LX000198,,,,jemput
 SN000024,k.o. wild plant with edible red fruits,alak,,,,,,,,,,,,,,,,,,,,,Plant,,,,,,,"jenis tumbuhan liar, buah yang matang berwarna merah dan dapat dimakan"
 SN000025,"too much, excessively",ali,,,,,,,,,,,,,,,,,,,,,,,,,,,,"berlebihan, keterlaluan"
-SN000026,kayu putih,allang,,,,,,,,,,,,ai,,,,,,,,Melaleuca leucodendron,,,,,,,,paperbark
+SN000026,paperbark,allang,,,,,,,,,,,,ai,,,,,,,,Melaleuca leucodendron,,,,,,,,kayu putih
 SN000027,pestle; a piece of wooden log used as a pounding tool in a mortar,alu,,,,,,,ngihi,,,,,,,,,,,,,,Cooking utensil ; Pounding tool ; Pound in mortar and pestle,,,,,,,alu; sepotong batang kayu alat penumbuk pada lesung
 SN000028,father,ama,,,,,,,ina,,,,,,,,,,,,,,Related by birth,,,,,,,bapak; ayah
 SN000029,all men of father’s generation in one’s own clan,ama,,,,,,,,,,,,,,,,,,,,,,,,,,,,semua laki-laki dari generasi ayah dalam satu kabisu sendiri
 SN000030,polite term of address for adult male non-kin,ama,,,,,,,,,,,,,,,,,,,,,,,,,,,,sapaan sopan untuk laki-laki dewasa yang bukan kerabat
-SN000031,genitor,ama_na_mapalala,,,,,,,,,,,,,,,,,,,,,Related by birth • Terbentuknya hubungan melalui kelahiran,,,,,,,bapak kandung
+SN000031,genitor,ama_na_mapalala,,,,,,,,,,,,,,,,,,,,,Related by birth,,,,,,,bapak kandung
 SN000032,grandfather,ama_peangu,,,,,,,,,,,,,,,,,,,,,Related by birth,LX000118,,,,,,kakek
 SN000033,old man,ama_peangu,,,,,,,,,,,,,,,,,,,,,Old person,,,LX000725,,,,pria berusia tua
 SN000034,to come,aming,,,,,,,,,,,,,,,,,,,,,Move toward something,,,,,,,datang
@@ -211,7 +211,7 @@ SN000209,throat,buku,,,,,,,,,,,,,,,,,,,,,,,,,,,,kerongkongan
 SN000210,laden heavily,buku,,,,,,,,,,,,,,,,,,,,,,,,,,,,pembawaannya banyak
 SN000211,"leafy, shady",bukut,,,,,,,,,,,,,,,,,,,,,,,,,,,,rindang
 SN000212,stomach,buli,,,,,,,,,,,,,,,,,,,,,,,,,,,,lambung
-SN000213,taro,bulla,,,,,,,,,,,,,,,,,,,,Colocasia esculenta,Food from roots • Makanan dari akar atau umbi-umbian,,,,,,,keladi
+SN000213,taro,bulla,,,,,,,,,,,,,,,,,,,,Colocasia esculenta,Food from roots,,,,,,,keladi
 SN000214,sago palm,bullung,,,,,,,,,,,,ai,,,,,,,,Metroxylon sago,Tree,,,,,,,pohon sagu
 SN000215,sink in water,buni,,,,,,,,,,,,,,,,,,,,,Dive,,,,,,,tenggelam di dalam air
 SN000216,covered; hidden among a group,buni,,,,,,,,,,,,,,,,,,,,,,,,,,,,tertutup; tak terlihat di antara kumpulannya
@@ -230,7 +230,7 @@ SN000228,to bark,LX000033,,,,,,,,,,,,,,,,,,,,,Animal sounds,,,,,,,gonggong
 SN000229,waist,LX000034,,,,,,,,,,,,,,,,,,,,,Body,,,meiku,,,,pinggang
 SN000230,to wash,LX000035,,,,,,,,,,,,,,,,,,,,,,,,,,,,"cuci, menyuci"
 SN000231,"olive colour, cream-colored",LX000036,,,,,,,,,,,,,,,,,,,,,,,,,,,,kuning langsat
-SN000232,"pound, crush, grind",LX000037,,,,,,,,,,,,,,,,,,,,,,,,,,,,tumbuk
+SN000232,"to pound, crush, grind",LX000037,,,,,,,,,,,,,,,,,,,,,Steps in food preparation,,,,,,,tumbuk
 SN000233,"should, must, have to",LX000038,,,,,,,,,,,,,,,,,,,,,,,,LX000039,,,,"semestinya, sebenarnya"
 SN000234,approve; agree with someone’s opinion or suggestion,LX000039,,,,,,,,,,,,,,,,,,,,,,,,LX000038,,,,membenarkan; menyetujui pendapat atau saran dari orang lain.
 SN000235,"big, large",LX000040,,,merah,,,,,,,,,,,,,,,,,,Big,,,tuka,,,,besar
@@ -1423,7 +1423,7 @@ SN001421,sweat; perspire,LX000501,,,,,,,,,,,,,,,,,,,,,Body functions,,,,,,,kerin
 SN001422,large piece of dead wood,kadapu,,,,,,,,,,,,,,,,,,,,,,,,,,,,potongan kayu mati berukuran besar yang ada di alam
 SN001423,foot swelling disease; elephantiasis; filariasis,kadaqu,,,,,,,,,,,,,,,,,,,,,Disease,,,,,,,"penyakit pembesaran pada telapak kaki, penyakit kaki gajah"
 SN001424,sappanwood,kadara,,,,,,,,,,,,ai,,,,,,,,Caesalpina sappan,Tree,,,,,,,kayu merah
-SN001425,"sick, ill, hurt",kadauku,,,,,,,,,,,,,,,,,,,,,,,,LX000334,,,,sakit
+SN001425,"sick, ill, hurt",kadauku,,,,,,,,,,,,,,,,,,,,,Disease,,,LX000334,,,,sakit
 SN001426,"go up, ascend to",kadekal,,,kaburung,,,,,,,,,,,,,,,,,,,,,,,,,"naik, mendaki"
 SN001427,to perch,kadeki,,,,,,,,,,,,,,,,,,,,,,,,herang,,,,hinggap di atas pohon atau di atap rumah
 SN001428,to dig up tubers in the forest,kadeni,,,,,,,,,,,,,,,,,,,,,,,,,,,,menggali umbi-umbian di hutan
@@ -1458,7 +1458,7 @@ SN001456,sometimes; occasionally,LX000511,,,,,,,,,,,,,,,,,,,,,,,,,,,,"sesekali, 
 SN001457,silent; not speaking,LX000512,,,,,,,,,,,,,,,,,,,,,,,,,,,,"diam, tidak bicara, jangan berbicara"
 SN001458,to be pressed together; growing densely,LX000513,,,,,,,,,,,,,,,,,,,,,Growing coconuts,,,,,,,"berdempetan; mis. beberapa pohon kelapa, batangnya tumbuh berdempetan"
 SN001459,be close; stay beside,LX000513,,,,,,,,,,,,,,,,,,,,,Child,,,,,,,"mendekat, berdampingan; mis. anak yang selalu berada di dekat orang tuanya"
-SN001460,taro,LX000514,,,,,,,,,,,,,,,,,,,,,Food from roots • Makanan dari akar atau umbi-umbian,,,,,,,"tanaman keladi, talas"
+SN001460,taro,LX000514,,,,,,,,,,,,,,,,,,,,,Food from roots,,,,,,,"tanaman keladi, talas"
 SN001461,loud voice,LX000515,,,,,,,,,,,,,,,,,,,,,Voice,,,,,,,suara keras
 SN001462,stutter; slurred speech,LX000516,,,,,,,,,,,,,,,,,,,,,,,,LX000466,,,,"bicara gagap, lidah teler"
 SN001463,k.o. gourd plant,LX000517,,,,,,,,,,,,,,,,,,,,,,,,,,,,s.j. tanaman labu
@@ -2361,7 +2361,7 @@ SN002359,to pry; to lift a layer,lagga,,,,,,,,,,,,,,,,,,,,,,,,,,,,"ungkit, mengu
 SN002360,type of forest tuber,LX000708,,,,,,,,,,,,ihi,,,,,,,,,Food from roots,,,,,,,s.j. umbi hutan
 SN002361,rattling bracelet; ankle bells,lagoru,,,,,,,,,,,,,,,,,,,,,,,,,,,,giring-giring
 SN002362,virgin,lagu,,,,,,,,,,,,,,,,,,,,,,,,,,,,perawan
-SN002363,onion,lahona,,,,,,,,,,,,,,,,,,,,,Food from roots • Makanan dari akar atau umbi-umbian,,,,,,,bawang
+SN002363,onion,lahona,,,,,,,,,,,,,,,,,,,,,Food from roots,,,,,,,bawang
 SN002364,penis,lahu,,,talli ; kabotu,,,,,,,,ihi,,,,,,,,,,Body,,,woata ; LX001005,,vulgar,kasar,"alat kelamin pria (penis); kata kasar, jarang digunakan; dianggap kata makian"
 SN002365,flow; stream,lai,,,,,,,,,,,,,,,,,,,,,Movement of water,,,,,,,mengalir; aliran
 SN002366,omen of disaster,laikalat,,,,,,,,,,,,,,,,,,,,,,,,,,,,suatu pertanda akan menghadapi suatu bahaya malapetaka
@@ -3803,7 +3803,7 @@ SN003801,"entering deeply, running deeply",tajuk,,,,,,,,,,,,,,,,,,,,,,,,,,,,masu
 SN003802,to straighten,LX000949,,,,,,,,,,,,,,,,,,,,,Straight,,,,,,,luruskan
 SN003803,cockspur,LX000949,,,,,,,,,,,,,,,,,,,,,,,,,,,,taji ayam
 SN003804,to jump,takahuk,,,,,,,,,,,,,,,,,,,,,Jump,,,,,,,lompat; melompat
-SN003805,to gush; to stream forcefully,LX000950,,,,,,,,,,,,,,,,,,,,,Movement of water • Gerakan air,,,LX000958,,,,terpancur/terpancar; mengalir deras; terpancur deras
+SN003805,to gush; to stream forcefully,LX000950,,,,,,,,,,,,,,,,,,,,,Movement of water,,,LX000958,,,,terpancur/terpancar; mengalir deras; terpancur deras
 SN003806,to measure,takar,,,,,,,,,,,,,,,,,,,,,,,,ukur,,,,ukur; mengukur
 SN003807,house lizard,taki,,,,,,,,,,,,,,,,,,,,,Lizard,,,,,,,tokek
 SN003808,to come loose,takoruh,,,,,,,,,,,,,,,,,,,,,,,,tamuruh,,,,terlepas
@@ -3872,7 +3872,7 @@ SN003870,to collapse; to be destroyed,tanyagar,,,,,,,,,,,,,,,,,,,,,,,,,,,,terbon
 SN003871,to spread; to be scattered,tanyalang,,,,,,,,,,,,,,,,,,,,,,,,,,,,menyebar; tersebar
 SN003872,to collapse,tanyogur,,,,,,,,,,,,,,,,,,,,,,,,,,,,runtuh
 SN003873,"to have a sign, an indication",tapah,,,,,,,,,,,,,,,,,,,,,,,,,,,,ada tandanya; ada petunjuknya
-SN003874,"to gush (of liquid, water spring, animal blood, etc.)",LX000958,,,,,,,,,,,,,,,,,,,,,Movement of water • Gerakan air,,,LX000950,,,,air atau cairan yang keluar terpancur/terpancar dari sumbernya
+SN003874,"to gush (of liquid, water spring, animal blood, etc.)",LX000958,,,,,,,,,,,,,,,,,,,,,Movement of water,,,LX000950,,,,air atau cairan yang keluar terpancur/terpancar dari sumbernya
 SN003875,mat,tapu,,,,,,,,,,,,,,,,,,,,,Household equipment,,,,,,,tikar
 SN003876,to overflow,tapuhur,,,,,,,,,,,,,,,,,,,,,,,,,,,,bahan isian yang tumpah karena wadahnya penuh sesak
 SN003877,to numb or press with fingertips,taqa,,,,,,,,,,,,,,,,,,,,,,,,,,,,kebas dengan telapak jari tangan
