@@ -56,9 +56,10 @@ def crossrefs_from_lf(entry):
 
 
 BIBKEY_MAP = {
-    'Mitchell 2008': 'Mitchell2008',
     'Gunawan': 'Gunawan2000',
     'Lovestrand et al. 2020': 'LovestrandEtal2020',
+    'Mitchell 1988': 'Mitchell1988',
+    'Mitchell 2008': 'Mitchell2008',
 }
 
 

@@ -116,7 +116,7 @@ dimakan)
 \ge monkey
 \sy ɓoti
 \sd Mammal
-\bb Mithcell 2008
+\bb Mitchell 2008
 
 \lx ai
 \sound Hendrik_Bera_ai.wav
@@ -295,8 +295,8 @@ dimakan)
 
 \lx allang
 \ps n
-\gn paperbark
-\ge kayu putih
+\ge paperbark
+\gn kayu putih
 \sc Melaleuca leucodendron
 \bb Mitchell 2008
 \lf Gen = ai
@@ -322,24 +322,18 @@ dimakan)
 \lf Cpart = ina
 \sd Related by birth 
 \sn 2
-\gn semua laki-laki dari generasi
-ayah dalam satu kabisu sendiri
-\ge all men of father’s generation
-in one’s own clan
+\gn semua laki-laki dari generasi ayah dalam satu kabisu sendiri 
+\ge all men of father’s generation in one’s own clan
 \sn 3
-\ge polite term of address for adult
-male non-kin
-\gn sapaan sopan untuk laki-laki
-dewasa yang bukan kerabat
+\ge polite term of address for adult male non-kin
+\gn sapaan sopan untuk laki-laki dewasa yang bukan kerabat
 \bb Gunawan
 
 \lx ama na mapalala
 \ps n
 \gn bapak kandung
 \ge genitor
-\sd Related by birth •
-Terbentuknya hubungan
-melalui kelahiran
+\sd Related by birth
 \bb Gunawan
 
 \lx ama peangu
@@ -1412,7 +1406,7 @@ things
 
 \lx bolu pak
 \va bolu paka
-\bb Mitchell 2009
+\bb Mitchell 2008
 \ps adv
 \sn 1
 \gn kiranya; harap, berharap untuk mendapatkan bantuan dari orang lain
@@ -1420,8 +1414,7 @@ things
 \xref EX0099
 \xref EX1254
 \sn 2
-\gn rasa sangat kesal kepada orang
-lain
+\gn rasa sangat kesal kepada orang lain
 \ge feeling very annoyed with someone
 \xref EX0100
 
@@ -1641,7 +1634,7 @@ terlihat; terlihat sayup-sayup karena objeknya jauh
 \sn 2
 \ge laden heavily
 \gn pembawaannya banyak
-\bb Mitchell
+\bb Mitchell 2008
 
 \lx bukut
 \ps v
@@ -1659,9 +1652,7 @@ terlihat; terlihat sayup-sayup karena objeknya jauh
 \gn keladi
 \ge taro
 \sc Colocasia esculenta
-\sd Food from roots •
-Makanan dari akar atau
-umbi-umbian
+\sd Food from roots
 
 \lx bullung
 \ps n
@@ -1794,8 +1785,9 @@ fighting
 \lx ɓai
 \ps v
 \gn tumbuk
-\ge pound, crush, grind
+\ge to pound, crush, grind
 \xref EX0037
+\sd Steps in food preparation
 
 \lx ɓaka
 \ps v
@@ -4281,7 +4273,7 @@ somewhere
 \sn 3
 \ge hook
 \gn kait; menkait
-\bb Mitchell
+\bb Mitchell 2008
 
 \lx gaqi
 \hm 2
@@ -7461,8 +7453,7 @@ a stranger
 \gn belah; membelah tubuh hewan dan mengeluarkan ususnya
 \ge to split an animal and remove
 its intestines
-\sd Steps in food
-preparation
+\sd Steps in food preparation
 
 \lx howang
 \ps v
@@ -9773,9 +9764,7 @@ sumbernya
 \lx kadaqu
 \va kataqu
 \ps n
-\gn penyakit pembesaran pada
-telapak kaki, penyakit kaki
-gajah
+\gn penyakit pembesaran pada telapak kaki, penyakit kaki gajah
 \ge foot swelling disease; elephantiasis; filariasis
 \sd Disease
 
@@ -9795,6 +9784,7 @@ gajah
 \sy hiɗu
 \bb Lovestrand et al. 2020
 \sound Joni_Jowa_Keju_kadauk.wav
+\sd Disease
 
 \lx kadekal
 \bb Lovestrand et al. 2020
@@ -10017,9 +10007,7 @@ pagar
 \ps n
 \gn tanaman keladi, talas
 \ge taro
-\sd Food from roots •
-Makanan dari akar atau
-umbi-umbian
+\sd Food from roots
 
 \lx kaɗarak
 \ps n
@@ -15723,9 +15711,7 @@ small leaves
 \ge onion
 \xref EX0837
 \xref EX0838
-\sd Food from roots •
-Makanan dari akar atau
-umbi-umbian
+\sd Food from roots 
 
 \lx lahu
 \ps n
@@ -25063,8 +25049,7 @@ deras; terpancur deras
 \ge to gush; to stream forcefully
 \xref EX1295
 \sy tapaĵur
-\sd Movement of water •
-Gerakan air
+\sd Movement of water
 
 \lx takar
 \ps v
@@ -25504,8 +25489,7 @@ sumbernya
 \ge to gush (of liquid, water
 spring, animal blood, etc.)
 \sy takaĵur
-\sd Movement of water •
-Gerakan air
+\sd Movement of water
 
 \lx tapu
 \sound Hendrik_Bera_tapu.wav
