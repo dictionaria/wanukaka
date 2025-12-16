@@ -89,6 +89,7 @@
             "ParS": "Parallelism (Same)",
             "ParD": "Parallelism (Different)"
         },
-        "custom_fields": []
+        "custom_fields": [],
+        "custom_example_fields": ["Indonesian"]
     }
 }
