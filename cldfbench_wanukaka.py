@@ -110,7 +110,7 @@ def fix_sfx(pair):
 def preprocess_example(example):
     example = example.__class__(map(fix_sfx, example))
     example = fix_sources(example)
-    return example  # noqa: RET504
+    return example
 
 
 def _remove_inline_markers(val):
