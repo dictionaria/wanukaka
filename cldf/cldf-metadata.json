@@ -5,17 +5,19 @@
             "@language": "en"
         }
     ],
+    "dc:bibliographicCitation": "Leif Asplund, Tomas Tagu Dodu, and Allahverdi Verdizade. 2025. Wanukaka Dictionary. Dictionaria 16. 1-3791 (Available online at https://dictionaria.clld.org/contributions/wanukaka)",
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
     "dc:creator": "Leif Asplund and Tomas Tagu Dodu and Allahverdi Verdizade",
     "dc:identifier": "https://dictionaria.clld.org/contributions/wanukaka",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:source": "sources.bib",
+    "dc:title": "Wanukaka Dictionary",
     "dcat:accessURL": "https://github.com/dictionaria/wanukaka",
     "prov:wasDerivedFrom": [
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "550a218",
+            "dc:created": "a0b11da",
             "dc:title": "Repository"
         },
         {
