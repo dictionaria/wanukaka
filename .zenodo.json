@@ -1,4 +1,10 @@
 {
+    "title": "dictionaria/wanukaka: Wanukaka Dictionary",
+    "access_right": "open",
+    "keywords": [
+        "cldf:Dictionary",
+        "linguistics"
+    ],
     "creators": [
         {
             "name": "Leif Asplund"
@@ -10,41 +16,20 @@
             "name": "Allahverdi Verdizade"
         }
     ],
-    "contributors": [
-        {
-            "name": "Johannes Englisch",
-            "type": "Other"
-        },
-        {
-            "name": "Iren Hartmann",
-            "type": "Other"
-        },
-        {
-            "name": "Barbara Stiebels",
-            "type": "Other"
-        },
-        {
-            "name": "Martin Haspelmath",
-            "type": "Other"
-        }
-    ],
-    "title": "Wanukaka Dictionary",
-    "access_right": "open",
-    "keywords": [
-        "cldf:Dictionary",
-        "linguistics"
-    ],
-    "upload_type": "dataset",
-    "license": {
-        "id": "CC-BY-4.0"
-    },
-    "description": "<p>Cite the source of the dataset as:</p>\n\n<blockquote>\n<p>Leif Asplund, Tomas Tagu Dodu, and Allahverdi Verdizade. 2025. Wanukaka Dictionary. Dictionaria 16. 1-3791 (Available online at https://dictionaria.clld.org/contributions/wanukaka)</p>\n</blockquote>",
     "communities": [
         {
             "identifier": "cldf-datasets"
         },
         {
+            "identifier": "clld"
+        },
+        {
             "identifier": "dictionaria"
         }
-    ]
+    ],
+    "upload_type": "dataset",
+    "license": {
+        "id": "CC-BY-4.0"
+    },
+    "description": "Leif Asplund, Tomas Tagu Dodu, and Allahverdi Verdizade. 2025. Wanukaka Dictionary. Dictionaria 16. 1-3791 (Available online at https://dictionaria.clld.org/contributions/wanukaka)"
 }

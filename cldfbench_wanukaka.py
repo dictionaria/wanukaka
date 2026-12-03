@@ -1,7 +1,9 @@
-from collections import ChainMap, Counter
-import pathlib
 import re
 import sys
+import copy
+import pathlib
+import mimetypes
+from collections import ChainMap, Counter
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 
@@ -9,6 +11,36 @@ from simplepybtex.database import parse_string
 from pydictionaria import sfm2cldf
 from pydictionaria.preprocess_lib import marker_fallback_sense
 from pydictionaria.sfm_lib import Database as SFM
+
+#https://zenodo.org/records/24778660/files/wanukaka-media.zip
+MEDIA = '24778660'
+
+
+def iter_media(media, catalog, checksums):
+    checksums = {(r['objid'], r['fname']): r['md5'] for r in checksums}
+
+    for m in media:
+        m = dict(m)
+        comps = m['Download_URL'].unsplit().split('/')
+        objid, fname = comps[-2:]
+        fname = pathlib.Path(fname)
+        ext = mimetypes.guess_extension(m['Media_Type'])
+        assert ext == '.wav'
+        m.update(
+            ID=checksums[objid, fname.name],
+            Name=f"{checksums[objid, fname.name]}{ext}",
+            Download_URL=f'https://zenodo.org/records/{MEDIA}/files/wanukaka-media.zip',
+            Path_In_Zip=f'media/{objid}/{fname.name}',
+        )
+        yield m
+        for derived in ['web.mp3']:
+            d = copy.copy(m)
+            d.update(
+                ID=checksums[objid, derived],
+                Name=f"{checksums[objid, derived]}.mp3",
+                Media_Type='audio/mpeg',
+                Path_In_Zip=f'media/{objid}/{derived}')
+            yield d
 
 
 def reorganize(sfm):
@@ -35,6 +67,7 @@ REF_FIELDS = [
     "Meronym", "Parallelism_Same", "Phase", "Similar", "Sound", "Loan_Synonym",
     "Synonym", "Undergoer_Noun",
 ]
+
 
 def fix_crossreference_label(label):
     label = label.strip()
@@ -136,13 +169,6 @@ class Dataset(BaseDataset):
             module='Dictionary',
             metadata_fname='cldf-metadata.json')
 
-    def cmd_download(self, args):
-        """
-        Download files to the raw/ directory. You can use helpers methods of `self.raw_dir`, e.g.
-
-        >>> self.raw_dir.download(url, fname)
-        """
-
     def cmd_makecldf(self, args):
         """
         Convert the raw data to a CLDF dataset.
@@ -202,6 +228,8 @@ class Dataset(BaseDataset):
 
             # Note: If you want to manipulate the generated CLDF tables before
             # writing them to disk, this would be a good place to do it.
+            media = list(
+                iter_media(media, media_catalog, self.etc_dir.read_csv('md5sums.csv', dicts=True)))
 
             # cldf schema
 
