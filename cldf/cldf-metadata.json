@@ -8,6 +8,9 @@
     "dc:bibliographicCitation": "Leif Asplund, Tomas Tagu Dodu, and Allahverdi Verdizade. 2025. Wanukaka Dictionary. Dictionaria 16. 1-3791 (Available online at https://dictionaria.clld.org/contributions/wanukaka)",
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
     "dc:creator": "Leif Asplund and Tomas Tagu Dodu and Allahverdi Verdizade",
+    "dc:hasPart": [
+        "https://doi.org/10.5281/zenodo.24778660"
+    ],
     "dc:identifier": "https://dictionaria.clld.org/contributions/wanukaka",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:source": "sources.bib",
@@ -17,13 +20,13 @@
         {
             "rdf:about": "https://github.com/dictionaria/wanukaka",
             "rdf:type": "prov:Entity",
-            "dc:created": "v1.0",
+            "dc:created": "v1.1",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.4",
+            "dc:created": "v5.4-10-g2660d1da753",
             "dc:title": "Glottolog"
         }
     ],
@@ -756,7 +759,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#MediaTable",
-            "dc:extent": 844,
+            "dc:extent": 1626,
             "tableSchema": {
                 "columns": [
                     {
@@ -807,11 +810,26 @@
                         "name": "Language_ID"
                     },
                     {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "name": "Main_Entry"
+                    },
+                    {
                         "datatype": "integer",
                         "name": "size"
                     }
                 ],
                 "foreignKeys": [
+                    {
+                        "columnReference": [
+                            "Main_Entry"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
                     {
                         "columnReference": [
                             "Language_ID"

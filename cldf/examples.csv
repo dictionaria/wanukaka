@@ -530,7 +530,7 @@ XV000530,wnk,kaɗang hina ɗeki,,,only occasionally does he take it,,,,,,,,SN001
 XV000531,wnk,kaɗang a wiggu noungu,,,sometimes I say that,,,,,,,,SN001456,,kadangkala saya mengatakan demikian
 XV000532,wnk,na lakeaɗa nama kaɗarak dangu,,,a child who cries with a loud voice,,,,,,,,SN001461,,anak yang menangis dengan suara keras
 XV000533,wnk,tou panewi kaɗata,,,a person who stutters,,,,,,,,SN001462,,orang bicara gagap
-XV000534,wnk,uma nuku - uma hara,,,"house of customary law, house where important ceremonies are held",,,,,,,5399a387d0756e72050e2bfc81de6d6e,SN004085,,rumah adat
+XV000534,wnk,uma nuku - uma hara,,,"house of customary law, house where important ceremonies are held",,,,,,,5399a387d0756e72050e2bfc81de6d6e ; b5ebb4845bb522f1e63101333f038afa,SN004085,,rumah adat
 XV000535,wnk,kammu toama ta hageqa leti damma rangu kaɗeaku manu - kamu ɗuki ta habali leti na dama rangu kuku manu – kamu toma ta habali oqak na dama rangu kaweaka wawi,,,You reached the side of the hill so that you could not hear the crowing of the roosters.- You arrived across the valley so that you could not hear the squealing of the pigs,,,from Paneaka: ‘Ubu Dealu and Ubu Maɗa' – a story about a cruel stepmother who abandons and tries to kill her two stepchildren in a very distant place,"(dari Paneaka: ‘Ubu Dealu dan Ubu Maɗa'- suatu kisah tentang seorang ibu tiri yang kejam,membuang dan mau membunuh kedua anak tirinya di tempat sangat jauh).",,,,SN000555,,kamu sampai di sebelah bukit agar kamu tak dapat mendengarkan suara kotekan ayam - kamu tiba di seberang lembah supaya kamu tak dapat mendengarkan suara teriakan babi
 XV000536,wnk,mawini kerra kaɗeiɗak,,,a woman quick and diligent in her work,,,,,,,,SN001467 ; SN002827,,wanita gesit (rajin) kerja
 XV000537,wnk,lakeaɗa ma ĵaĵi kaɗeingu,,,a child born as a twin,,,,,,,,SN001473,,anak yang lahir kembar dua
@@ -735,7 +735,7 @@ XV000735,wnk,ɓei karbau,,,adult female buffalo,,,,,,,,SN001975,,kerbau betina d
 XV000736,wnk,tou katurik aqa ya,,,he is a quiet person; someone who rarely speaks,,,,,,,,SN002089,,dia orang pendiam; orang yang sukar berbicara
 XV000737,wnk,da pea manya na kawigir halaku na,,,we do not know the way to the place where he goes,,,,,,,,SN002123,,kita tak tahu arah jalan ke tempat perginya
 XV000738,wnk,na kawowu na kotu api,,,the smoke of the fire is billowing,,,,,,,,SN002150,,asap api mengepul
-XV000739,wnk,ura kawuruk,,,drizzle,,,,,,,bea21541ac1b1889e48e9e164131b06c,SN002168,,hujan turun rintik-rintik
+XV000739,wnk,ura kawuruk,,,drizzle,,,,,,,97ae5e98dfe4bb5b8268328c11923dc6 ; bea21541ac1b1889e48e9e164131b06c,SN002168,,hujan turun rintik-rintik
 XV000740,wnk,kerra kaworu ja,,,work on it together,,,,,,,,SN002147 ; SN002196,,kerjakan secara bersama-sama
 XV000741,wnk,keabu ɗanya na pari ta ana karai,,,harvesting rice in a small-sized paddy field,,,,,,,,SN002174,,sedang memotong padi di sawah berpetak kecil
 XV000742,wnk,tou keaɗu,,,thief,,,,,,,,SN002182,,pencuri
@@ -762,7 +762,7 @@ XV000762,wnk,kokat wawi,,,cage for carrying a large pig,,,,,,,,SN002261,,kurunga
 XV000763,wnk,kopi malai lima,,,long-sleeved shirt,,,,,,,,SN002276,,baju berlengan panjang
 XV000764,wnk,koru watu,,,stone slabs for grave chamber,,,,,,,,SN002283,,lembaran-lembaran batu untuk kurungan kamar batu kuburan
 XV000765,wnk,koruh kaliga rou nyou,,,whittle coconut-leaf midribs to make a broom,,,,,,,,SN002282,,meraut lidi daun kelapa untuk bahan sapu lidi
-XV000766,wnk,kotu api,,,smoke of fire,,,,,,,c15cb9fb6cea5ff1addb783a33f59d6b,SN002285,,asap api
+XV000766,wnk,kotu api,,,smoke of fire,,,,,,,9fb66c1c6390de312b915bc2322bea2b ; c15cb9fb6cea5ff1addb783a33f59d6b,SN002285,,asap api
 XV000767,wnk,kouja-kouja ana halaku,,,he walks by hopping/jumping around,,,,,,,,SN002288,,dia jalan meloncat-loncat
 XV000768,wnk,baɗi kouĵak naka nutu,,,he is no longer here (he already went there),,,,,,,,SN002289,,dia tak ada lagi di sini (sudah jalan ke sana)
 XV000769,wnk,Ku ɗeki ya.,,,I took it.,,,,,,,,SN002293,,Saya mengabilnya.
@@ -1380,7 +1380,7 @@ XV001380,wnk,wula leana,,,half-moon,,,,,,,,SN004359,,bulan setengah
 XV001381,wnk,wuli ĵala,,,weight at the end of a fishing net,,,,,,,,SN004360,,pemberat pada ujung kaki jala
 XV001382,wnk,wura haqu,,,soap bubbles,,,,,,,,SN004376,,busa air sabun
 XV001383,wnk,wutak nanya na hiɗu tagi na,,,his cough relapsed,,,,,,,,SN004382,,kambuh sakit batuknya
-XV001384,wnk,wutu ahu,,,dog flea,,,,,,,747e65b108986d3d816890efc9a53e24,SN004384,,kutu anjing
+XV001384,wnk,wutu ahu,,,dog flea,,,,,,,747e65b108986d3d816890efc9a53e24 ; f097d04150eb975a5eb4db604a592e57,SN004384,,kutu anjing
 XV001385,wnk,wutu manu,,,chicken louse,,,,,,,,SN004384,,kutu ayam
 XV001386,wnk,ya ta uma,,,in this house,,,,,,,,SN004386,,di rumah ini
 XV001387,wnk,ya laɗu,,,today,,,,,,,,SN004387,,hari ini
@@ -1389,8 +1389,8 @@ XV001389,wnk,ku yamak ya nutu na tou nama tounouna,,,I must deal harshly with pe
 XV001390,wnk,kiɗi nanya na yoara na,,,his bad temperament is flaring up,,,,,,,,SN004399,,sedang kumat karakter buruknya
 XV001391,wnk,abi ɓeara ya na watu patogul,,,"do not destroy other people's tools, resources etc.",,,,,do not damage the stepping stone; do not break the ladder to climb,jangan merusak batu pijakan; jangan mematahkan tangga untuk naik,,SN003993,,jangan merusak sarana orang lain
 XV001392,wnk,roba kaka,,,white cloud,,,,,,,,SN003691,,awan yang berwarna putih
-XV001393,wnk,tana kakaɗita,,,clay,,,,,,,02eb10f8b17defaafd2075865a73ddbc,SN001487,,tanah liar
-XV001394,wnk,watu merah,,,"gravel, small stones",,,,,,,2d476a22f1ae1085aef0fac51a6f6e55,SN002851 ; SN004160,,kerikir
+XV001393,wnk,tana kakaɗita,,,clay,,,,,,,02eb10f8b17defaafd2075865a73ddbc ; 81353a82a8b3ee7b0f9fadc52fe6ebc3,SN001487,,tanah liar
+XV001394,wnk,watu merah,,,"gravel, small stones",,,,,,,12107c28aab809cf76790edf7e68bd5c ; 2d476a22f1ae1085aef0fac51a6f6e55,SN002851 ; SN004160,,kerikir
 XV001395,wnk,hibu api,,,smoke of fire,,,,,,,,SN001001,,asap api
 XV001396,wnk,penewi-ĵaga,,,rude speech; impertinent talk,,,,,,,,SN003305,,omong lancang
 XV001397,wnk,panewi-ruĵak ati,,,speech that pierces another's feelings,,,,,,,,SN003305,,berbicara yang menusuk perasaan orang lain
@@ -1406,7 +1406,7 @@ XV001406,wnk,panewi-uĵa,,,speech that mocks or insinuates others,,,,,,,,SN00330
 XV001407,wnk,tou pakomal,,,a stupid or shameless person,,,,,,,,SN003246,,orang bebal; orang yang tak ada rasa malunya
 XV001408,wnk,larangi reihi ɗagit,,,a shortcut,,,,,a closer road,jalan lebih dekat,,SN000474 ; SN002399 ; SN003654,,ruas jalan yang lebih singkat
 XV001409,wnk,tara manu – uli wawi,,,village where a traditional festivity is taking place and animals are being slaughtered,,,,,rooster spur – pig tusk,susuh ayam - taring babi,,SN003885 ; SN004082,,kampung tempat pesta adat dan potong hewan
-XV001410,wnk,wei paleju,,,urine,,,,,,,7c4493707147871a5563bef69408b555,SN003278,,air kencing
+XV001410,wnk,wei paleju,,,urine,,,,,,,7c4493707147871a5563bef69408b555 ; d2a9ed6f19deed1e76a9bb4633d6913b,SN003278,,air kencing
 XV001411,wnk,ngaba watu,,,rocky cliff,,,,,,,,SN002956,,tebing batu
 XV001412,wnk,Ɗeki huri naja ɗa riti.,,,It is him who has stolen the money.,,,,,,,,SN001122,,Dia yang mencuri uang itu.
 XV001413,wnk,Tou da peangu huri ya.,,,He is someone who doesn't know how to behave.,,,,,,,,SN001121,,Dia orang yang tak tahu etika.
