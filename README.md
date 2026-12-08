@@ -5,7 +5,7 @@
 This repository contains the data underlying the published version of the dictionary
 at [Dictionaria](https://dictionaria.clld.org/contributions/wanukaka) as [CLDF](https://cldf.clld.org)
 [Dictionary](cldf)
-[![CLDF validation](https://github.com/dictionaria/wanukaka/workflows/CLDF-validation/badge.svg)](https://github.com/dictionaria/wanukaka/actions?query=workflow%%3ACLDF-validation)
+[![CLDF validation](https://github.com/dictionaria/wanukaka/workflows/CLDF-validation/badge.svg)](https://github.com/dictionaria/wanukaka/actions?query=workflow%3ACLDF-validation)
 
 Releases of this repository are archived with and accessible through
 [ZENODO](https://zenodo.org/communities/dictionaria) and the latest release
@@ -496,7 +496,7 @@ _heingu_ / _heina_ ‘one (animal)’, _ɗeingu_ ‘two (animals)’, _ɗuba_ �
  * Hammarström, Harald, Robert Forkel, Martin Haspelmath &amp; Sebastian Bank. 2025.  _Glottolog 5.2._ [https://glottolog.org](https://glottolog.org)
  * Jagalimu, R. U. P. &amp; Ni Wayan Kasni. 2018. “The meaning of the sign of Pasola...” _Retorika_ 4(1): 1–14.  [https://ejournal.warmadewa.ac.id/index.php/jret](https://ejournal.warmadewa.ac.id/index.php/jret)
  * Klamer, Marian. 1998. _A grammar of Kambera._ Berlin–New York: Mouton de Gruyter.
- * Lovestrand, Joseph et al. 2020. _Wanukaka wordlist._ [https://dx.doi.org/10.26278/5f453591885cb](https://dx.doi.org/10.26278/5f453591885cb)
+ * Lovestrand, Joseph et al. 2020. _Wanukaka wordlist._ [https://doi.org/10.26278/5f453591885cb](https://doi.org/10.26278/5f453591885cb)
  * Lovestrand, Joseph. 2019. _Lamboya and Wanukaka orthography workshops: Consultant report._
  * Lovestrand, Joseph. 2020. _Sumba wordlist and phrases._ [https://catalog.paradisec.org.au/collections/JL4](https://catalog.paradisec.org.au/collections/JL4)
  * Lovestrand, Joseph. 2021. Languages of Sumba: State of the field. _NUSA_ 70: 39–60.
